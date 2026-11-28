@@ -322,3 +322,57 @@
 2 Paper; 2 Copper coins|coins|chinese coins; 2 Ceramics|pottery|celadon; 2 Lacquerware|lacquer; 2 Iron goods|iron|iron pots|ironware; 2 Books;
 3 Rhubarb; 3 Musk; 3 Ginger; 3 Camphor; 3 Sugar; 3 Satin; 3 Brocade; 3 Umbrellas|parasols; 3 Fans; 3 Cassia|chinese cinnamon; 3 Copper|copperware;
 4 Star anise; 4 Galangal; 4 Gold and silver thread; 4 Ink|ink sticks; 4 Medicinal herbs|herbal medicine
+
+@voyage champagne | The Fairs of Champagne | Italian and Flemish merchants · Bruges to Genoa · c. 1250
+? Trade | Name a banking or business practice that grew in Europe between 1200 and 1450.
+1 Banks|banking; 1 Loans|lending|credit; 1 Guilds;
+2 Bills of exchange|bill of exchange; 2 Letters of credit|letter of credit; 2 Double-entry bookkeeping|double entry accounting; 2 Interest|charging interest|usury; 2 Insurance|marine insurance; 2 Partnerships|business partnerships; 2 Trade fairs|fairs; 2 Money changers|money changing; 2 Gold coins|florin|ducat|coins; 2 Contracts|written contracts; 2 Deposits|bank deposits; 2 Account books|ledgers|accounting; 2 Hindu-Arabic numerals|arabic numerals;
+3 Commenda|colleganza; 3 Notaries|notary; 3 Branch offices|bank branches; 3 Medici Bank; 3 Bardi and Peruzzi|bardi|peruzzi; 3 Merchant manuals|merchant handbooks; 3 Standard weights and measures|weights and measures; 3 Pawnbroking|pawnshops; 3 Joint ventures; 3 Public debt|government bonds|bonds|monte|montes;
+4 Bourse|exchange; 4 Hanseatic kontor|kontor; 4 Fondaco|fondaco dei tedeschi
+? Places | Name a city in Belgium, the Netherlands, or Luxembourg.
+1 Amsterdam; 1 Brussels; 1 Rotterdam; 1 Bruges|brugge;
+2 Antwerp; 2 Ghent; 2 The Hague|den haag; 2 Utrecht; 2 Leiden; 2 Delft; 2 Haarlem; 2 Eindhoven; 2 Liège|liege; 2 Leuven|louvain; 2 Luxembourg City|luxembourg; 2 Maastricht; 2 Ypres|ieper; 2 Waterloo;
+3 Groningen; 3 Nijmegen; 3 Arnhem; 3 Middelburg; 3 Dordrecht; 3 Deventer; 3 Zwolle; 3 Breda; 3 Tilburg; 3 Alkmaar; 3 Gouda; 3 's-Hertogenbosch|den bosch|hertogenbosch; 3 Namur; 3 Mechelen; 3 Mons; 3 Charleroi; 3 Tournai; 3 Ostend|oostende; 3 Kortrijk|courtrai; 3 Zeebrugge; 3 Bastogne; 3 Almere; 3 Edam; 3 Enschede;
+4 Kampen; 4 Hoorn; 4 Dinant; 4 Arlon; 4 Esch-sur-Alzette; 4 Lier; 4 Damme; 4 Sluis
+? Society | Name a building or place you would find in a medieval European town.
+1 Church; 1 Cathedral; 1 Market|marketplace|market square; 1 Castle; 1 Walls|city walls|town walls;
+2 Town hall|guildhall; 2 Gate|town gate|city gate; 2 Tavern|inn; 2 Bakery; 2 Mill|watermill|windmill; 2 Well|fountain; 2 Bridge; 2 Monastery|abbey; 2 Convent|nunnery; 2 Hospital; 2 University; 2 School; 2 Cemetery|churchyard|graveyard; 2 Bell tower|belfry; 2 Blacksmith|forge|smithy; 2 Workshop|shops; 2 Stables; 2 Houses|homes; 2 Square|town square;
+3 Cloth hall; 3 Butcher shop|butchers|shambles; 3 Tannery; 3 Almshouse; 3 Jail|prison|gaol; 3 Pillory|stocks; 3 Keep; 3 Moat; 3 Bishop's palace|palace; 3 Harbor|port|docks; 3 Warehouse; 3 Chapel; 3 Granary; 3 Bathhouse|public baths; 3 Brewery; 3 Mint; 3 Synagogue; 3 Priory; 3 Tower; 3 Gallows;
+4 Scriptorium; 4 Leper house|leprosarium; 4 Beguinage
+? People | Name a famous Italian from any period of history.
+1 Leonardo da Vinci|leonardo|da vinci; 1 Michelangelo; 1 Galileo Galilei|galileo; 1 Marco Polo; 1 Christopher Columbus|columbus|cristoforo colombo; 1 Julius Caesar|caesar;
+2 Dante Alighieri|dante; 2 Raphael; 2 Donatello; 2 Botticelli|sandro botticelli; 2 Niccolò Machiavelli|machiavelli; 2 Amerigo Vespucci|vespucci; 2 Augustus|octavian; 2 Nero; 2 Giuseppe Garibaldi|garibaldi; 2 Benito Mussolini|mussolini; 2 Lorenzo de' Medici|lorenzo de medici|lorenzo the magnificent; 2 Cosimo de' Medici|cosimo de medici; 2 Francis of Assisi|saint francis; 2 Petrarch|francesco petrarca; 2 Giovanni Boccaccio|boccaccio; 2 Giotto; 2 Antonio Vivaldi|vivaldi; 2 Giuseppe Verdi|verdi; 2 Maria Montessori|montessori; 2 Enrico Fermi|fermi; 2 Guglielmo Marconi|marconi; 2 Alessandro Volta|volta; 2 Caravaggio; 2 Luciano Pavarotti|pavarotti; 2 Cicero; 2 Virgil|vergil;
+3 Thomas Aquinas|aquinas; 3 Catherine of Siena; 3 Fibonacci|leonardo of pisa; 3 Matteo Ricci|ricci; 3 John Cabot|giovanni caboto; 3 Giuseppe Mazzini|mazzini; 3 Camillo Cavour|cavour; 3 Victor Emmanuel II|vittorio emanuele; 3 Giacomo Puccini|puccini; 3 Gioachino Rossini|rossini; 3 Claudio Monteverdi|monteverdi; 3 Gian Lorenzo Bernini|bernini; 3 Titian|tiziano; 3 Filippo Brunelleschi|brunelleschi; 3 Fra Angelico; 3 Ovid; 3 Horace; 3 Livy; 3 Pliny the Elder|pliny; 3 Lucrezia Borgia; 3 Cesare Borgia; 3 Luigi Galvani|galvani; 3 Evangelista Torricelli|torricelli; 3 Amedeo Avogadro|avogadro; 3 Primo Levi; 3 Umberto Eco; 3 Federico Fellini|fellini; 3 Sophia Loren; 3 Enzo Ferrari; 3 Giorgio Armani|armani; 3 Gianni Versace|versace; 3 Andrea Bocelli|bocelli; 3 Antonio Gramsci|gramsci; 3 Cesare Beccaria|beccaria;
+4 Pico della Mirandola; 4 Giovanni Cassini|cassini; 4 Lazzaro Spallanzani|spallanzani; 4 Isabella d'Este; 4 Andrea Palladio|palladio; 4 Giorgio Vasari|vasari; 4 Artemisia Gentileschi|gentileschi; 4 Benvenuto Cellini|cellini; 4 Marcus Aurelius
+? Wild card | Name a French word or phrase that is used in English.
+1 Café|cafe; 1 Restaurant; 1 Menu; 1 Chef; 1 Ballet; 1 Croissant;
+2 Déjà vu|deja vu; 2 Rendezvous; 2 Bouquet; 2 Souvenir; 2 Genre; 2 Cliché|cliche; 2 Résumé|resume; 2 Fiancé|fiance|fiancée|fiancee; 2 Naïve|naive; 2 Boutique; 2 Garage; 2 Bureau; 2 Etiquette; 2 Façade|facade; 2 Cuisine; 2 Baguette; 2 Gourmet; 2 Entrepreneur; 2 Faux pas; 2 Bon voyage; 2 Encore; 2 Debut; 2 Premiere; 2 Omelette|omelet; 2 Mayonnaise; 2 Mousse; 2 Crêpe|crepe; 2 Bon appétit|bon appetit; 2 Petite; 2 Ambiance|ambience; 2 RSVP|repondez s'il vous plait;
+3 Chauffeur; 3 Critique; 3 Matinee|matinée; 3 À la carte|a la carte; 3 Coup d'état|coup d'etat|coup; 3 Regime|régime; 3 Bourgeoisie|bourgeois; 3 Laissez-faire|laissez faire; 3 Avant-garde|avant garde; 3 Renaissance; 3 Rapport; 3 Sabotage; 3 Silhouette; 3 Sauté|saute; 3 Connoisseur; 3 Liaison; 3 Protégé|protege; 3 Carte blanche; 3 En route; 3 Cul-de-sac|cul de sac; 3 Quiche; 3 Éclair|eclair; 3 Soufflé|souffle; 3 Purée|puree; 3 Bistro; 3 Camouflage; 3 Espionage; 3 Blonde|blond; 3 Brunette; 3 Lingerie; 3 Raison d'être|raison d'etre; 3 Joie de vivre;
+4 Nom de plume; 4 Esprit de corps; 4 Fait accompli; 4 Je ne sais quoi; 4 Tête-à-tête|tete-a-tete; 4 Savoir-faire|savoir faire; 4 Bête noire|bete noire
+
+@voyage karimi | The Karimi Merchants | Spice traders of Mamluk Egypt · Aden to Alexandria · c. 1350
+? Trade | Name a spice, perfume, or medicine that was traded over long distances before 1500.
+1 Pepper|black pepper; 1 Cinnamon; 1 Cloves; 1 Nutmeg; 1 Ginger;
+2 Frankincense; 2 Myrrh; 2 Musk; 2 Saffron; 2 Cardamom; 2 Turmeric; 2 Mace; 2 Camphor; 2 Sandalwood; 2 Rosewater|rose water; 2 Ambergris; 2 Incense; 2 Sugar; 2 Cumin;
+3 Aloeswood|agarwood|oud; 3 Rhubarb|chinese rhubarb; 3 Opium; 3 Ginseng; 3 Galangal; 3 Cassia; 3 Benzoin; 3 Long pepper; 3 Cubeb|cubebs; 3 Civet; 3 Attar|attar of roses|perfume oil; 3 Coriander; 3 Tamarind; 3 Balsam|balm of gilead|balm;
+4 Theriac|treacle; 4 Spikenard|nard; 4 Mastic; 4 Senna; 4 Zedoary; 4 Bezoar
+? Places | Name a city on the Nile River (past or present).
+1 Cairo; 1 Luxor|thebes; 1 Aswan; 1 Khartoum;
+2 Memphis; 2 Giza; 2 Omdurman; 2 Juba; 2 Jinja; 2 Fustat; 2 Asyut; 2 Rosetta|rashid; 2 Damietta; 2 Edfu; 2 Kom Ombo; 2 Meroë|meroe; 2 Amarna|akhetaten; 2 Abu Simbel;
+3 Minya; 3 Sohag; 3 Qena; 3 Qus; 3 Esna; 3 Beni Suef; 3 Mansoura; 3 Napata; 3 Kerma; 3 Dongola; 3 Atbara; 3 Wadi Halfa; 3 Bahir Dar; 3 Wad Madani; 3 Kosti; 3 Malakal; 3 Nag Hammadi; 3 Shendi; 3 Bor;
+4 Akhmim; 4 Faras; 4 Berber; 4 Gondokoro; 4 Elephantine
+? Power | Name a ruler, dynasty, or group that ruled Egypt at some point in history.
+1 Pharaohs|pharaoh; 1 Cleopatra; 1 Tutankhamun|king tut; 1 Ramses II|ramesses ii|ramses|ramesses; 1 Ottomans|ottoman empire; 1 British|britain|united kingdom;
+2 Hatshepsut; 2 Akhenaten; 2 Khufu|cheops; 2 Ptolemies|ptolemaic dynasty|ptolemy; 2 Romans|roman empire; 2 Byzantines|byzantine empire; 2 Umayyads|umayyad caliphate; 2 Abbasids|abbasid caliphate; 2 Fatimids|fatimid caliphate; 2 Ayyubids|ayyubid dynasty; 2 Saladin|salah ad-din; 2 Mamluks|mamluk sultanate; 2 Baybars; 2 Napoleon|french|france; 2 Muhammad Ali|mehmet ali; 2 Gamal Abdel Nasser|nasser; 2 Anwar Sadat|sadat; 2 Hosni Mubarak|mubarak; 2 Alexander the Great; 2 Persians|achaemenids|persian empire; 2 King Farouk|farouk;
+3 Hyksos; 3 Kushites|nubians|25th dynasty; 3 Narmer|menes; 3 Thutmose III; 3 Ptolemy I|ptolemy i soter; 3 Rashidun Caliphate|rashidun; 3 Tulunids; 3 Ikhshidids; 3 Shajar al-Durr; 3 Qalawun; 3 Khedive Ismail|ismail pasha; 3 King Fuad|fuad i; 3 Abdel Fattah el-Sisi|sisi|el-sisi; 3 Mohamed Morsi|morsi; 3 Khafre; 3 Seti I; 3 Sneferu; 3 Djoser;
+4 Amr ibn al-As; 4 Al-Hakim; 4 Al-Mu'izz|al-muizz; 4 Qutuz; 4 Sultan Hasan; 4 Muhammad Naguib|naguib; 4 Sasanians|sassanids
+? Society | Name a job you would find in a port city.
+1 Sailor|sailors; 1 Merchant|trader; 1 Fisherman|fisher; 1 Captain|ship captain;
+2 Dockworker|stevedore|longshoreman|docker; 2 Porter; 2 Shipbuilder|shipwright; 2 Customs officer|customs official|tax collector; 2 Harbor master|harbourmaster|port master; 2 Pilot|harbor pilot; 2 Navigator; 2 Money changer; 2 Banker; 2 Broker; 2 Innkeeper; 2 Warehouse keeper|warehouse worker; 2 Clerk|scribe; 2 Interpreter|translator; 2 Guard; 2 Soldier; 2 Cook; 2 Baker; 2 Carpenter; 2 Ropemaker; 2 Sailmaker; 2 Fishmonger|fish seller; 2 Crane operator; 2 Lighthouse keeper; 2 Truck driver;
+3 Cooper|barrel maker; 3 Caulker; 3 Ship chandler|chandler; 3 Insurer|insurance agent; 3 Shipping agent|freight forwarder; 3 Tugboat captain|tug operator; 3 Rower|oarsman; 3 Net maker; 3 Tavern keeper; 3 Water carrier; 3 Moneylender; 3 Marine engineer; 3 Diver;
+4 Wharfinger; 4 Purser; 4 Boatswain|bosun; 4 Ballast heaver; 4 Stowage planner
+? Wild card | Name a dessert or sweet from the Middle East or North Africa.
+1 Baklava; 1 Turkish delight|lokum; 1 Halva|halwa|halvah; 1 Dates;
+2 Kunafa|knafeh|kanafeh|künefe; 2 Basbousa|revani|hareeseh; 2 Ma'amoul|maamoul; 2 Qatayef|atayef; 2 Umm Ali; 2 Muhallebi|mahalabia|muhallabia; 2 Luqaimat; 2 Zalabia|zlabia|zalabiya; 2 Rice pudding|roz bel laban|sutlac; 2 Ghraybeh|ghoriba; 2 Kahk; 2 Baghrir|beghrir;
+3 Sfenj; 3 Chebakia; 3 Makroudh|makrout; 3 Barazek; 3 Ashure|ashura|noah's pudding; 3 Sholeh zard; 3 Gaz|persian nougat; 3 Bastani|persian ice cream; 3 Sohan; 3 Faloodeh|paloodeh; 3 Halawet el jibn; 3 Mafroukeh; 3 Tulumba; 3 Lokma|loukoumades|awwamat; 3 Kadayif; 3 Fig jam|dried figs; 3 Sesame bars|sesame candy; 3 Gazelle horns|kaab el ghazal|cornes de gazelle;
+4 Sahlab|salep; 4 Meghli; 4 Mamounia; 4 Kleicha

@@ -324,3 +324,57 @@
 2 Wu Zetian|empress wu|wu zhao; 2 Isabella I of Castile|isabella of castile|isabella; 2 Hatshepsut; 2 Nzinga|njinga|queen nzinga|nzinga mbande; 2 Maria Theresa; 2 Mary I|bloody mary|mary tudor; 2 Mary, Queen of Scots|mary queen of scots|mary stuart; 2 Cixi|empress dowager cixi; 2 Nefertiti; 2 Anne Boleyn; 2 Liliuokalani|queen liliuokalani; 2 Razia Sultana|razia|raziya; 2 Queen of Sheba|sheba|makeda;
 3 Tamar of Georgia|queen tamar|tamar; 3 Amina of Zazzau|queen amina|amina; 3 Theodora|empress theodora; 3 Zenobia; 3 Seondeok|queen seondeok; 3 Margaret I of Denmark|margaret of denmark|margrethe i; 3 Jadwiga|hedwig of poland; 3 Christina of Sweden|queen christina|kristina; 3 Queen Anne; 3 Mary II; 3 Eleanor of Aquitaine; 3 Ranavalona I|ranavalona; 3 Nur Jahan; 3 Rani Lakshmibai|lakshmibai|rani of jhansi; 3 Trưng Sisters|trung sisters|hai ba trung|trung trac; 3 Boudica|boudicca; 3 Empress Matilda|matilda; 3 Irene of Athens|empress irene; 3 Himiko|queen himiko; 3 Empress Suiko|suiko; 3 Catherine of Aragon; 3 Empress Josephine|josephine|josephine bonaparte; 3 Mumtaz Mahal;
 4 Shajar al-Durr|shajarat al-durr; 4 Urraca of León|urraca; 4 Lý Chiêu Hoàng|ly chieu hoang; 4 Empress Nam Phương|nam phuong; 4 Empress Myeongseong|queen min|myeongseong; 4 Olga of Kiev|saint olga|olga; 4 Taytu Betul|empress taytu; 4 Zewditu|empress zewditu; 4 Queen Wilhelmina|wilhelmina; 4 Margrethe II; 4 Empress Elizabeth of Russia|elizabeth of russia|elizaveta; 4 Alexandra Feodorovna|empress alexandra; 4 Sobekneferu
+
+@voyage grandcanal | The Grain Fleet | The Yuan Grand Canal · Hangzhou to Dadu · c. 1293
+? Trade | Name a product made or sold in Chinese cities between 1200 and 1450.
+1 Silk; 1 Porcelain|china; 1 Tea; 1 Paper;
+2 Rice; 2 Salt; 2 Books|printed books; 2 Paper money|banknotes|jiaozi|chao; 2 Ceramics|pottery; 2 Lacquerware|lacquer; 2 Iron|iron tools; 2 Steel; 2 Cotton cloth|cotton; 2 Jade; 2 Gunpowder; 2 Fireworks; 2 Fans|folding fans; 2 Ink; 2 Noodles; 2 Tofu; 2 Rice wine|wine; 2 Sugar; 2 Copper coins|coins; 2 Medicine|herbal medicine|herbs; 2 Brocade|satin|embroidery;
+3 Celadon; 3 Umbrellas; 3 Calligraphy brushes|brushes|writing brushes; 3 Soy sauce; 3 Bronze mirrors|mirrors; 3 Compasses|compass; 3 Junks|ships; 3 Furniture; 3 Incense; 3 Paintings|scroll paintings|scrolls; 3 Hemp cloth|hemp; 3 Fish; 3 Pork; 3 Vinegar; 3 Ginger;
+4 Lanterns|paper lanterns; 4 Playing cards; 4 Woodblock prints|woodblock printing; 4 Tea bowls; 4 Plows|iron plows; 4 Bamboo goods|bamboo
+? Places | Name a canal anywhere in the world.
+1 Grand Canal|grand canal of china|beijing hangzhou grand canal; 1 Suez Canal|suez; 1 Panama Canal|panama;
+2 Erie Canal|erie; 2 Kiel Canal|kiel; 2 Corinth Canal|corinth; 2 Canal du Midi; 2 Manchester Ship Canal; 2 Venice canals|grand canal of venice|canal grande; 2 Amsterdam canals|grachten; 2 Saint Lawrence Seaway|st lawrence seaway;
+3 Rideau Canal|rideau; 3 Welland Canal|welland; 3 Bridgewater Canal; 3 Caledonian Canal; 3 Göta Canal|gota canal|göta kanal; 3 Main-Danube Canal|rhine-main-danube canal; 3 Volga-Don Canal; 3 White Sea-Baltic Canal|belomorkanal; 3 Moscow Canal; 3 Karakum Canal; 3 Lingqu Canal|lingqu; 3 Canal of the Pharaohs|ancient suez canal|necho canal; 3 Illinois and Michigan Canal; 3 Chesapeake and Delaware Canal; 3 Cape Cod Canal; 3 Leeds and Liverpool Canal; 3 Grand Union Canal; 3 Kennet and Avon Canal; 3 Mittelland Canal; 3 Canal de Castilla;
+4 Xerxes Canal; 4 Briare Canal; 4 Nahrawan Canal; 4 Vinh Te Canal|vĩnh tế canal; 4 Trollhätte Canal|trollhatte canal; 4 Houston Ship Channel
+? People | Name a person who lived in China, Korea, or Japan between 1200 and 1450.
+1 Kublai Khan|khubilai khan|kublai; 1 Zheng He; 1 Marco Polo;
+2 Hongwu Emperor|zhu yuanzhang|hongwu; 2 Yongle Emperor|zhu di|yongle; 2 Sejong the Great|king sejong|sejong; 2 Taejo of Joseon|yi seong-gye|yi seonggye; 2 Hojo Tokimune|tokimune; 2 Ashikaga Takauji|takauji; 2 Ashikaga Yoshimitsu|yoshimitsu; 2 Emperor Go-Daigo|go-daigo|godaigo; 2 Zeami|zeami motokiyo; 2 Nichiren; 2 Dogen; 2 Shinran;
+3 Chabi; 3 Guo Shoujing; 3 Huang Daopo; 3 Zhao Mengfu; 3 Huang Gongwang; 3 Ni Zan; 3 Guan Hanqing; 3 Luo Guanzhong; 3 Wen Tianxiang; 3 Phagspa|phags-pa|drogon chogyal phagpa; 3 Toghon Temur|toghon temür|huizong; 3 Hojo Masako|masako; 3 Kusunoki Masashige|masashige; 3 Kan'ami|kanami; 3 Yoshida Kenko|kenko; 3 Eisai|yosai; 3 Jang Yeong-sil|jang yeongsil; 3 Jeong Do-jeon|jeong dojeon; 3 Gongmin of Goryeo|king gongmin; 3 Choe Mu-seon|choe museon; 3 Il-yeon|ilyeon; 3 Taejong of Joseon|yi bang-won|taejong;
+4 Kamo no Chomei|kamo no chōmei; 4 Takezaki Suenaga|suenaga; 4 Wang Shifu; 4 Wu Zhen; 4 Wang Meng; 4 Shi Nai'an|shi naian; 4 Rabban Bar Sauma|bar sauma; 4 Choe Chung-heon|choe chungheon; 4 Ashikaga Yoshimasa|yoshimasa; 4 Ikkyu|ikkyū
+? Belief | Name a person, text, or idea connected with Confucianism, Neo-Confucianism, or Daoism.
+1 Confucius|kongzi|kong fuzi; 1 Laozi|lao tzu|lao tse; 1 Filial piety|xiao; 1 Yin and yang|yin yang|yin-yang;
+2 Mencius|mengzi; 2 Zhuangzi|chuang tzu; 2 Zhu Xi; 2 Analects|the analects|lunyu; 2 Dao De Jing|tao te ching|daodejing; 2 Dao|tao|the way; 2 Ren|benevolence|humaneness; 2 Li|ritual|propriety; 2 Junzi|gentleman|superior man; 2 Five relationships|five bonds; 2 Mandate of Heaven; 2 Civil service exam|civil service examinations|imperial examinations; 2 Ancestor veneration|ancestor worship; 2 Wu wei; 2 Qi|chi; 2 Four Books; 2 Five Classics;
+3 I Ching|book of changes|yijing; 3 Book of Songs|book of odes|shijing; 3 Book of Documents|shujing; 3 Spring and Autumn Annals; 3 Great Learning|daxue; 3 Doctrine of the Mean|zhongyong; 3 Xunzi; 3 Wang Yangming; 3 Cheng Yi; 3 Cheng Hao; 3 Zhou Dunyi; 3 Yi|righteousness; 3 Rectification of names|zhengming; 3 Eight Immortals; 3 Jade Emperor; 3 Taiji|supreme ultimate|tai chi; 3 Quanzhen|quanzhen school; 3 Celestial Masters|zhang daoling;
+4 Wang Chongyang; 4 Lu Jiuyuan|lu xiangshan; 4 Neidan|inner alchemy; 4 Xin|trustworthiness; 4 Zhi|wisdom; 4 Daozang|daoist canon
+? Wild card | Name a kind of noodle or dumpling.
+1 Ramen; 1 Pho|phở; 1 Spaghetti; 1 Dumplings|jiaozi; 1 Udon;
+2 Soba; 2 Lo mein; 2 Chow mein; 2 Rice noodles|rice vermicelli|vermicelli; 2 Glass noodles|cellophane noodles; 2 Pad thai; 2 Lasagna|lasagne; 2 Ravioli; 2 Gnocchi; 2 Pierogi|pierogies; 2 Wonton|wontons; 2 Xiaolongbao|soup dumplings; 2 Gyoza; 2 Mandu; 2 Momo|momos; 2 Dim sum; 2 Linguine; 2 Fettuccine; 2 Macaroni; 2 Egg noodles; 2 Bun|bún; 2 Hu tieu|hủ tiếu;
+3 Dan dan noodles|dandan noodles; 3 Lamian|hand-pulled noodles|la mian; 3 Har gow|har gao; 3 Shumai|siu mai; 3 Baozi|bao|steamed buns; 3 Tortellini; 3 Pelmeni; 3 Manti; 3 Khinkali; 3 Somen; 3 Japchae; 3 Naengmyeon; 3 Kalguksu; 3 Mi Quang|mì quảng; 3 Cao lau|cao lầu; 3 Laksa; 3 Pancit; 3 Mee goreng|mie goreng; 3 Khao soi; 3 Chow fun|ho fun|hor fun; 3 Spätzle|spaetzle; 3 Matzo ball|matzah ball;
+4 Kreplach; 4 Kishimen; 4 Vareniki|varenyky; 4 Banh bot loc|bánh bột lọc; 4 Banh canh|bánh canh; 4 Biangbiang noodles|biang biang; 4 Zhajiangmian
+
+@voyage malacca | The Prince Who Founded Malacca | Parameswara · Palembang to Nanjing · c. 1390–1411
+? Trade | Name a good that passed through the Strait of Malacca between 1200 and 1450.
+1 Pepper; 1 Silk; 1 Porcelain|china; 1 Spices; 1 Gold;
+2 Cloves; 2 Nutmeg; 2 Mace; 2 Cinnamon; 2 Tin; 2 Sandalwood; 2 Camphor; 2 Cotton cloth|cotton textiles|indian cloth|textiles|cotton; 2 Rice; 2 Ivory; 2 Pearls; 2 Ginger; 2 Silver; 2 Copper; 2 Iron;
+3 Aloeswood|agarwood|oud|eaglewood; 3 Benzoin; 3 Tortoiseshell; 3 Lacquerware; 3 Sugar; 3 Indigo; 3 Sappanwood|brazilwood; 3 Cardamom; 3 Rubies|gems|gemstones; 3 Glass beads|beads; 3 Coins|copper coins; 3 Ceramics|pottery; 3 Rattan;
+4 Resin|damar; 4 Brocade; 4 Coral; 4 Kingfisher feathers|feathers
+? Places | Name a city or port in Southeast Asia (past or present).
+1 Singapore|temasek; 1 Bangkok; 1 Hanoi|thang long; 1 Ho Chi Minh City|saigon|hcmc; 1 Jakarta|batavia; 1 Manila; 1 Kuala Lumpur;
+2 Malacca|melaka; 2 Yangon|rangoon; 2 Phnom Penh; 2 Vientiane; 2 Angkor; 2 Ayutthaya; 2 Hue|huế; 2 Hoi An|hội an; 2 Da Nang|đà nẵng; 2 Penang|george town; 2 Cebu; 2 Mandalay; 2 Bagan|pagan; 2 Palembang; 2 Surabaya; 2 Chiang Mai; 2 Luang Prabang; 2 Hai Phong|haiphong; 2 Can Tho|cần thơ;
+3 Sukhothai; 3 Bandar Seri Begawan; 3 Dili; 3 Makassar; 3 Medan; 3 Bandung; 3 Yogyakarta; 3 Semarang; 3 Banda Aceh|aceh; 3 Pattani; 3 Qui Nhon|quy nhơn; 3 Vijaya; 3 Pegu|bago; 3 Johor Bahru; 3 Kuching; 3 Kota Kinabalu; 3 Davao; 3 Phuket; 3 Nha Trang; 3 Vung Tau|vũng tàu; 3 Ambon; 3 Ternate; 3 Banten;
+4 Oc Eo|óc eo; 4 Pasai|samudera pasai; 4 Trowulan; 4 Tuban; 4 Gresik; 4 Demak; 4 Mergui|myeik; 4 Pho Hien|phố hiến; 4 Vat Phou|wat phu
+? Power | Name a state ruled by Muslims that existed between 1200 and 1450.
+1 Delhi Sultanate; 1 Mali Empire|mali; 1 Ottoman Empire|ottomans;
+2 Mamluk Sultanate|mamluks; 2 Malacca Sultanate; 2 Abbasid Caliphate|abbasids; 2 Ilkhanate; 2 Golden Horde; 2 Timurid Empire|timurids; 2 Ayyubid Sultanate|ayyubids; 2 Sultanate of Rum|rum seljuks; 2 Emirate of Granada|nasrid kingdom|granada|nasrids; 2 Kilwa Sultanate|kilwa; 2 Bengal Sultanate; 2 Bahmani Sultanate|bahmani;
+3 Chagatai Khanate; 3 Samudera Pasai|pasai; 3 Almohad Caliphate|almohads; 3 Marinid Sultanate|marinids; 3 Hafsid dynasty|hafsids; 3 Zayyanid dynasty|zayyanids|kingdom of tlemcen; 3 Rasulid dynasty|rasulids; 3 Adal Sultanate|adal; 3 Ifat Sultanate|ifat; 3 Gujarat Sultanate; 3 Jaunpur Sultanate; 3 Malwa Sultanate; 3 Kashmir Sultanate; 3 Kanem-Bornu|kanem|bornu; 3 Khwarazmian Empire|khwarazm; 3 Ghurid dynasty|ghurids; 3 Mogadishu Sultanate|mogadishu;
+4 Sulu Sultanate|sulu; 4 Aq Qoyunlu; 4 Kara Qoyunlu|qara qoyunlu; 4 Jalayirids; 4 Muzaffarids; 4 Karamanids; 4 Kingdom of Hormuz|hormuz; 4 Ajuran Sultanate|ajuran
+? Tech | Name something sailors used to find their way at sea before 1500.
+1 Compass|magnetic compass; 1 Stars; 1 Maps|charts|sea charts; 1 Sun;
+2 North Star|polaris|pole star; 2 Astrolabe|mariner's astrolabe; 2 Monsoon winds|monsoons|winds; 2 Landmarks|coastlines|the coast; 2 Moon; 2 Ocean currents|currents; 2 Birds|sea birds; 2 Lighthouses;
+3 Portolan charts|portolans; 3 Lead line|sounding line|depth soundings; 3 Kamal; 3 Quadrant; 3 Sandglass|hourglass; 3 Dead reckoning; 3 Southern Cross; 3 Star compass; 3 Waves|ocean swells|swells; 3 Clouds; 3 Lodestone|magnetized needle; 3 Pilots|local pilots; 3 Rutters|sailing directions|roteiros;
+4 Mao Kun map; 4 Stick charts|marshall islands stick charts; 4 Wind rose|compass rose
+? Wild card | Name a kind of tree.
+1 Oak; 1 Pine; 1 Palm|palm tree; 1 Maple; 1 Apple|apple tree; 1 Coconut palm|coconut tree;
+2 Teak; 2 Mahogany; 2 Banyan; 2 Baobab; 2 Eucalyptus; 2 Cedar; 2 Cypress; 2 Fir; 2 Spruce; 2 Birch; 2 Willow; 2 Elm; 2 Ash; 2 Beech; 2 Redwood; 2 Sequoia; 2 Olive; 2 Mango; 2 Cherry; 2 Orange;
+3 Magnolia; 3 Rubber tree; 3 Sandalwood; 3 Ebony; 3 Rosewood; 3 Acacia; 3 Juniper; 3 Larch; 3 Yew; 3 Sycamore; 3 Poplar; 3 Aspen; 3 Chestnut; 3 Walnut; 3 Ginkgo; 3 Durian; 3 Jackfruit; 3 Lychee; 3 Kapok; 3 Mangrove; 3 Neem; 3 Bodhi tree|peepal|sacred fig|pipal; 3 Fig; 3 Date palm; 3 Almond; 3 Lemon; 3 Pear; 3 Peach; 3 Plum; 3 Cacao|cocoa tree; 3 Cinnamon; 3 Camphor tree|camphor laurel;
+4 Dragon's blood tree|dragon blood tree; 4 Joshua tree; 4 Sal; 4 Cinchona; 4 Cork oak; 4 Linden|lime tree; 4 Hornbeam; 4 Alder; 4 Hemlock

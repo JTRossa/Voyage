@@ -323,3 +323,57 @@
 2 Xu|hsu; 2 Sun|suen; 2 Ma; 2 Zhu|chu; 2 Hu|woo; 2 Guo|kwok; 2 He|ho; 2 Lin|lam; 2 Gao|ko; 2 Luo|law|lo; 2 Zheng; 2 Liang|leung; 2 Xie|tse|hsieh; 2 Song|sung; 2 Tang|tong; 2 Han; 2 Feng|fung; 2 Deng; 2 Cao|tso; 2 Peng|pang;
 3 Zeng|tsang; 3 Xiao|siu; 3 Tian; 3 Dong|tung; 3 Pan|poon; 3 Yuan|yuen; 3 Cai|choi|tsai; 3 Jiang; 3 Yu; 3 Du; 3 Ye|yip; 3 Cheng; 3 Wei; 3 Su; 3 Lu; 3 Ding|ting; 3 Shen; 3 Ren; 3 Yao; 3 Fu; 3 Zhong|chung; 3 Cui|tsui; 3 Tan|tam; 3 Fan; 3 Kong; 3 Qian; 3 Bai; 3 Lei; 3 Hou; 3 Shi; 3 Long; 3 Mao;
 4 Wan; 4 Duan; 4 Hao; 4 Qin; 4 Gu; 4 Mo; 4 Mei; 4 Meng; 4 Qiu; 4 Xiong; 4 Jin; 4 Lai; 4 Kang; 4 Yin; 4 Yan; 4 Shao; 4 Fang; 4 Jia; 4 Xue; 4 Xia; 4 Wen; 4 Qi; 4 Ouyang; 4 Sima; 4 Zhuge
+
+@voyage bose | The Submarine Journey | Subhas Chandra Bose · Kiel to Tokyo · 1943
+? Power | Name a country that stayed neutral for all or most of World War II.
+1 Switzerland; 1 Sweden; 1 Spain; 1 Portugal; 1 Ireland;
+2 Turkey|türkiye; 2 Vatican City|vatican|holy see; 2 Liechtenstein; 2 Andorra; 2 Argentina; 2 Afghanistan; 2 Saudi Arabia;
+3 San Marino; 3 Chile; 3 Uruguay; 3 Paraguay; 3 Venezuela; 3 Peru; 3 Ecuador; 3 Egypt; 3 Iceland; 3 Yemen;
+4 Tibet; 4 Monaco; 4 Bhutan
+? Tech | Name a ship, weapon, or technology used in naval warfare in the 1900s.
+1 Submarine|u-boat|u-boats; 1 Torpedo|torpedoes; 1 Aircraft carrier; 1 Battleship; 1 Radar;
+2 Sonar|asdic; 2 Depth charge|depth charges; 2 Naval mine|sea mine|mines; 2 Destroyer; 2 Cruiser; 2 Dreadnought; 2 Frigate; 2 Corvette; 2 Minesweeper; 2 Convoy|convoys; 2 Periscope; 2 Torpedo boat|pt boat; 2 Landing craft|higgins boat; 2 Seaplane|flying boat; 2 Naval guns|cannons; 2 Enigma machine|enigma; 2 Missiles|cruise missiles|anti-ship missiles; 2 Nuclear submarine; 2 Fighter planes|dive bombers|torpedo bombers;
+3 Hydrophone; 3 Snorkel|schnorchel; 3 Escort carrier; 3 Battlecruiser; 3 Hedgehog; 3 Dazzle camouflage|camouflage; 3 Leigh light; 3 Huff-Duff|hf/df|direction finding; 3 Codebreaking|ultra|purple; 3 Midget submarine; 3 Kaiten; 3 Amphibious tractor|amtrac|lvt; 3 Hovercraft; 3 Ballistic missile submarine|polaris|trident; 3 Helicopter|helicopters; 3 Barrage balloon; 3 Smoke screen; 3 Degaussing;
+4 Q-ship; 4 Paravane; 4 Squid; 4 Proximity fuze|vt fuze; 4 Long Lance|type 93 torpedo
+? Geography | Name a cape, island, sea, or strait you would pass sailing around Africa.
+1 Cape of Good Hope; 1 Madagascar; 1 Strait of Gibraltar|gibraltar; 1 Red Sea; 1 Suez Canal;
+2 Cape Agulhas; 2 Canary Islands|tenerife|gran canaria; 2 Cape Verde|cabo verde; 2 Madeira; 2 Mauritius; 2 Réunion|reunion; 2 Comoros; 2 Zanzibar; 2 Seychelles; 2 Socotra; 2 Gulf of Guinea; 2 Mozambique Channel; 2 Gulf of Aden; 2 Bab-el-Mandeb|bab el mandeb; 2 Arabian Sea; 2 Indian Ocean; 2 Atlantic Ocean|atlantic; 2 Mediterranean Sea|mediterranean; 2 Saint Helena|st helena; 2 Ascension Island|ascension; 2 São Tomé|sao tome; 2 Bioko|fernando po;
+3 Cape Bojador; 3 Cape Blanc|cap blanc|ras nouadhibou; 3 Cape Guardafui; 3 Cape Point; 3 Skeleton Coast; 3 Príncipe|principe; 3 Annobón|annobon; 3 Pemba; 3 Mafia Island; 3 Bazaruto; 3 False Bay; 3 Walvis Bay; 3 Cape Palmas; 3 Cape Three Points; 3 Bay of Biscay; 3 Bijagós Islands|bissagos islands; 3 Gorée|goree; 3 Lamu; 3 Mayotte; 3 Cape Verde peninsula|cap-vert|dakar; 3 Gulf of Suez;
+4 Cape Lopez; 4 Cape Frio; 4 Cape Delgado; 4 Ras Hafun; 4 Europa Island; 4 Aldabra
+? Economy | Name a natural resource that Germany or Japan wanted to control during World War II.
+1 Oil|petroleum; 1 Rubber; 1 Coal; 1 Iron|iron ore;
+2 Food|grain|wheat; 2 Rice; 2 Tin; 2 Bauxite|aluminum|aluminium; 2 Copper; 2 Nickel; 2 Chromium|chrome; 2 Manganese; 2 Tungsten|wolfram; 2 Timber|wood; 2 Land|farmland|lebensraum; 2 Steel;
+3 Quinine|cinchona; 3 Soybeans|soya; 3 Molybdenum; 3 Zinc; 3 Lead; 3 Cotton; 3 Sugar; 3 Natural gas; 3 Magnesium; 3 Fish|fisheries;
+4 Cobalt; 4 Uranium; 4 Wolframite|scheelite
+? Wild card | Name something you can find on a beach.
+1 Sand; 1 Shells|seashells; 1 Waves; 1 Crabs|crab;
+2 Seaweed; 2 Rocks|pebbles|stones; 2 Beach umbrella|umbrellas; 2 Towels|beach towel; 2 Sunscreen; 2 Sandcastle|sandcastles; 2 Lifeguard; 2 Driftwood; 2 Starfish|sea star; 2 Seagulls|gulls; 2 Palm trees; 2 Jellyfish; 2 Coconuts; 2 Surfboard|surfers; 2 Boats; 2 Footprints; 2 Bucket and spade|buckets|spades; 2 Sunglasses; 2 Beach ball; 2 Volleyball net|beach volleyball; 2 Pier; 2 Lighthouse; 2 Dunes|sand dunes; 2 Swimsuits|swimmers; 2 Kites; 2 Ice cream; 2 Sea turtles|turtles; 2 Deck chairs|sun loungers|beach chairs;
+3 Sand dollars; 3 Barnacles; 3 Clams; 3 Oysters; 3 Mussels; 3 Hermit crab; 3 Coral; 3 Sea glass; 3 Tide pools|rock pools; 3 Cliffs; 3 Flags; 3 Seals; 3 Pelicans; 3 Sandpipers; 3 Kelp; 3 Plastic|trash|litter; 3 Fishing nets; 3 Bonfire; 3 Lifebuoy|life ring; 3 Cabana|beach hut; 3 Snorkel;
+4 Mangroves; 4 Groyne|breakwater; 4 Sea urchin; 4 Cuttlebone; 4 Mermaid's purse
+
+@voyage convoy | The Road to Murmansk | The Arctic convoys · Loch Ewe to Murmansk · 1941–1945
+? Places | Name a city or region in Scandinavia, Finland, or Iceland.
+1 Oslo; 1 Stockholm; 1 Copenhagen; 1 Helsinki; 1 Reykjavík|reykjavik;
+2 Bergen; 2 Trondheim; 2 Tromsø|tromso; 2 Narvik; 2 Stavanger; 2 Gothenburg|göteborg|goteborg; 2 Malmö|malmo; 2 Uppsala; 2 Kiruna; 2 Aarhus; 2 Odense; 2 Turku; 2 Tampere; 2 Oulu; 2 Rovaniemi; 2 Akureyri; 2 Lapland|sápmi|sapmi; 2 Svalbard|spitsbergen; 2 Lofoten; 2 Jutland; 2 Gotland; 2 Faroe Islands|faroes;
+3 Åland|aland islands; 3 Bornholm; 3 Karelia; 3 Hammerfest; 3 Kirkenes; 3 Bodø|bodo; 3 Lund; 3 Linköping|linkoping; 3 Espoo; 3 Vaasa; 3 Roskilde; 3 Lillehammer; 3 Ålesund|alesund; 3 Kristiansand; 3 Skagen; 3 Zealand|sjælland|sjaelland; 3 Funen|fyn; 3 Scania|skåne|skane; 3 Västerås|vasteras; 3 Örebro|orebro; 3 Visby; 3 Lahti; 3 Kuopio; 3 Jyväskylä|jyvaskyla; 3 Hafnarfjörður|hafnarfjordur; 3 Westfjords; 3 Finnmark; 3 Nordland; 3 Telemark;
+4 Vardø|vardo; 4 Alta; 4 Harstad; 4 Luleå|lulea; 4 Umeå|umea; 4 Sundsvall; 4 Esbjerg; 4 Aalborg; 4 Helsingør|elsinore|helsingor; 4 Porvoo; 4 Ísafjörður|isafjordur; 4 Húsavík|husavik
+? Economy | Name something the United States sent to its allies through Lend-Lease.
+1 Tanks; 1 Trucks; 1 Airplanes|aircraft|planes; 1 Food;
+2 Jeeps; 2 Oil|fuel|gasoline|petrol; 2 Weapons|guns|rifles; 2 Ammunition; 2 Ships|warships|destroyers; 2 Boots; 2 Uniforms|clothing; 2 Canned meat|spam; 2 Locomotives|trains; 2 Railcars|railway cars; 2 Steel; 2 Aluminum|aluminium; 2 Radios; 2 Telephone wire|telephones|field telephones; 2 Medicine|medical supplies; 2 Wheat|flour; 2 Sugar; 2 Explosives; 2 Machine tools; 2 Tires|tyres; 2 Motorcycles; 2 Copper; 2 Chemicals;
+3 Studebaker trucks|studebakers; 3 Liberty ships; 3 Sherman tanks|shermans; 3 P-39 Airacobra|airacobra; 3 P-40|kittyhawk|tomahawk; 3 Willys jeeps|willys mb; 3 Dried eggs|powdered eggs; 3 Butter; 3 Lard; 3 Cotton; 3 Leather; 3 Rails|steel rails; 3 Bulldozers; 3 Generators; 3 Radar sets|radar; 3 Avgas|aviation fuel; 3 Tractors;
+4 A-20 Havoc|douglas boston; 4 B-25 Mitchell; 4 C-47|dakota; 4 Catalina|pby catalina; 4 Half-tracks|halftracks
+? Geography | Name a sea, ocean, or gulf that touches Europe.
+1 Atlantic Ocean|atlantic; 1 Mediterranean Sea|mediterranean; 1 North Sea; 1 Baltic Sea|baltic; 1 Black Sea;
+2 Arctic Ocean|arctic; 2 Caspian Sea|caspian; 2 Barents Sea; 2 Norwegian Sea; 2 White Sea; 2 Adriatic Sea|adriatic; 2 Aegean Sea|aegean; 2 Ionian Sea|ionian; 2 Tyrrhenian Sea|tyrrhenian; 2 Irish Sea; 2 English Channel|la manche|the channel; 2 Bay of Biscay; 2 Sea of Azov|azov; 2 Gulf of Finland; 2 Gulf of Bothnia; 2 Sea of Marmara|marmara;
+3 Ligurian Sea; 3 Balearic Sea; 3 Alboran Sea; 3 Celtic Sea; 3 Kara Sea; 3 Greenland Sea; 3 Wadden Sea; 3 Gulf of Riga; 3 Kattegat; 3 Skagerrak; 3 Gulf of Lion|golfe du lion; 3 Sea of Crete|cretan sea; 3 Levantine Sea; 3 Gulf of Genoa; 3 Gulf of Corinth; 3 Gulf of Taranto; 3 Bristol Channel; 3 Sea of the Hebrides;
+4 Pechora Sea; 4 Bothnian Sea; 4 Archipelago Sea; 4 Thracian Sea; 4 Myrtoan Sea; 4 Sea of Sardinia; 4 Gulf of Cádiz|gulf of cadiz
+? Tech | Name a vehicle used on land during World War II.
+1 Tank|tanks; 1 Jeep; 1 Truck|lorry; 1 Motorcycle;
+2 Half-track|halftrack; 2 Armored car|armoured car; 2 Train|armored train|locomotive; 2 Bicycle; 2 Sherman tank|sherman|m4 sherman; 2 T-34; 2 Tiger tank|tiger; 2 Panther tank|panther; 2 Panzer; 2 Katyusha; 2 Ambulance; 2 DUKW|duck|amphibious truck; 2 Tank destroyer; 2 Self-propelled gun|assault gun|stug; 2 Horse-drawn wagon|horses|horse cart; 2 Bulldozer; 2 Tractor;
+3 Kübelwagen|kubelwagen; 3 Schwimmwagen; 3 Bren carrier|universal carrier; 3 Studebaker truck|studebaker; 3 Churchill tank|churchill; 3 Matilda tank|matilda; 3 Cromwell tank|cromwell; 3 KV-1|kv tank; 3 IS-2; 3 M3 Lee|m3 grant|lee; 3 M3 Stuart|stuart; 3 Type 95 Ha-Go|ha-go; 3 Type 97 Chi-Ha|chi-ha; 3 Sd.Kfz. 251|sdkfz 251|hanomag; 3 Staff car; 3 Armored personnel carrier|apc; 3 Kettenkrad; 3 BMW R75|r75; 3 Elefant|ferdinand; 3 Hetzer; 3 Opel Blitz; 3 GAZ-AA|gaz truck;
+4 Goliath tracked mine|goliath; 4 Maus; 4 SU-76; 4 Crusader tank|crusader; 4 Hobart's Funnies|funnies; 4 Snow cat|m29 weasel|weasel
+? Wild card | Name a winter sport.
+1 Skiing; 1 Ice skating|skating; 1 Ice hockey|hockey; 1 Snowboarding;
+2 Figure skating; 2 Speed skating; 2 Curling; 2 Bobsled|bobsleigh; 2 Luge; 2 Skeleton; 2 Ski jumping; 2 Biathlon; 2 Cross-country skiing|nordic skiing; 2 Alpine skiing|downhill|downhill skiing; 2 Freestyle skiing; 2 Sledding|tobogganing|sledging; 2 Dog sledding|mushing; 2 Short track|short track speed skating; 2 Slalom|giant slalom;
+3 Nordic combined; 3 Snowshoeing; 3 Ice climbing; 3 Bandy; 3 Moguls; 3 Super-G|super g; 3 Halfpipe|half-pipe; 3 Ice dancing; 3 Ski mountaineering|ski touring; 3 Snowmobiling|snowmobile racing; 3 Big air; 3 Ski cross; 3 Snowboard cross|boardercross; 3 Slopestyle; 3 Aerials; 3 Ice fishing; 3 Para ice hockey|sled hockey; 3 Kite skiing|snowkiting;
+4 Skijoring; 4 Ice yachting|ice sailing; 4 Ringette; 4 Skibobbing|ski bob; 4 Military patrol; 4 Ice stock sport|eisstock

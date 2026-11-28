@@ -324,3 +324,57 @@
 2 Samurai; 2 Sumo; 2 Karaoke; 2 Video games; 2 Robots|robotics; 2 Pokémon|pokemon; 2 Hello Kitty|sanrio; 2 Kimono; 2 Matcha|green tea; 2 Hot springs|onsen; 2 Vending machines; 2 Cars; 2 Electronics; 2 Honda; 2 Studio Ghibli|ghibli; 2 Tokyo; 2 Tempura; 2 Origami; 2 Sake;
 3 Capsule hotels; 3 J-pop|jpop; 3 Wagyu|kobe beef; 3 Emoji; 3 Mitsubishi; 3 Panasonic; 3 Canon; 3 Nikon; 3 Yamaha; 3 Uniqlo; 3 Super Mario|mario; 3 Godzilla; 3 Bonsai; 3 Karate; 3 Judo; 3 Ninja; 3 Geisha; 3 Lexus; 3 Nissan; 3 Mazda; 3 Subaru; 3 Suzuki; 3 Cosplay; 3 PlayStation; 3 High-tech toilets|smart toilets|toto; 3 Shibuya Crossing; 3 Wasabi; 3 Miso soup|miso; 3 Udon; 3 Takoyaki; 3 Bento; 3 Kawaii; 3 Zen gardens; 3 Kyoto;
 4 Seiko; 4 Casio; 4 Toshiba; 4 Hitachi; 4 Fujifilm; 4 Shiseido; 4 Muji; 4 Daiso; 4 Final Fantasy|square enix; 4 Sega; 4 Bandai; 4 Tamagotchi; 4 Gundam; 4 Dragon Ball; 4 One Piece; 4 Naruto; 4 Totoro; 4 Pikachu
+
+@voyage askia | The Askia's Hajj | Askia Muhammad of Songhai · Gao to Mecca · 1496–1497
+? Power | Name an African empire, kingdom, or state that existed between 1450 and 1750.
+1 Songhai Empire|songhai; 1 Kingdom of Kongo|kongo; 1 Ethiopian Empire|ethiopia|abyssinia; 1 Kingdom of Benin|benin;
+2 Ashanti Empire|asante|ashanti; 2 Oyo Empire|oyo; 2 Dahomey; 2 Ndongo; 2 Mali Empire|mali; 2 Kanem-Bornu|bornu; 2 Mutapa|monomotapa|mwenemutapa; 2 Adal Sultanate|adal; 2 Kilwa Sultanate|kilwa; 2 Morocco|saadi dynasty|alaouite dynasty; 2 Funj Sultanate|sennar|funj; 2 Hausa states|hausa kingdoms|kano|katsina|zazzau|zaria; 2 Mamluk Sultanate|mamluks; 2 Ottoman Egypt|ottoman empire;
+3 Ajuran Sultanate|ajuran; 3 Darfur Sultanate|darfur; 3 Wadai; 3 Regency of Algiers|algiers; 3 Tunis|beylik of tunis; 3 Tripoli|tripolitania; 3 Jolof Empire|jolof|wolof; 3 Kaabu; 3 Luba Empire|luba; 3 Lunda Empire|lunda; 3 Kuba Kingdom|kuba; 3 Buganda; 3 Bunyoro; 3 Rwanda; 3 Burundi; 3 Merina; 3 Loango; 3 Matamba; 3 Rozvi Empire|rozvi; 3 Denkyira; 3 Akwamu; 3 Bamana Empire|segou|bambara empire; 3 Imamate of Futa Jallon|futa jallon|fouta djallon; 3 Futa Toro; 3 Kingdom of Kaffa|kaffa; 3 Swahili city-states|mombasa|malindi;
+4 Kazembe; 4 Bamum; 4 Ennarea; 4 Gonja; 4 Kong Empire|kong
+? Places | Name a city or town in or on the edge of the Sahara (past or present).
+1 Timbuktu|tombouctou; 1 Cairo;
+2 Gao; 2 Agadez; 2 Tamanrasset; 2 Ghardaïa|ghardaia; 2 Siwa; 2 Nouakchott; 2 Sijilmasa; 2 Chinguetti; 2 Ouarzazate; 2 Tindouf|tinduf; 2 Laayoune|el aaiun; 2 Ghadames;
+3 Walata|oualata; 3 Taghaza; 3 Murzuk|murzuq; 3 Sabha|sebha; 3 Kufra; 3 Ouargla; 3 Bilma; 3 Zagora; 3 Ouadane; 3 Atar; 3 Tessalit; 3 Kidal; 3 Arlit; 3 Awdaghust|aoudaghost; 3 Faya-Largeau|faya; 3 El Oued; 3 Biskra; 3 Touggourt; 3 Dakhla; 3 Smara; 3 Ghat; 3 Merzouga; 3 Tozeur; 3 Kharga; 3 In Salah; 3 Timimoun; 3 Djanet; 3 Taoudenni; 3 Aswan;
+4 Takedda; 4 Ubari|awbari; 4 Erfoud; 4 Tidjikja; 4 Douz; 4 Hassi Messaoud
+? Economy | Name a way that rulers or empires collected taxes, tribute, or revenue between 1450 and 1750.
+1 Taxes|land tax; 1 Tribute; 1 Jizya;
+2 Zamindars|zamindar system|zamindari; 2 Tax farming|iltizam|tax farmers; 2 Timar|timar system; 2 Devshirme; 2 Customs duties|tariffs|tolls; 2 Census; 2 Tributary system|tribute system; 2 Forced labor|corvée|corvee; 2 Mita|mit'a; 2 Encomienda; 2 Tithe; 2 Salt tax; 2 Poll tax|head tax;
+3 Jagirs|jagir; 3 Mansabdars|mansabdari system; 3 Kharaj; 3 Zakat; 3 Yasak|fur tribute; 3 Single whip reform|single whip; 3 Land surveys|cadastral surveys; 3 Rice tax|koku; 3 Monopolies|royal monopolies; 3 Excise taxes|excise; 3 Sales tax|alcabala; 3 Quinto|royal fifth; 3 Selling offices|sale of offices;
+4 Zabt; 4 Dahsala; 4 Chauth; 4 Sardeshmukhi; 4 Taille; 4 Gabelle
+? Society | Name an elite military unit or type of soldier from history.
+1 Samurai; 1 Knights; 1 Janissaries; 1 Spartans;
+2 Mamluks; 2 Sipahis|spahis; 2 Legionaries|roman legion|legionnaires; 2 Praetorian Guard; 2 Immortals|persian immortals; 2 Cossacks; 2 Streltsy; 2 Musketeers; 2 Archers|longbowmen|bowmen; 2 Crossbowmen; 2 Cavalry; 2 Hussars|winged hussars; 2 Dragoons; 2 Grenadiers; 2 Gurkhas; 2 Sepoys; 2 Conquistadors; 2 Ninja; 2 Hoplites; 2 Pikemen; 2 Marines; 2 Swiss Guard|swiss pikemen; 2 Eight Banners|bannermen; 2 Redcoats; 2 Minutemen; 2 Foreign Legion|french foreign legion; 2 Navy SEALs|seals; 2 Paratroopers;
+3 Cuirassiers; 3 Landsknechte|landsknecht; 3 Tercios; 3 Zouaves; 3 Rangers; 3 Commandos; 3 SAS|special air service; 3 Green Berets; 3 Varangian Guard; 3 Huscarls|housecarls; 3 Berserkers; 3 Akıncı|akinji|akinci; 3 Qizilbash; 3 Ashigaru; 3 Rajputs; 3 Jaguar warriors|eagle warriors; 3 Agojie|dahomey amazons|mino; 3 Ghulams; 3 Khalsa; 3 Lancers; 3 Rifles|riflemen;
+4 Azaps; 4 Silahdars|silahdar; 4 Companions|hetairoi; 4 Cataphracts; 4 Bashi-bazouks
+? Wild card | Name a breed of horse or a famous horse from history.
+1 Arabian|arabian horse; 1 Mustang; 1 Thoroughbred; 1 Pony;
+2 Clydesdale; 2 Shire; 2 Appaloosa; 2 Quarter Horse; 2 Mongolian horse; 2 Akhal-Teke; 2 Andalusian; 2 Lipizzaner|lipizzan; 2 Friesian; 2 Percheron; 2 Shetland pony|shetland; 2 Barb|barb horse; 2 Morgan; 2 Paint horse|pinto; 2 Palomino; 2 Bucephalus; 2 Secretariat; 2 Seabiscuit; 2 Przewalski's horse|przewalski|takhi;
+3 Belgian|brabant; 3 Hanoverian; 3 Welsh pony; 3 Icelandic horse; 3 Marwari; 3 Kathiawari; 3 Fjord horse|norwegian fjord; 3 Haflinger; 3 Tennessee Walker|tennessee walking horse; 3 Standardbred; 3 Trakehner; 3 Connemara; 3 Criollo; 3 Paso Fino; 3 Lusitano; 3 Ferghana horses|heavenly horses; 3 Marengo; 3 Copenhagen; 3 Traveller; 3 Red Hare|chitu; 3 Incitatus; 3 Comanche; 3 Phar Lap;
+4 Turkoman horse; 4 Karabakh horse; 4 Dutch Warmblood|warmblood; 4 Exmoor pony; 4 Falabella; 4 Byerley Turk; 4 Darley Arabian; 4 Godolphin Arabian
+
+@voyage kashmir | The Emperor's Summer Garden | Jahangir and Nur Jahan · Agra to Srinagar · 1620
+? Culture | Name a garden, palace, fort, mosque, or tomb built by the Mughals.
+1 Taj Mahal; 1 Red Fort|lal qila;
+2 Agra Fort; 2 Fatehpur Sikri; 2 Humayun's Tomb|humayuns tomb; 2 Jama Masjid; 2 Shalimar Gardens|shalimar bagh|shalimar; 2 Badshahi Mosque; 2 Lahore Fort; 2 Buland Darwaza; 2 Tomb of Akbar|akbar's tomb|sikandra; 2 Tomb of Itimad-ud-Daulah|itimad ud daulah|baby taj; 2 Bibi Ka Maqbara; 2 Diwan-i-Khas|diwan i khas; 2 Diwan-i-Am|diwan i am;
+3 Nishat Bagh; 3 Tomb of Jahangir|jahangir's tomb; 3 Wazir Khan Mosque; 3 Moti Masjid|pearl mosque; 3 Panch Mahal; 3 Chashme Shahi; 3 Pari Mahal; 3 Mehtab Bagh; 3 Ram Bagh|aram bagh; 3 Allahabad Fort; 3 Hiran Minar; 3 Sheesh Mahal; 3 Shahi Hammam; 3 Safdarjung's Tomb|safdarjung tomb; 3 Purana Qila; 3 Shah Jahan Mosque|thatta mosque; 3 Verinag; 3 Achabal; 3 Jahangiri Mahal;
+4 Tomb of Mariam-uz-Zamani|mariam's tomb; 4 Khan-i-Khana's Tomb|abdul rahim khan-i-khana tomb; 4 Chauburji; 4 Pinjore Gardens|yadavindra gardens; 4 Lalbagh Fort|lalbagh
+? Belief | Name a person, place, practice, or idea connected with Sikhism.
+1 Guru Nanak|nanak; 1 Golden Temple|harmandir sahib|darbar sahib; 1 Guru Granth Sahib|adi granth; 1 Turban|dastar;
+2 Guru Gobind Singh|gobind singh; 2 Amritsar; 2 Gurdwara; 2 Khalsa; 2 Langar|community kitchen; 2 Five Ks|five kakkars; 2 Kirpan; 2 Kara|steel bracelet; 2 Kesh|uncut hair; 2 Kanga|comb; 2 Kachera; 2 Waheguru; 2 Ik Onkar|ek onkar; 2 Singh; 2 Kaur; 2 Punjab; 2 Vaisakhi|baisakhi; 2 Seva|sewa|selfless service; 2 Equality; 2 Gurus|ten gurus;
+3 Guru Angad; 3 Guru Amar Das; 3 Guru Ram Das; 3 Guru Arjan|guru arjan dev; 3 Guru Hargobind|guru har gobind; 3 Guru Har Rai; 3 Guru Har Krishan; 3 Guru Tegh Bahadur; 3 Gurmukhi; 3 Akal Takht; 3 Nankana Sahib; 3 Kartarpur; 3 Ardas; 3 Japji Sahib|japji; 3 Mool Mantar|mul mantar; 3 Amrit|amrit sanchar|amrit ceremony; 3 Ranjit Singh|maharaja ranjit singh; 3 Bandi Chhor Divas; 3 Hola Mohalla; 3 Granthi; 3 Nishan Sahib;
+4 Banda Singh Bahadur; 4 Dasam Granth; 4 Panj Pyare|five beloved ones; 4 Sangat; 4 Kirtan; 4 Hukamnama
+? Geography | Name a state, province, or region of India or Pakistan.
+1 Kashmir|jammu and kashmir; 1 Punjab; 1 Kerala; 1 Goa; 1 Rajasthan; 1 Gujarat;
+2 Sindh; 2 Balochistan|baluchistan; 2 Khyber Pakhtunkhwa|kpk|north-west frontier province|nwfp; 2 Maharashtra; 2 Tamil Nadu; 2 Karnataka; 2 Andhra Pradesh; 2 Telangana; 2 West Bengal|bengal; 2 Bihar; 2 Uttar Pradesh; 2 Madhya Pradesh; 2 Odisha|orissa; 2 Assam; 2 Haryana; 2 Himachal Pradesh; 2 Ladakh; 2 Delhi|national capital territory; 2 Deccan|deccan plateau; 2 Gilgit-Baltistan|gilgit baltistan;
+3 Uttarakhand; 3 Jharkhand; 3 Chhattisgarh; 3 Sikkim; 3 Meghalaya; 3 Manipur; 3 Mizoram; 3 Nagaland; 3 Tripura; 3 Arunachal Pradesh; 3 Jammu; 3 Andaman and Nicobar Islands|andaman islands|nicobar islands; 3 Lakshadweep; 3 Puducherry|pondicherry; 3 Chandigarh; 3 Malabar|malabar coast; 3 Coromandel|coromandel coast; 3 Awadh|oudh; 3 Azad Kashmir|azad jammu and kashmir; 3 Islamabad Capital Territory; 3 Konkan;
+4 Doab; 4 Rohilkhand; 4 Bundelkhand; 4 Kutch|kachchh; 4 Kathiawar|saurashtra; 4 Potohar|pothohar plateau; 4 Dadra and Nagar Haveli; 4 Daman and Diu
+? Language | Name a language used at a royal court or in government between 1450 and 1750.
+1 Persian|farsi; 1 Arabic; 1 Latin; 1 French; 1 Spanish; 1 Chinese|classical chinese|mandarin;
+2 Ottoman Turkish|turkish; 2 English; 2 Portuguese; 2 Russian; 2 Manchu; 2 Mongolian; 2 Japanese; 2 Korean; 2 Sanskrit; 2 Hindustani|hindi|urdu; 2 German; 2 Dutch; 2 Italian; 2 Polish; 2 Swedish; 2 Vietnamese|chu nom|chữ nôm; 2 Thai|siamese; 2 Malay; 2 Nahuatl; 2 Quechua;
+3 Chagatai|chagatai turkic; 3 Marathi; 3 Telugu; 3 Kannada; 3 Tamil; 3 Bengali|bangla; 3 Swahili|kiswahili; 3 Amharic; 3 Ge'ez|geez; 3 Kikongo|kongo language; 3 Javanese; 3 Burmese; 3 Khmer; 3 Georgian; 3 Tibetan; 3 Danish;
+4 Czech; 4 Hungarian; 4 Azerbaijani|azeri; 4 Kanuri; 4 Hausa; 4 Songhay|songhai language; 4 Malayalam; 4 Odia|oriya; 4 Sinhala
+? Wild card | Name a famous garden or park anywhere in the world.
+1 Central Park; 1 Hanging Gardens of Babylon|hanging gardens; 1 Gardens of Versailles|versailles; 1 Yellowstone|yellowstone national park;
+2 Kew Gardens|kew|royal botanic gardens; 2 Hyde Park; 2 Gardens by the Bay; 2 Shalimar Bagh|shalimar gardens|shalimar; 2 Keukenhof; 2 Boboli Gardens|boboli; 2 Generalife|alhambra gardens; 2 Majorelle Garden|jardin majorelle; 2 Monet's garden|giverny; 2 Tivoli Gardens|tivoli; 2 Luxembourg Gardens|jardin du luxembourg; 2 Tuileries|tuileries garden; 2 Golden Gate Park; 2 Yosemite|yosemite national park; 2 Grand Canyon National Park|grand canyon; 2 Serengeti|serengeti national park; 2 Kruger National Park|kruger; 2 Banff|banff national park; 2 Summer Palace; 2 Ueno Park; 2 Disneyland|disney world;
+3 Yu Garden|yuyuan; 3 Humble Administrator's Garden; 3 Ryoan-ji|ryoanji; 3 Kenroku-en|kenrokuen; 3 Butchart Gardens; 3 Kirstenbosch; 3 Bagh-e Fin|fin garden; 3 Eram Garden; 3 Nishat Bagh; 3 Lodhi Garden; 3 Lalbagh|lal bagh; 3 Brindavan Gardens; 3 Stanley Park; 3 Phong Nha-Ke Bang|phong nha; 3 Cuc Phuong|cúc phương; 3 Englischer Garten|english garden munich; 3 Retiro Park|el retiro; 3 Villa Borghese; 3 Sanssouci; 3 Schönbrunn|schonbrunn; 3 Peterhof; 3 Prospect Park; 3 High Line; 3 Shinjuku Gyoen; 3 Kairaku-en|kairakuen; 3 Korakuen|kōraku-en; 3 Lumbini; 3 Garden of Gethsemane|gethsemane;
+4 Bagh-e Shazdeh|shazdeh garden; 4 Stourhead; 4 Sissinghurst; 4 Villa d'Este; 4 Kinkaku-ji|kinkakuji; 4 Hortus Botanicus; 4 Padua botanical garden|orto botanico di padova
