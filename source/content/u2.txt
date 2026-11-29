@@ -376,3 +376,57 @@
 2 Kunafa|knafeh|kanafeh|künefe; 2 Basbousa|revani|hareeseh; 2 Ma'amoul|maamoul; 2 Qatayef|atayef; 2 Umm Ali; 2 Muhallebi|mahalabia|muhallabia; 2 Luqaimat; 2 Zalabia|zlabia|zalabiya; 2 Rice pudding|roz bel laban|sutlac; 2 Ghraybeh|ghoriba; 2 Kahk; 2 Baghrir|beghrir;
 3 Sfenj; 3 Chebakia; 3 Makroudh|makrout; 3 Barazek; 3 Ashure|ashura|noah's pudding; 3 Sholeh zard; 3 Gaz|persian nougat; 3 Bastani|persian ice cream; 3 Sohan; 3 Faloodeh|paloodeh; 3 Halawet el jibn; 3 Mafroukeh; 3 Tulumba; 3 Lokma|loukoumades|awwamat; 3 Kadayif; 3 Fig jam|dried figs; 3 Sesame bars|sesame candy; 3 Gazelle horns|kaab el ghazal|cornes de gazelle;
 4 Sahlab|salep; 4 Meghli; 4 Mamounia; 4 Kleicha
+
+@voyage clavijo | The Ambassador to Timur | Ruy González de Clavijo · Cádiz to Samarkand · 1403–1406
+? Power | Name a person, city, or empire connected with Timur (Tamerlane) and his heirs.
+1 Timur|tamerlane|tamburlaine|timur the lame; 1 Samarkand; 1 Timurid Empire|timurids|timurid;
+2 Ulugh Beg; 2 Shah Rukh; 2 Herat; 2 Bukhara; 2 Babur; 2 Mughal Empire|mughals; 2 Shahrisabz|kesh; 2 Bayezid I|bayezid; 2 Battle of Ankara|ankara; 2 Delhi; 2 Golden Horde; 2 Tokhtamysh; 2 Ottoman Empire|ottomans; 2 Gur-e-Amir|gur e amir|timur's tomb; 2 Registan; 2 Bibi-Khanym Mosque|bibi khanym; 2 Ruy Gonzalez de Clavijo|clavijo; 2 Chagatai Khanate|chagatai; 2 Mamluk Sultanate|mamluks; 2 Damascus; 2 Baghdad; 2 Isfahan; 2 Ibn Khaldun; 2 Persia|iran; 2 Mongols;
+3 Husayn Bayqara; 3 Gawhar Shad|goharshad; 3 Shah-i-Zinda|shahi zinda; 3 Ak-Saray Palace|ak saray; 3 Ulugh Beg Observatory; 3 Jahangir; 3 Miran Shah; 3 Pir Muhammad; 3 Khalil Sultan; 3 Abu Sa'id Mirza; 3 Ali-Shir Nava'i|alisher navoi|navoi; 3 Jami; 3 Behzad|bihzad|kamal ud din behzad; 3 Tabriz; 3 Shiraz; 3 Sultaniyeh; 3 Henry III of Castile|enrique iii; 3 Battle of the Terek River|terek; 3 Uzbeks|shaybanids|muhammad shaybani; 3 Transoxiana|mawarannahr; 3 Ming dynasty|ming; 3 Otrar;
+4 Saray Mulk Khanum; 4 Amir Husayn; 4 Barlas; 4 Chen Cheng; 4 Delhi Sultanate; 4 Battle of the Kondurcha River|kondurcha
+? Places | Name a city in Iran or Afghanistan (past or present).
+1 Tehran; 1 Kabul; 1 Isfahan|esfahan; 1 Kandahar; 1 Herat; 1 Shiraz; 1 Tabriz; 1 Mashhad|meshed;
+2 Persepolis; 2 Qom; 2 Yazd; 2 Kerman; 2 Mazar-i-Sharif|mazar e sharif; 2 Balkh|bactra; 2 Jalalabad; 2 Bamiyan|bamyan; 2 Ghazni; 2 Kunduz; 2 Nishapur|neyshabur; 2 Rey|rayy; 2 Hamadan|ecbatana; 2 Kermanshah; 2 Ahvaz; 2 Abadan; 2 Bandar Abbas|gombroon; 2 Hormuz|ormus|ormuz; 2 Bushehr; 2 Kashan; 2 Qazvin; 2 Sultaniyeh|soltaniyeh; 2 Ardabil; 2 Pasargadae; 2 Susa|shush;
+3 Rasht; 3 Urmia; 3 Zahedan; 3 Bam; 3 Shushtar; 3 Tus; 3 Gorgan; 3 Sari; 3 Zanjan; 3 Khorramshahr; 3 Faizabad; 3 Lashkar Gah; 3 Farah; 3 Khost; 3 Charikar; 3 Ai-Khanoum|ai khanoum; 3 Arak; 3 Semnan; 3 Damghan; 3 Kish;
+4 Bost|lashkari bazar; 4 Taloqan; 4 Pul-e-Khumri; 4 Sabzevar; 4 Maragheh; 4 Hecatompylos; 4 Firozkoh
+? Belief | Name a prophet named in the Quran.
+1 Muhammad|mohammed|mohammad; 1 Jesus|isa; 1 Moses|musa; 1 Abraham|ibrahim; 1 Noah|nuh;
+2 Adam; 2 David|dawud|dawood; 2 Solomon|sulayman|suleiman; 2 Joseph|yusuf; 2 Jonah|yunus; 2 John the Baptist|yahya; 2 Ishmael|ismail; 2 Isaac|ishaq; 2 Jacob|yaqub; 2 Job|ayyub; 2 Aaron|harun;
+3 Zechariah|zakariya|zakariyya; 3 Elijah|ilyas; 3 Elisha|al-yasa|alyasa; 3 Lot|lut; 3 Hud; 3 Salih; 3 Shuayb|shu'ayb; 3 Idris|enoch;
+4 Dhul-Kifl|dhul kifl
+? People | Name an astronomer or mathematician from any period of history.
+1 Galileo|galileo galilei; 1 Isaac Newton|newton; 1 Nicolaus Copernicus|copernicus; 1 Pythagoras; 1 Euclid; 1 Archimedes; 1 Albert Einstein|einstein;
+2 Ulugh Beg; 2 Al-Khwarizmi|khwarizmi; 2 Johannes Kepler|kepler; 2 Tycho Brahe|brahe; 2 Ptolemy; 2 Aryabhata; 2 Omar Khayyam|khayyam; 2 Hypatia; 2 Fibonacci|leonardo of pisa; 2 Carl Friedrich Gauss|gauss; 2 Leonhard Euler|euler; 2 Rene Descartes|descartes; 2 Blaise Pascal|pascal; 2 Gottfried Leibniz|leibniz; 2 Edwin Hubble|hubble; 2 Stephen Hawking|hawking; 2 Carl Sagan|sagan; 2 Nasir al-Din al-Tusi|al-tusi|tusi; 2 Brahmagupta; 2 Al-Biruni|biruni; 2 Ibn al-Haytham|alhazen; 2 Eratosthenes; 2 Ada Lovelace|lovelace; 2 Alan Turing|turing; 2 Srinivasa Ramanujan|ramanujan; 2 Zhang Heng; 2 Shen Kuo; 2 Guo Shoujing; 2 Hipparchus; 2 Edmond Halley|halley; 2 Pierre de Fermat|fermat; 2 Ngo Bao Chau;
+3 Aristarchus; 3 Thales; 3 Zu Chongzhi; 3 Bhaskara; 3 Madhava of Sangamagrama|madhava; 3 Al-Battani|albategnius; 3 Jamshid al-Kashi|al-kashi; 3 Ali Qushji|qushji; 3 Abd al-Rahman al-Sufi|al-sufi; 3 Taqi al-Din; 3 Caroline Herschel; 3 William Herschel; 3 Emmy Noether|noether; 3 Sophie Germain; 3 Henri Poincare|poincare; 3 David Hilbert|hilbert; 3 Kurt Godel|godel; 3 John von Neumann|von neumann; 3 Katherine Johnson; 3 Cecilia Payne-Gaposchkin|cecilia payne; 3 Henrietta Swan Leavitt|leavitt; 3 Vera Rubin; 3 Subrahmanyan Chandrasekhar|chandrasekhar; 3 Bernhard Riemann|riemann; 3 Joseph-Louis Lagrange|lagrange; 3 Pierre-Simon Laplace|laplace; 3 Christiaan Huygens|huygens; 3 Maryam Mirzakhani|mirzakhani; 3 Terence Tao; 3 Luong The Vinh;
+4 Regiomontanus; 4 Nicole Oresme|oresme; 4 Al-Farghani|alfraganus; 4 Thabit ibn Qurra; 4 Al-Zarqali|arzachel; 4 Varahamihira; 4 Qin Jiushao; 4 Yang Hui; 4 Seki Takakazu
+? Wild card | Name a place whose name ends in "-stan".
+1 Pakistan; 1 Afghanistan; 1 Kazakhstan; 1 Uzbekistan; 1 Turkmenistan; 1 Kyrgyzstan; 1 Tajikistan;
+2 Kurdistan; 2 Hindustan; 2 Turkestan|turkistan; 2 Dagestan|daghestan; 2 Tatarstan; 2 Balochistan|baluchistan; 2 Bashkortostan; 2 Khuzestan; 2 Sistan|seistan|sakastan; 2 Waziristan; 2 Nuristan; 2 Lorestan|luristan; 2 Golestan; 2 Kohistan|kuhistan; 2 Gilgit-Baltistan|baltistan; 2 Karakalpakstan; 2 Moghulistan;
+3 Kafiristan; 3 Arabistan; 3 Laristan; 3 Tokharistan|tukharistan; 3 Zabulistan; 3 Cholistan; 3 Tabaristan|tabarestan;
+4 Gulistan
+
+@voyage hulagu | The Ilkhan Rides West | Hulagu Khan · Karakorum to Baghdad · 1253–1258
+? Power | Name a way the Mongols ruled or held together their huge empire.
+1 Yam|yam system|postal relay system|relay stations|jam; 1 Religious tolerance|tolerance; 1 Taxes|taxation|tribute;
+2 Paiza|paizi|gerege|passports; 2 Census; 2 Yassa|yasa|mongol law; 2 Kurultai|khuriltai|quriltai; 2 Local administrators|local officials; 2 Darughachi|darugha; 2 Garrisons|military garrisons; 2 Dividing the empire into khanates|khanates|four khanates; 2 Protecting trade routes|pax mongolica|safe trade; 2 Paper money; 2 Marriage alliances; 2 Hostages; 2 Decimal military system|arban|mingghan|tumen; 2 Keshig|imperial guard; 2 Intimidation|terror; 2 Chinese bureaucracy|chinese officials; 2 Uyghur script|written script; 2 Cavalry|horses; 2 Converting to local religions|conversion to islam;
+3 Basqaq|baskak; 3 Ortogh|ortoq|merchant partnerships; 3 Semu|semuren; 3 Tax farming; 3 Jarlig|yarlik|yarliq; 3 Ulus|appanages; 3 Tribute from Rus princes|rus princes; 3 Persian viziers|viziers; 3 Tammachi|military colonies; 3 Relocating artisans|moving craftsmen; 3 Golden Family|altan urugh;
+4 Tamgha; 4 Qubchur
+? Places | Name a city in Iraq today, or an ancient city of Mesopotamia.
+1 Baghdad; 1 Babylon; 1 Basra; 1 Mosul; 1 Ur;
+2 Nineveh; 2 Uruk|erech|warka; 2 Kirkuk; 2 Erbil|arbil|irbil|hawler|arbela; 2 Najaf; 2 Karbala; 2 Samarra; 2 Nippur; 2 Ctesiphon; 2 Assur|ashur; 2 Nimrud|kalhu; 2 Lagash; 2 Kish; 2 Eridu; 2 Akkad|agade; 2 Sulaymaniyah|sulaimani; 2 Kufa; 2 Fallujah; 2 Ramadi; 2 Tikrit; 2 Nasiriyah;
+3 Mari; 3 Seleucia; 3 Hatra; 3 Kut; 3 Hillah; 3 Amarah; 3 Duhok; 3 Diwaniyah; 3 Baqubah; 3 Samawah; 3 Umma; 3 Larsa; 3 Sippar; 3 Eshnunna; 3 Shuruppak; 3 Isin; 3 Dur-Sharrukin|khorsabad; 3 Wasit; 3 Kadhimiya; 3 Umm Qasr;
+4 Girsu; 4 Borsippa; 4 Nuzi
+? Tech | Name something the Mongols used in war (a weapon, animal, tactic, or tool).
+1 Horses|mongol horses; 1 Composite bow|bow|recurve bow; 1 Arrows; 1 Horse archers|mounted archers|cavalry;
+2 Feigned retreat|fake retreat; 2 Siege engines|catapults; 2 Trebuchet; 2 Gunpowder|bombs; 2 Lances; 2 Swords|sabers; 2 Stirrups; 2 Lamellar armor|armor|leather armor; 2 Spies|scouts; 2 Psychological warfare|intimidation|terror; 2 Encirclement|nerge|hunting circle; 2 Relay riders|messengers; 2 Spare horses|remounts; 2 Dried meat|borts; 2 Kumis|mare's milk|airag; 2 Chinese and Persian engineers|engineers; 2 Signal flags|flags; 2 War drums|drums; 2 Shields; 2 Helmets; 2 Silk undershirts|silk shirts; 2 Saddles; 2 Camels; 2 Yurts|gers|tents;
+3 Whistling arrows|signal arrows; 3 Lasso; 3 Mace; 3 Battle axe|axe; 3 Dagger; 3 Fire arrows|flaming arrows; 3 Thunder crash bombs|thunderclap bombs; 3 Fire lance; 3 Diverting rivers|flooding; 3 Mangonel; 3 Tumens|decimal army; 3 Crossbows; 3 Inflated skins|pontoon bridges; 3 Thumb ring; 3 Quiver; 3 Winter campaigns|frozen rivers;
+4 Ballista; 4 Naphtha|naphtha bombs
+? Society | Name a famous library, university, or center of learning from history.
+1 House of Wisdom|bayt al hikma; 1 Library of Alexandria; 1 University of Oxford|oxford; 1 University of Cambridge|cambridge; 1 Sankore|sankore university|timbuktu; 1 Al-Azhar|al azhar university; 1 Temple of Literature|van mieu|quoc tu giam;
+2 University of Bologna|bologna; 2 University of Paris|sorbonne; 2 Nalanda; 2 Al-Qarawiyyin|al karaouine|qarawiyyin; 2 Harvard; 2 Hanlin Academy; 2 Guozijian|imperial academy; 2 Plato's Academy|the academy; 2 Lyceum; 2 Library of Ashurbanipal; 2 Ulugh Beg Madrasa|ulugh beg observatory; 2 Maragheh Observatory|maragha; 2 Library of Pergamum|pergamon; 2 Vatican Library; 2 University of Salamanca|salamanca; 2 Taxila; 2 Gundeshapur|jundishapur; 2 Nizamiyya|nizamiyya madrasa; 2 Toledo School of Translators|toledo; 2 Library of Congress; 2 British Library; 2 Yale; 2 MIT; 2 Stanford; 2 Princeton; 2 Bodleian Library|bodleian; 2 Schola Medica Salernitana|salerno; 2 Library of Cordoba|cordoba;
+3 Vikramashila; 3 Sungkyunkwan; 3 Yuelu Academy; 3 White Deer Grotto Academy; 3 Ashikaga Gakko; 3 University of Padua|padua; 3 Charles University; 3 Heidelberg University|heidelberg; 3 University of Coimbra|coimbra; 3 University of Montpellier|montpellier; 3 Jagiellonian University|jagiellonian; 3 Uppsala University|uppsala; 3 Mustansiriya; 3 Dar al-Ilm; 3 Bibliotheca Corviniana; 3 Library of Celsus; 3 Valabhi; 3 Odantapuri; 3 Mouseion|musaeum; 3 Laurentian Library;
+4 Pumbedita; 4 Sura Academy
+? Wild card | Name a bird of prey.
+1 Eagle; 1 Hawk; 1 Falcon; 1 Owl; 1 Vulture;
+2 Bald eagle; 2 Golden eagle; 2 Peregrine falcon; 2 Osprey; 2 Kite; 2 Buzzard; 2 Condor|andean condor|california condor; 2 Kestrel; 2 Harrier; 2 Barn owl; 2 Snowy owl; 2 Great horned owl; 2 Harpy eagle; 2 Secretary bird; 2 Red-tailed hawk; 2 Gyrfalcon; 2 Saker falcon|saker; 2 Goshawk; 2 Sparrowhawk; 2 Merlin; 2 Philippine eagle;
+3 Lammergeier|bearded vulture; 3 Caracara; 3 Hobby; 3 Lanner falcon; 3 Steppe eagle; 3 Imperial eagle; 3 Martial eagle; 3 Crowned eagle; 3 African fish eagle|fish eagle; 3 White-tailed eagle|sea eagle; 3 Steller's sea eagle; 3 Eurasian eagle-owl|eagle owl; 3 Griffon vulture; 3 Turkey vulture; 3 Black kite; 3 Red kite; 3 Honey buzzard; 3 Serpent eagle; 3 Wedge-tailed eagle; 3 Hen harrier;
+4 Laggar falcon; 4 Aplomado falcon; 4 Bateleur; 4 Haast's eagle; 4 Shikra

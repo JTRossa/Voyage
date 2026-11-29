@@ -378,3 +378,56 @@
 2 Teak; 2 Mahogany; 2 Banyan; 2 Baobab; 2 Eucalyptus; 2 Cedar; 2 Cypress; 2 Fir; 2 Spruce; 2 Birch; 2 Willow; 2 Elm; 2 Ash; 2 Beech; 2 Redwood; 2 Sequoia; 2 Olive; 2 Mango; 2 Cherry; 2 Orange;
 3 Magnolia; 3 Rubber tree; 3 Sandalwood; 3 Ebony; 3 Rosewood; 3 Acacia; 3 Juniper; 3 Larch; 3 Yew; 3 Sycamore; 3 Poplar; 3 Aspen; 3 Chestnut; 3 Walnut; 3 Ginkgo; 3 Durian; 3 Jackfruit; 3 Lychee; 3 Kapok; 3 Mangrove; 3 Neem; 3 Bodhi tree|peepal|sacred fig|pipal; 3 Fig; 3 Date palm; 3 Almond; 3 Lemon; 3 Pear; 3 Peach; 3 Plum; 3 Cacao|cocoa tree; 3 Cinnamon; 3 Camphor tree|camphor laurel;
 4 Dragon's blood tree|dragon blood tree; 4 Joshua tree; 4 Sal; 4 Cinchona; 4 Cork oak; 4 Linden|lime tree; 4 Hornbeam; 4 Alder; 4 Hemlock
+
+@voyage fourthcrusade | The Crusade That Went Astray | The Fourth Crusade · Venice to Constantinople · 1202–1204
+? Power | Name a person, place, or event connected with the Byzantine Empire.
+1 Constantinople|byzantium; 1 Justinian|justinian i; 1 Hagia Sophia|ayasofya|aya sofia; 1 Eastern Orthodox Church|orthodox christianity|orthodoxy|eastern orthodoxy; 1 Fall of Constantinople;
+2 Theodora; 2 Constantine the Great|constantine i|constantine; 2 Fourth Crusade; 2 Great Schism|east west schism|schism of 1054; 2 Greek fire; 2 Code of Justinian|justinian code|corpus juris civilis; 2 Ottoman Turks|ottomans; 2 Mehmed II|mehmed the conqueror; 2 Basil II; 2 Patriarch of Constantinople|ecumenical patriarch; 2 Icons|iconoclasm; 2 Cyril and Methodius|cyril|methodius; 2 Belisarius; 2 Varangian Guard; 2 Theodosian Walls|walls of constantinople; 2 Hippodrome; 2 Battle of Manzikert|manzikert; 2 Anna Komnene|anna comnena; 2 Alexios I Komnenos|alexius i|alexios komnenos; 2 Ravenna; 2 Thessalonica|thessaloniki; 2 Golden Horn; 2 Bosporus|bosphorus;
+3 Empire of Nicaea|nicaea; 3 Latin Empire; 3 Palaiologos dynasty|palaiologos|palaeologus; 3 Komnenos dynasty|komnenos|comnenus; 3 Constantine XI|constantine xi palaiologos; 3 Michael VIII|michael viii palaiologos; 3 Empire of Trebizond|trebizond; 3 Despotate of the Morea|morea|mystras|mistra; 3 Heraclius; 3 Empress Irene|irene of athens; 3 Enrico Dandolo|dandolo; 3 Nika riots; 3 Mount Athos|athos; 3 Hesychasm; 3 Solidus|bezant|nomisma; 3 Chora Church|kariye; 3 Theme system|themes; 3 Procopius; 3 Michael Psellos|psellos; 3 Kievan Rus; 3 Vladimir the Great|vladimir i;
+4 Gemistos Plethon|plethon; 4 Basileus; 4 Exarchate of Ravenna; 4 Despotate of Epirus|epirus; 4 John VIII Palaiologos; 4 Manuel II Palaiologos; 4 Council of Florence; 4 Zoe Porphyrogenita; 4 Blachernae
+? Places | Name a city in Greece, the Balkans, or Cyprus today.
+1 Athens; 1 Thessaloniki|salonica|salonika; 1 Belgrade; 1 Sofia; 1 Sarajevo; 1 Dubrovnik|ragusa;
+2 Zagreb; 2 Split; 2 Skopje; 2 Tirana; 2 Podgorica; 2 Pristina|prishtina; 2 Nicosia|lefkosia; 2 Limassol; 2 Larnaca; 2 Patras; 2 Heraklion|iraklion|candia; 2 Piraeus; 2 Corfu|kerkyra; 2 Rhodes; 2 Plovdiv; 2 Varna; 2 Novi Sad; 2 Mostar; 2 Zadar|zara; 2 Bucharest; 2 Edirne|adrianople; 2 Istanbul|constantinople;
+3 Ioannina; 3 Larissa; 3 Volos; 3 Kavala; 3 Chania; 3 Sparta; 3 Corinth; 3 Nafplio; 3 Kalamata; 3 Durres|durazzo|dyrrachium; 3 Shkoder|scutari; 3 Ohrid; 3 Bitola; 3 Nis|naissus; 3 Kotor; 3 Banja Luka; 3 Tuzla; 3 Burgas; 3 Veliko Tarnovo|tarnovo; 3 Ljubljana; 3 Paphos; 3 Famagusta; 3 Kyrenia; 3 Rijeka; 3 Pula; 3 Constanta; 3 Delphi; 3 Olympia; 3 Thebes|thiva;
+4 Vlore|valona; 4 Berat; 4 Gjirokaster; 4 Prizren; 4 Kragujevac; 4 Ruse; 4 Stara Zagora; 4 Komotini; 4 Alexandroupoli; 4 Monemvasia; 4 Preveza; 4 Herceg Novi; 4 Trebinje; 4 Sibenik; 4 Trogir
+? Belief | Name a book of the Bible.
+1 Genesis; 1 Exodus; 1 Psalms; 1 Gospel of Matthew|matthew; 1 Gospel of Mark|mark; 1 Gospel of Luke|luke; 1 Gospel of John|john; 1 Revelation|book of revelation|apocalypse;
+2 Leviticus; 2 Numbers; 2 Deuteronomy; 2 Joshua; 2 Judges; 2 Ruth; 2 Samuel|1 samuel|2 samuel; 2 Kings|1 kings|2 kings; 2 Job; 2 Proverbs; 2 Ecclesiastes; 2 Song of Songs|song of solomon; 2 Isaiah; 2 Jeremiah; 2 Ezekiel; 2 Daniel; 2 Jonah; 2 Acts|acts of the apostles; 2 Romans; 2 Corinthians|1 corinthians|2 corinthians; 2 Esther;
+3 Chronicles|1 chronicles|2 chronicles; 3 Ezra; 3 Nehemiah; 3 Lamentations; 3 Hosea; 3 Amos; 3 Micah; 3 Galatians; 3 Ephesians; 3 Philippians; 3 Colossians; 3 Hebrews; 3 James; 3 Peter|1 peter|2 peter; 3 Thessalonians|1 thessalonians|2 thessalonians; 3 Timothy|1 timothy|2 timothy; 3 Tobit; 3 Maccabees|1 maccabees|2 maccabees;
+4 Joel; 4 Obadiah; 4 Nahum; 4 Habakkuk; 4 Zephaniah; 4 Haggai; 4 Zechariah; 4 Malachi; 4 Titus; 4 Philemon; 4 Jude; 4 Judith; 4 Wisdom of Solomon|wisdom; 4 Sirach|ecclesiasticus; 4 Baruch
+? Tech | Name a weapon or method used to attack a walled city or castle before 1500.
+1 Trebuchet; 1 Catapult; 1 Battering ram|ram; 1 Siege tower|belfry; 1 Cannon;
+2 Scaling ladders|ladders|escalade; 2 Mangonel; 2 Ballista; 2 Greek fire; 2 Siege|blockade|starving the defenders; 2 Mining|sapping|undermining|tunneling|tunnels; 2 Fire arrows|flaming arrows; 2 Crossbow; 2 Longbow; 2 Bombard|great bombard; 2 Gunpowder; 2 Onager; 2 Fire|setting fire; 2 Archers|arrows; 2 Bows;
+3 Mantlet; 3 Pavise; 3 Testudo|tortoise; 3 Grappling hook; 3 Bribery|treachery; 3 Springald; 3 Arbalest; 3 Hand cannon; 3 Fire lance; 3 Gunpowder bombs|bombs; 3 Flying bridges|ship ladders; 3 Pickaxe|picks; 3 Naval assault|attack from ships|warships; 3 Fire pots|incendiaries;
+4 Sambuca; 4 Helepolis; 4 Ribauldequin; 4 Culverin; 4 Basilica|orban's cannon|dardanelles gun; 4 Couillard; 4 Petrary
+? Wild card | Name a Greek food or drink.
+1 Gyros|gyro; 1 Souvlaki; 1 Feta|feta cheese; 1 Greek salad|horiatiki; 1 Tzatziki; 1 Baklava; 1 Olives|olive oil; 1 Moussaka; 1 Greek yogurt|yogurt;
+2 Spanakopita; 2 Dolmades|dolma|dolmas; 2 Pita|pita bread; 2 Ouzo; 2 Halloumi; 2 Pastitsio; 2 Saganaki; 2 Taramasalata; 2 Avgolemono; 2 Retsina; 2 Frappe|greek frappe; 2 Greek coffee; 2 Honey; 2 Keftedes; 2 Kleftiko; 2 Stifado; 2 Galaktoboureko; 2 Tiropita; 2 Fasolada; 2 Gigantes|giant beans; 2 Loukoumades; 2 Melomakarona; 2 Kourabiedes; 2 Bougatsa; 2 Koulouri; 2 Metaxa; 2 Tsipouro; 2 Fava|santorini fava; 2 Grilled octopus|octopus; 2 Calamari|kalamarakia|squid;
+3 Skordalia; 3 Gemista; 3 Dakos; 3 Loukaniko; 3 Spanakorizo; 3 Kokoretsi; 3 Mastiha|mastic; 3 Kataifi; 3 Revithia; 3 Briam; 3 Magiritsa; 3 Tsoureki; 3 Vasilopita; 3 Graviera; 3 Kefalotyri; 3 Mizithra; 3 Trahana; 3 Horta;
+4 Kakavia; 4 Kolokithokeftedes; 4 Bourdeto; 4 Hilopites; 4 Lalangia
+
+@voyage pochteca | The Long-Distance Merchants | Aztec pochteca traders · Tenochtitlan to Xicalango · 1400s
+? Trade | Name a good traded by merchants in Mesoamerica before 1500.
+1 Cacao|cocoa|cacao beans|chocolate; 1 Obsidian|obsidian blades; 1 Jade|greenstone; 1 Gold; 1 Feathers|quetzal feathers; 1 Cotton|cotton cloth|mantas; 1 Maize|corn;
+2 Salt; 2 Turquoise; 2 Copper|copper bells; 2 Rubber|rubber balls; 2 Jaguar pelts|jaguar skins; 2 Shells|seashells|spondylus; 2 Honey; 2 Vanilla; 2 Chili peppers|chiles|chili; 2 Cochineal; 2 Pottery|ceramics; 2 Beans; 2 Tobacco; 2 Animal skins|hides|deerskin; 2 Amber; 2 Copal|incense; 2 Bark paper|amate|paper; 2 Dyes;
+3 Turkeys; 3 Rock crystal; 3 Pyrite mirrors|mirrors; 3 Pearls; 3 Cinnabar; 3 Tortoiseshell; 3 Maguey fiber|agave fiber|henequen|sisal; 3 Pulque; 3 Avocados; 3 Tomatoes; 3 Squash; 3 Amaranth; 3 Chia; 3 Achiote|annatto; 3 Fish; 3 Lime|cal; 3 Silver;
+4 Tecali|onyx|alabaster; 4 Bitumen|chapopote; 4 Liquidambar; 4 Mother-of-pearl|mother of pearl
+? Belief | Name a god, festival, or religious practice of the Aztecs or the Maya.
+1 Quetzalcoatl|kukulkan|feathered serpent; 1 Huitzilopochtli; 1 Tlaloc|chaac|chac; 1 Human sacrifice|sacrifice;
+2 Tezcatlipoca; 2 Xipe Totec; 2 Coatlicue; 2 Mictlantecuhtli; 2 Itzamna; 2 Ball game|ulama|pok ta pok|ollamaliztli; 2 Bloodletting; 2 Sacred calendar|tonalpohualli|tzolkin|calendar round|calendar; 2 Temples|pyramids|templo mayor; 2 Priests; 2 Codices|codex; 2 Burning incense|copal; 2 Hero Twins|hunahpu|xbalanque; 2 Popol Vuh; 2 Mictlan; 2 Xochiquetzal; 2 Sun god|tonatiuh|kinich ahau; 2 Chalchiuhtlicue; 2 Ixchel; 2 Five Suns|legend of the suns; 2 New Fire Ceremony|xiuhmolpilli; 2 Fasting;
+3 Mixcoatl; 3 Tlazolteotl; 3 Xolotl; 3 Mictecacihuatl; 3 Coyolxauhqui; 3 Tonantzin; 3 Ehecatl; 3 Centeotl|maize god; 3 Xiuhtecuhtli; 3 Ah Puch|kisin; 3 Vision serpent; 3 Sacred cenote|cenote offerings|cenote; 3 Toxcatl; 3 Panquetzaliztli;
+4 Ometeotl; 4 Tepeyollotl; 4 Mayahuel; 4 Huehuecoyotl; 4 Chantico; 4 Itzpapalotl; 4 Tlaxochimaco
+? Places | Name a country in Central America or a state of Mexico.
+1 Guatemala; 1 Honduras; 1 El Salvador; 1 Nicaragua; 1 Costa Rica; 1 Panama; 1 Belize; 1 Oaxaca; 1 Yucatan; 1 Jalisco; 1 Chiapas;
+2 Mexico City|cdmx|ciudad de mexico; 2 Veracruz; 2 Puebla; 2 Baja California; 2 Sonora; 2 Chihuahua; 2 Nuevo Leon; 2 Quintana Roo; 2 Guerrero; 2 Michoacan; 2 Sinaloa; 2 Tabasco; 2 Campeche; 2 Coahuila; 2 Durango; 2 Guanajuato; 2 Tamaulipas; 2 State of Mexico|estado de mexico|mexico state; 2 Baja California Sur;
+3 Zacatecas; 3 San Luis Potosi; 3 Queretaro; 3 Hidalgo; 3 Morelos; 3 Tlaxcala; 3 Aguascalientes; 3 Colima; 3 Nayarit
+? Society | Name a role, class, or group in Aztec society.
+1 Emperor|huey tlatoani|tlatoani|ruler; 1 Priests; 1 Warriors|soldiers; 1 Merchants|pochteca|traders; 1 Farmers|peasants; 1 Nobles|pipiltin|nobility;
+2 Commoners|macehualtin|macehualli; 2 Slaves|tlacotin; 2 Eagle warriors; 2 Jaguar warriors; 2 Artisans|craftsmen|toltecah; 2 Scribes|tlacuilo|painters; 2 Calpulli|clans; 2 Serfs|mayeque; 2 Students; 2 Midwives; 2 Feather workers|amanteca; 2 Teachers; 2 Judges; 2 Tax collectors|calpixque; 2 Porters|tlameme|tamemes; 2 Healers|ticitl|doctors;
+3 Cihuacoatl; 3 Lords|tecuhtli; 3 Ambassadors|envoys; 3 Merchant spies|naualoztomeca|spies; 3 Goldsmiths; 3 Market judges; 3 Weavers; 3 Fishermen; 3 Musicians; 3 Poets; 3 Otomi warriors|otontin; 3 Shorn Ones|cuachicqueh;
+4 Tlatocan|council; 4 Tlacochcalcatl; 4 Tlacateccatl; 4 Oztomeca
+? Wild card | Name an English word that comes from Nahuatl (the Aztec language).
+1 Chocolate; 1 Tomato; 1 Avocado; 1 Chili|chile|chilli;
+2 Coyote; 2 Guacamole; 2 Tamale|tamal; 2 Cacao; 2 Ocelot; 2 Axolotl; 2 Chia; 2 Chipotle; 2 Mole; 2 Tomatillo; 2 Peyote; 2 Mesquite; 2 Atlatl; 2 Pozole|posole; 2 Mezcal|mescal; 2 Jicama; 2 Copal;
+3 Quetzal; 3 Achiote; 3 Chicle; 3 Epazote; 3 Huipil; 3 Comal; 3 Metate; 3 Molcajete; 3 Pinole; 3 Atole; 3 Nopal; 3 Sapote|zapote|sapodilla; 3 Chayote; 3 Elote; 3 Mexico; 3 Guatemala; 3 Huitlacoche|cuitlacoche; 3 Ocote;
+4 Teosinte; 4 Chinampa; 4 Tianguis; 4 Mecate; 4 Jalapeno
