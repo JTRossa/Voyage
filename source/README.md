@@ -26,10 +26,9 @@ Matching: case/accent/punctuation-insensitive, plural-tolerant, typo tolerance 1
 - index.html: engine (inline JS); fetches data/ and maps/ relative to the artifact.
 - Publish: publish_files to the slug above, patch mode, with new data/maps files.
 
-## Coverage as of 30 Nov 2026
-146 voyages written: Unit 4 has 18 (complete); every other unit has 16.
-Unique voyages run through Day 144 (Thu 15 Apr 2027); after that a unit's voyages repeat until more are added.
-Next batches should add 2 voyages per unit still short (Units 1-2 need 3 more each, Units 3 and 5-9 need 2 more each; Unit 4 is done).
+## Coverage as of 1 Dec 2026
+162 voyages written: Units 3-9 have 18 each (complete); Units 1 and 2 have 18 each and need 1 more each.
+Unique voyages run through Day 162 (Mon 3 May 2027); Days 163-164 (Units 1-2) repeat until the last 2 voyages are added.
 Build: build.py reads maps/ and writes data/ next to itself, so run it with symlinks
 (source/maps -> ../maps, source/data -> ../data) or copy the output into the repo folders.
 gen.mjs falls back to "M0,0" when a tiny regional map has no graticule line in view.
