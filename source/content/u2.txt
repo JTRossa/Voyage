@@ -430,3 +430,56 @@
 2 Bald eagle; 2 Golden eagle; 2 Peregrine falcon; 2 Osprey; 2 Kite; 2 Buzzard; 2 Condor|andean condor|california condor; 2 Kestrel; 2 Harrier; 2 Barn owl; 2 Snowy owl; 2 Great horned owl; 2 Harpy eagle; 2 Secretary bird; 2 Red-tailed hawk; 2 Gyrfalcon; 2 Saker falcon|saker; 2 Goshawk; 2 Sparrowhawk; 2 Merlin; 2 Philippine eagle;
 3 Lammergeier|bearded vulture; 3 Caracara; 3 Hobby; 3 Lanner falcon; 3 Steppe eagle; 3 Imperial eagle; 3 Martial eagle; 3 Crowned eagle; 3 African fish eagle|fish eagle; 3 White-tailed eagle|sea eagle; 3 Steller's sea eagle; 3 Eurasian eagle-owl|eagle owl; 3 Griffon vulture; 3 Turkey vulture; 3 Black kite; 3 Red kite; 3 Honey buzzard; 3 Serpent eagle; 3 Wedge-tailed eagle; 3 Hen harrier;
 4 Laggar falcon; 4 Aplomado falcon; 4 Bateleur; 4 Haast's eagle; 4 Shikra
+
+@voyage battutamali | The Traveler Crosses the Sahara | Ibn Battuta · Fez to Niani · 1351–1352
+? Belief | Name a title or role in Islamic religious life (a scholar, judge, or prayer leader, for example).
+1 Imam; 1 Qadi|kadi|judge; 1 Mufti;
+2 Sheikh|shaykh; 2 Mullah|mulla; 2 Ulama|ulema|alim; 2 Muezzin; 2 Caliph|khalifa; 2 Hafiz; 2 Faqih|jurist; 2 Khatib|preacher; 2 Ayatollah; 2 Sufi|dervish|darwish; 2 Pir|murshid;
+3 Muhtasib; 3 Marabout; 3 Sharif|sayyid|sherif; 3 Shaykh al-Islam|sheikh ul islam; 3 Mudarris; 3 Talib|talibe; 3 Wali|awliya; 3 Mujtahid; 3 Muhaddith; 3 Qari|reciter; 3 Mawlana|maulana|mevlana; 3 Hajji|haji; 3 Commander of the Faithful|amir al muminin; 3 Almamy|almami;
+4 Qadi al-qudat|chief judge; 4 Kazasker|qadi asker; 4 Naqib; 4 Mutawalli; 4 Murid; 4 Mufassir; 4 Mutakallim
+? Places | Name a country in North Africa or West Africa today.
+1 Morocco; 1 Egypt; 1 Nigeria; 1 Mali; 1 Ghana;
+2 Algeria; 2 Tunisia; 2 Libya; 2 Senegal; 2 Ivory Coast|cote divoire; 2 Niger; 2 Mauritania; 2 Burkina Faso; 2 Guinea; 2 Sierra Leone; 2 Liberia; 2 The Gambia|gambia; 2 Togo; 2 Benin;
+3 Guinea-Bissau|guinea bissau; 3 Cape Verde|cabo verde; 3 Sudan; 3 Western Sahara|sahrawi republic
+? Wild card | Name a fruit, crop, or plant grown in desert oases.
+1 Dates|date palm; 1 Figs; 1 Olives;
+2 Pomegranates; 2 Grapes; 2 Apricots; 2 Barley; 2 Wheat; 2 Millet; 2 Sorghum; 2 Melons|watermelon; 2 Oranges|citrus|lemons; 2 Almonds; 2 Onions; 2 Garlic; 2 Henna;
+3 Alfalfa; 3 Tomatoes; 3 Carrots; 3 Peppers|chili peppers; 3 Peaches; 3 Plums; 3 Mint; 3 Cumin; 3 Fenugreek; 3 Fava beans|beans|broad beans; 3 Lentils; 3 Pumpkin|squash; 3 Cucumber; 3 Okra; 3 Mulberries; 3 Quince;
+4 Doum palm; 4 Jujube; 4 Cotton; 4 Indigo
+? Power | Name a dynasty, kingdom, or empire that ruled part of North Africa west of Egypt, or al-Andalus, before 1600.
+1 Almoravids|almoravid; 1 Almohads|almohad; 1 Marinids|merinids|marinid;
+2 Umayyads|umayyad caliphate|caliphate of cordoba|emirate of cordoba; 2 Nasrids|emirate of granada|nasrid; 2 Hafsids|hafsid; 2 Zayyanids|abdalwadids|ziyanids; 2 Fatimids|fatimid; 2 Aghlabids; 2 Idrisids; 2 Saadians|saadi dynasty; 2 Wattasids; 2 Carthage; 2 Ottoman Empire|ottomans; 2 Vandal Kingdom|vandals; 2 Roman Empire|rome;
+3 Rustamids; 3 Zirids; 3 Hammadids; 3 Taifa kingdoms|taifas|taifa; 3 Numidia; 3 Mauretania; 3 Byzantine Empire|byzantines; 3 Rashidun Caliphate|rashidun; 3 Barghawata; 3 Midrarids; 3 Banu Ghaniya; 3 Maghrawa; 3 Ifranids; 3 Garamantes;
+4 Hammudids; 4 Abbadids; 4 Aftasids; 4 Dhunnunids; 4 Hudids|banu hud; 4 Kingdom of Nekor|nekor
+? Society | Name a language spoken in North Africa or West Africa today.
+1 Arabic; 1 French; 1 Hausa; 1 Berber|amazigh|tamazight;
+2 Yoruba; 2 Igbo; 2 Wolof; 2 Fula|fulani|fulfulde|pulaar|peul; 2 Mandinka|mandingo; 2 Bambara|bamanankan; 2 Tuareg|tamasheq|tamajaq; 2 Songhai|songhay; 2 English; 2 Twi|akan|asante twi; 2 Ewe; 2 Kabyle; 2 Darija|moroccan arabic; 2 Hassaniya; 2 Portuguese;
+3 Spanish; 3 Tashelhit|shilha; 3 Tarifit|riffian; 3 Soninke; 3 Dyula|jula|dioula; 3 Mooré|moore|mossi; 3 Kanuri; 3 Serer; 3 Fon; 3 Ga; 3 Krio; 3 Temne; 3 Mende; 3 Susu; 3 Malinke|maninka; 3 Dagbani; 3 Zarma|djerma; 3 Tiv; 3 Efik; 3 Ijaw; 3 Edo|bini; 3 Nupe; 3 Kpelle; 3 Fante|fanti; 3 Nigerian Pidgin|pidgin;
+4 Dogon; 4 Bozo; 4 Senufo; 4 Siwi; 4 Nobiin|nubian; 4 Baoulé|baoule; 4 Balanta; 4 Jola|diola; 4 Kru; 4 Vai
+
+@voyage batu | The Storm from the Steppe | Batu Khan's western campaign · Volga Bulgaria to Mohi · 1236–1241
+? Places | Name a city in Russia, Ukraine, or Belarus today.
+1 Moscow; 1 Kyiv|kiev; 1 Saint Petersburg|st petersburg|leningrad|petrograd;
+2 Minsk; 2 Kharkiv|kharkov; 2 Odesa|odessa; 2 Lviv|lvov|lemberg; 2 Novgorod|veliky novgorod; 2 Kazan; 2 Volgograd|stalingrad|tsaritsyn; 2 Vladimir; 2 Ryazan; 2 Smolensk; 2 Yekaterinburg|ekaterinburg; 2 Novosibirsk; 2 Vladivostok; 2 Sochi; 2 Sevastopol;
+3 Nizhny Novgorod|gorky; 3 Samara; 3 Rostov-on-Don|rostov on don; 3 Suzdal; 3 Tver; 3 Pskov; 3 Yaroslavl; 3 Kaliningrad|konigsberg; 3 Murmansk; 3 Astrakhan; 3 Dnipro|dnipropetrovsk; 3 Zaporizhzhia; 3 Chernihiv|chernigov; 3 Mariupol; 3 Brest; 3 Hrodna|grodno; 3 Vitebsk; 3 Polotsk; 3 Gomel|homel; 3 Mogilev|mahilyow; 3 Irkutsk; 3 Omsk; 3 Perm; 3 Ufa; 3 Saratov; 3 Krasnodar; 3 Arkhangelsk;
+4 Kozelsk; 4 Torzhok; 4 Pereiaslav|pereyaslav; 4 Kamianets-Podilskyi; 4 Poltava; 4 Vinnytsia; 4 Chernivtsi; 4 Uzhhorod; 4 Yakutsk
+? Belief | Name a person, building, object, or practice of Eastern Orthodox Christianity.
+1 Icons|icon; 1 Patriarch|patriarch of constantinople; 1 Hagia Sophia;
+2 Easter|pascha; 2 Iconostasis; 2 Onion domes|onion dome; 2 Monasteries|monks|monastery; 2 Vladimir the Great|saint vladimir; 2 Cyril and Methodius|cyril|methodius; 2 Mount Athos|athos; 2 Divine Liturgy|liturgy; 2 Church Slavonic; 2 Orthodox cross; 2 Saint Basil's Cathedral; 2 Metropolitan; 2 Great Schism|schism of 1054; 2 Kyiv Pechersk Lavra|pechersk lavra|caves monastery;
+3 Saint Sophia Cathedral; 3 Andrei Rublev|rublev; 3 Sergius of Radonezh; 3 Alexander Nevsky; 3 Candles; 3 Incense; 3 Great Lent|lent|fasting; 3 Baptism; 3 Eucharist|communion; 3 Chrismation; 3 Hesychasm|jesus prayer; 3 Gregory Palamas; 3 Boris and Gleb; 3 Olga of Kiev|princess olga|saint olga; 3 John Chrysostom; 3 Basil the Great; 3 Nicene Creed; 3 Ecumenical councils; 3 Theotokos|virgin mary; 3 Church bells|bells; 3 Trinity Lavra of St. Sergius|trinity lavra|sergiev posad; 3 Orthodox Christmas|january 7;
+4 Prosphora; 4 Starets|elder; 4 Hegumen|igumen|abbot; 4 Archimandrite; 4 Pysanky|pysanka|easter eggs; 4 Kulich; 4 Christ is risen|paschal greeting
+? Wild card | Name an animal that lives (or once lived) in the forests or steppes of Eurasia.
+1 Wolf; 1 Brown bear|bear; 1 Horse;
+2 Red deer|deer; 2 Moose|elk; 2 Wild boar|boar; 2 Red fox|fox; 2 Lynx; 2 Sable; 2 Saiga|saiga antelope; 2 Marmot; 2 European bison|wisent|bison; 2 Beaver; 2 Red squirrel|squirrel; 2 Hare; 2 Golden eagle|eagle; 2 Owl; 2 Woodpecker; 2 Reindeer;
+3 Przewalski's horse|takhi; 3 Mongolian gazelle|gazelle; 3 Wolverine; 3 Badger; 3 Stoat|ermine; 3 Mink; 3 Pine marten|marten; 3 Otter; 3 Hedgehog; 3 Ground squirrel|suslik; 3 Jerboa; 3 Great bustard|bustard; 3 Demoiselle crane|crane; 3 Siberian tiger|amur tiger|tiger; 3 Kulan|onager|wild ass; 3 Bactrian camel|camel; 3 Raccoon dog; 3 Polecat; 3 Capercaillie; 3 Black grouse|grouse; 3 Musk deer; 3 Roe deer;
+4 Aurochs; 4 Tarpan; 4 Pika|steppe pika; 4 Corsac fox; 4 Pallas's cat|manul; 4 Hazel grouse; 4 Saker falcon|saker
+? Power | Name a kingdom, principality, or other state in Eastern or Central Europe between 1200 and 1450.
+1 Kievan Rus|kyivan rus|rus; 1 Kingdom of Hungary|hungary; 1 Kingdom of Poland|poland;
+2 Grand Duchy of Moscow|muscovy|moscow; 2 Novgorod Republic|novgorod; 2 Grand Duchy of Lithuania|lithuania; 2 Kingdom of Bohemia|bohemia; 2 Holy Roman Empire; 2 Byzantine Empire|byzantium; 2 Second Bulgarian Empire|bulgaria|bulgarian empire; 2 Serbian Empire|serbia|kingdom of serbia; 2 Vladimir-Suzdal|vladimir suzdal; 2 Galicia-Volhynia|galicia volhynia|kingdom of ruthenia; 2 Teutonic Order|state of the teutonic order|prussia; 2 Kingdom of Croatia|croatia; 2 Golden Horde; 2 Duchy of Austria|austria;
+3 Principality of Ryazan|ryazan; 3 Principality of Tver|tver; 3 Pskov Republic|pskov; 3 Wallachia; 3 Moldavia; 3 Kingdom of Bosnia|bosnia|banate of bosnia; 3 Silesia|duchy of silesia; 3 Livonian Order|livonia|livonian confederation; 3 Volga Bulgaria; 3 Principality of Chernigov|chernigov|chernihiv; 3 Principality of Smolensk|smolensk; 3 Principality of Polotsk|polotsk; 3 Despotate of Epirus|epirus; 3 Despotate of the Morea|morea;
+4 Duchy of Masovia|masovia; 4 Duchy of Pomerania|pomerania; 4 Margraviate of Brandenburg|brandenburg; 4 Duchy of Saxony|saxony; 4 Duchy of Bavaria|bavaria; 4 Republic of Ragusa|ragusa|dubrovnik; 4 Zeta; 4 Principality of Halych|halych; 4 Principality of Yaroslavl|yaroslavl
+? Tech | Name something that kept people warm in winter before electricity.
+1 Fire|campfire; 1 Furs|fur; 1 Wool;
+2 Fireplace|hearth; 2 Blankets|blanket; 2 Stove|russian stove|pech; 2 Felt; 2 Cloak; 2 Boots; 2 Mittens|gloves; 2 Fur hat|hat|ushanka; 2 Sheepskin coat|coat|sheepskin; 2 Leather; 2 Firewood|wood; 2 Charcoal; 2 Coal; 2 Peat; 2 Dried dung|dung; 2 Hot tea|tea|hot drinks; 2 Soup;
+3 Kang|heated bed; 3 Ondol; 3 Hypocaust; 3 Brazier; 3 Kotatsu; 3 Warming pan|bed warmer; 3 Tapestries; 3 Thick walls; 3 Shutters; 3 Yurt|ger; 3 Sauna|banya; 3 Down|feathers|eiderdown|quilt; 3 Scarf; 3 Igloo; 3 Heated stones|hot stones; 3 Felt boots|valenki; 3 Chimney; 3 Livestock|animals;
+4 Tile stove|kachelofen; 4 Furnace; 4 Hot springs|onsen; 4 Hibachi; 4 Korsi

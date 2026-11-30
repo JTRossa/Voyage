@@ -429,3 +429,55 @@
 2 Methane; 2 Neon; 2 Argon; 2 Chlorine; 2 Fluorine; 2 Krypton; 2 Xenon; 2 Radon; 2 Ozone; 2 Ammonia; 2 Carbon monoxide; 2 Propane; 2 Butane; 2 Natural gas; 2 Nitrous oxide|laughing gas; 2 Sulfur dioxide|sulphur dioxide; 2 Hydrogen sulfide|hydrogen sulphide; 2 Ethylene|ethene; 2 Acetylene|ethyne; 2 Nitrogen dioxide; 2 Ethane; 2 Hydrogen chloride; 2 Air;
 3 Nitric oxide|nitrogen monoxide
 4 Sulfur hexafluoride|sulphur hexafluoride; 4 Silane; 4 Arsine; 4 Phosphine; 4 Chloromethane; 4 Diborane; 4 Freon|chlorofluorocarbons|cfcs
+
+@voyage villa | The Revolution Rides the Rails | Pancho Villa's Division of the North · Ciudad Juárez to Mexico City · 1913–1914
+? People | Name a person connected with the Mexican Revolution (1910–1920).
+1 Pancho Villa|francisco villa|villa; 1 Emiliano Zapata|zapata; 1 Porfirio Díaz|porfirio diaz|diaz;
+2 Francisco Madero|madero; 2 Venustiano Carranza|carranza; 2 Álvaro Obregón|alvaro obregon|obregon; 2 Victoriano Huerta|huerta; 2 Plutarco Elías Calles|calles; 2 Woodrow Wilson; 2 John J. Pershing|pershing; 2 La Adelita|adelitas|soldaderas; 2 Felipe Ángeles|felipe angeles; 2 Pascual Orozco; 2 Ricardo Flores Magón|flores magon;
+3 Lázaro Cárdenas|lazaro cardenas|cardenas; 3 Adolfo de la Huerta; 3 José Vasconcelos|vasconcelos; 3 Diego Rivera; 3 Henry Lane Wilson; 3 Bernardo Reyes; 3 Félix Díaz|felix diaz; 3 José María Pino Suárez|pino suarez; 3 Eulalio Gutiérrez|eulalio gutierrez; 3 Pablo González|pablo gonzalez; 3 Genovevo de la O; 3 John Reed; 3 José Guadalupe Posada|posada; 3 Hermila Galindo; 3 Carmen Serdán|carmen serdan; 3 Aquiles Serdán|aquiles serdan; 3 Mariano Azuela|azuela;
+4 Ambrose Bierce; 4 Juana Belén Gutiérrez de Mendoza; 4 Petra Herrera; 4 Otilio Montaño|otilio montano; 4 Gustavo Madero; 4 Tomás Urbina|tomas urbina; 4 Rodolfo Fierro
+? Places | Name a country in North America, Central America, South America, or the Caribbean.
+1 United States|usa|us|america; 1 Mexico; 1 Canada; 1 Brazil; 1 Argentina;
+2 Chile; 2 Peru; 2 Colombia; 2 Venezuela; 2 Cuba; 2 Ecuador; 2 Bolivia; 2 Paraguay; 2 Uruguay; 2 Guatemala; 2 Honduras; 2 El Salvador; 2 Nicaragua; 2 Costa Rica; 2 Panama; 2 Jamaica; 2 Haiti; 2 Dominican Republic; 2 Belize;
+3 Guyana; 3 Suriname; 3 The Bahamas|bahamas; 3 Trinidad and Tobago|trinidad; 3 Barbados; 3 Grenada; 3 Saint Lucia|st lucia; 3 Dominica; 3 Antigua and Barbuda|antigua;
+4 Saint Kitts and Nevis|st kitts and nevis|st kitts; 4 Saint Vincent and the Grenadines|st vincent
+? Power | Name a goal or reform of the Mexican Revolution or the Constitution of 1917.
+1 Land reform|land redistribution|agrarian reform; 1 Ejidos|ejido;
+2 Effective suffrage|free elections|sufragio efectivo; 2 No reelection|no re election; 2 Labor rights|workers rights; 2 Eight-hour workday|eight hour day|8 hour day; 2 Right to strike; 2 Minimum wage; 2 Free public education|public education|secular education; 2 Oil nationalization|nationalizing oil|subsoil rights; 2 Limits on the Church|anticlericalism; 2 Land and Liberty|tierra y libertad; 2 Plan of Ayala|plan de ayala; 2 Plan of San Luis Potosí|plan de san luis; 2 Labor unions|unions;
+3 Article 27; 3 Article 123; 3 Article 3; 3 Breaking up haciendas|end of haciendas; 3 Ending debt peonage|debt peonage; 3 Limits on foreign ownership; 3 Limits on child labor|child labor; 3 Separation of church and state;
+4 Free municipality|municipio libre; 4 Maternity protections|maternity leave
+? Society | Name a Mexican painter, writer, musician, actor, or filmmaker.
+1 Frida Kahlo|frida; 1 Diego Rivera;
+2 José Clemente Orozco|orozco; 2 David Alfaro Siqueiros|siqueiros; 2 Octavio Paz; 2 Juan Rulfo; 2 Carlos Fuentes; 2 Sor Juana Inés de la Cruz|sor juana; 2 Rufino Tamayo|tamayo; 2 Pedro Infante; 2 Jorge Negrete; 2 Vicente Fernández|vicente fernandez; 2 Juan Gabriel; 2 Luis Miguel; 2 Thalía|thalia; 2 Carlos Santana|santana; 2 José Guadalupe Posada|posada; 2 Cantinflas|mario moreno; 2 María Félix|maria felix; 2 Guillermo del Toro|del toro; 2 Alfonso Cuarón|cuaron; 2 Alejandro González Iñárritu|inarritu; 2 Salma Hayek; 2 Gael García Bernal|gael garcia bernal;
+3 Laura Esquivel; 3 Elena Poniatowska; 3 Remedios Varo; 3 Leonora Carrington; 3 Agustín Lara|agustin lara; 3 Chavela Vargas; 3 Lila Downs; 3 Natalia Lafourcade; 3 Peso Pluma; 3 Maná|mana; 3 Diego Luna; 3 Dr. Atl|gerardo murillo; 3 Manuel Álvarez Bravo|alvarez bravo; 3 Mariano Azuela; 3 Carlos Chávez|carlos chavez; 3 Silvestre Revueltas; 3 Rosario Castellanos; 3 Alfonso Reyes; 3 Amado Nervo; 3 José María Velasco|jose maria velasco; 3 Juan O'Gorman; 3 Luis Barragán|barragan;
+4 Café Tacvba|cafe tacvba; 4 Valeria Luiselli; 4 Francisco Toledo; 4 Saturnino Herrán; 4 Martín Luis Guzmán
+? Wild card | Name a cactus, succulent, or other desert plant.
+1 Saguaro; 1 Aloe vera|aloe; 1 Prickly pear|nopal|opuntia;
+2 Agave|maguey; 2 Yucca; 2 Joshua tree; 2 Barrel cactus; 2 Cholla; 2 Organ pipe cactus; 2 Ocotillo; 2 Creosote bush|creosote; 2 Mesquite; 2 Sagebrush; 2 Tumbleweed|russian thistle; 2 Date palm; 2 Acacia;
+3 Baobab; 3 Welwitschia; 3 Jade plant; 3 Echeveria; 3 Sotol; 3 Lechuguilla; 3 Palo verde; 3 Desert willow; 3 Dragon fruit|pitaya; 3 Hedgehog cactus; 3 Pincushion cactus|mammillaria; 3 Jojoba; 3 Lithops|living stones; 3 Euphorbia; 3 Tamarisk; 3 Saltbush; 3 Spinifex;
+4 Fishhook cactus; 4 Night-blooming cereus|queen of the night; 4 Cardón|cardon; 4 Senita; 4 Desert marigold; 4 Brittlebush; 4 Desert ironwood|ironwood; 4 Candelilla; 4 Camel thorn; 4 Rose of Jericho; 4 Haworthia; 4 Stonecrop|sedum
+
+@voyage bigthree | The Big Three | Allied wartime summits · Casablanca to Potsdam · 1943–1945
+? Power | Name a decision or outcome of the Tehran, Yalta, or Potsdam conferences.
+1 Creating the United Nations|united nations|un; 1 Dividing Germany into zones|division of germany|occupation zones|zones of occupation;
+2 Opening a second front|second front|d day|operation overlord; 2 Soviet entry into the war against Japan|soviets join war against japan; 2 Free elections in Poland|free elections|polish elections; 2 New Polish borders|oder neisse line|curzon line|polish borders; 2 Dividing Berlin|division of berlin; 2 War crimes trials|nuremberg trials; 2 Denazification; 2 Demilitarization; 2 Reparations; 2 Potsdam Declaration|unconditional surrender of japan|unconditional surrender; 2 Declaration on Liberated Europe; 2 Security Council veto|veto; 2 Democratization;
+3 Kuril Islands to the USSR|kuril islands|sakhalin; 3 Dividing Austria into zones|austria zones; 3 Return of prisoners of war|repatriation; 3 Allied Control Council; 3 Königsberg to the USSR|konigsberg|kaliningrad;
+4 Council of Foreign Ministers; 4 Decartelization; 4 Declaration on Iran; 4 Support for Yugoslav partisans|tito
+? People | Name a person who led the United Kingdom, the United States, or the Soviet Union.
+1 Winston Churchill|churchill; 1 Franklin D. Roosevelt|fdr|franklin roosevelt; 1 Joseph Stalin|stalin; 1 Abraham Lincoln|lincoln; 1 George Washington|washington; 1 Vladimir Lenin|lenin;
+2 Harry Truman|truman; 2 Clement Attlee|attlee; 2 Margaret Thatcher|thatcher; 2 Mikhail Gorbachev|gorbachev; 2 Nikita Khrushchev|khrushchev; 2 Leonid Brezhnev|brezhnev; 2 John F. Kennedy|jfk|kennedy; 2 Ronald Reagan|reagan; 2 Barack Obama|obama; 2 Donald Trump|trump; 2 Joe Biden|biden; 2 Dwight Eisenhower|eisenhower|ike; 2 Theodore Roosevelt|teddy roosevelt; 2 Woodrow Wilson; 2 Neville Chamberlain|chamberlain; 2 Tony Blair|blair; 2 Richard Nixon|nixon; 2 Lyndon B. Johnson|lbj|lyndon johnson; 2 George W. Bush; 2 George H. W. Bush; 2 Bill Clinton|clinton; 2 Jimmy Carter|carter; 2 Thomas Jefferson|jefferson;
+3 Yuri Andropov|andropov; 3 Konstantin Chernenko|chernenko; 3 Georgy Malenkov|malenkov; 3 David Lloyd George|lloyd george; 3 Benjamin Disraeli|disraeli; 3 William Gladstone|gladstone; 3 Robert Walpole|walpole; 3 Harold Macmillan|macmillan; 3 Harold Wilson; 3 Anthony Eden|eden; 3 Boris Johnson; 3 Theresa May; 3 David Cameron|cameron; 3 Gordon Brown; 3 John Major; 3 Rishi Sunak|sunak; 3 Keir Starmer|starmer; 3 Liz Truss|truss; 3 Herbert Hoover|hoover; 3 Calvin Coolidge|coolidge; 3 Ulysses S. Grant; 3 John Adams; 3 James Madison|madison; 3 Andrew Jackson; 3 Stanley Baldwin|baldwin; 3 Ramsay MacDonald|ramsay macdonald; 3 William Pitt the Younger|pitt the younger; 3 Edward Heath|heath; 3 Gerald Ford
+? Places | Name a city or town in North Africa (from Egypt to Morocco).
+1 Cairo; 1 Casablanca; 1 Alexandria;
+2 Marrakesh|marrakech; 2 Tunis; 2 Algiers; 2 Tripoli; 2 Rabat; 2 Fez|fes; 2 Tangier|tangiers; 2 Benghazi; 2 Luxor; 2 Aswan; 2 Giza; 2 Oran; 2 Port Said; 2 Suez; 2 Agadir; 2 Tobruk; 2 El Alamein|alamein;
+3 Khartoum; 3 Constantine; 3 Annaba; 3 Sfax; 3 Sousse; 3 Kairouan; 3 Carthage; 3 Bizerte; 3 Meknes; 3 Essaouira; 3 Chefchaouen; 3 Ouarzazate; 3 Tetouan; 3 Misrata; 3 Sirte; 3 Ghadames; 3 Tlemcen; 3 Ismailia; 3 Mansoura; 3 Asyut; 3 Sharm el-Sheikh|sharm el sheikh; 3 Hurghada; 3 Siwa; 3 Tamanrasset; 3 Ghardaïa|ghardaia;
+4 Laayoune|el aaiun; 4 Ceuta; 4 Melilla; 4 Omdurman; 4 Tanta; 4 Damietta; 4 Rosetta|rashid; 4 Kufra
+? War | Name a country or territory occupied or annexed by Nazi Germany between 1938 and 1945.
+1 France|vichy france; 1 Poland; 1 Netherlands|holland; 1 Belgium;
+2 Norway; 2 Denmark; 2 Greece; 2 Yugoslavia; 2 Czechoslovakia; 2 Austria; 2 Luxembourg; 2 Soviet Union|ussr; 2 Ukraine; 2 Belarus; 2 Lithuania; 2 Latvia; 2 Estonia; 2 Sudetenland;
+3 Hungary; 3 Italy; 3 Albania; 3 Serbia; 3 Slovakia; 3 Channel Islands|jersey|guernsey; 3 Tunisia; 3 Russia; 3 Alsace-Lorraine|alsace|lorraine; 3 Bohemia and Moravia|protectorate of bohemia and moravia;
+4 Monaco; 4 Memel|klaipeda|memel territory
+? Wild card | Name a seaside resort or beach destination anywhere in the world.
+1 Nha Trang; 1 Bali; 1 Phuket; 1 Waikiki|honolulu|hawaii; 1 Cancún|cancun; 1 Miami Beach|miami;
+2 Da Nang|danang; 2 Phú Quốc|phu quoc; 2 Vũng Tàu|vung tau; 2 Mũi Né|mui ne; 2 Pattaya; 2 Boracay; 2 Maldives; 2 Ibiza; 2 Mallorca|majorca; 2 Nice; 2 Cannes; 2 Saint-Tropez|st tropez|saint tropez; 2 Monte Carlo|monaco; 2 Amalfi Coast|amalfi; 2 Santorini; 2 Mykonos; 2 Copacabana; 2 Rio de Janeiro|rio; 2 Gold Coast; 2 Bondi Beach|bondi; 2 Yalta; 2 Sochi; 2 Brighton; 2 Acapulco; 2 Punta Cana; 2 Seychelles; 2 Mauritius; 2 Zanzibar; 2 Goa; 2 Jeju Island|jeju; 2 Okinawa; 2 Malibu; 2 Fiji; 2 Bora Bora; 2 Tahiti; 2 French Riviera|riviera|cote dazur;
+3 Quy Nhơn|quy nhon; 3 Hội An|hoi an; 3 Côn Đảo|con dao; 3 Blackpool; 3 Biarritz; 3 Benidorm; 3 Antalya; 3 Bodrum; 3 Sharm el-Sheikh|sharm el sheikh; 3 Hurghada; 3 Puerto Vallarta; 3 Cabo San Lucas|cabo; 3 Montego Bay; 3 Langkawi; 3 Sanya; 3 Atlantic City; 3 Varadero; 3 Dubrovnik; 3 Marbella; 3 Algarve; 3 Sorrento; 3 Capri; 3 Lombok; 3 Krabi; 3 Koh Samui|ko samui

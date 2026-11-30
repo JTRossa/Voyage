@@ -431,3 +431,57 @@
 2 Coyote; 2 Guacamole; 2 Tamale|tamal; 2 Cacao; 2 Ocelot; 2 Axolotl; 2 Chia; 2 Chipotle; 2 Mole; 2 Tomatillo; 2 Peyote; 2 Mesquite; 2 Atlatl; 2 Pozole|posole; 2 Mezcal|mescal; 2 Jicama; 2 Copal;
 3 Quetzal; 3 Achiote; 3 Chicle; 3 Epazote; 3 Huipil; 3 Comal; 3 Metate; 3 Molcajete; 3 Pinole; 3 Atole; 3 Nopal; 3 Sapote|zapote|sapodilla; 3 Chayote; 3 Elote; 3 Mexico; 3 Guatemala; 3 Huitlacoche|cuitlacoche; 3 Ocote;
 4 Teosinte; 4 Chinampa; 4 Tianguis; 4 Mecate; 4 Jalapeno
+
+@voyage joan | The Maid of Orléans | Joan of Arc · Domrémy to Compiègne · 1429–1430
+? Power | Name a battle or siege of the Hundred Years' War (1337–1453).
+1 Agincourt|azincourt; 1 Crécy|crecy; 1 Siege of Orléans|orleans;
+2 Poitiers; 2 Sluys|sluis; 2 Castillon; 2 Patay; 2 Formigny; 2 Siege of Calais|calais; 2 Siege of Rouen|rouen;
+3 Verneuil; 3 Neville's Cross; 3 Nájera|najera; 3 Auray; 3 La Rochelle; 3 Cocherel; 3 Siege of Harfleur|harfleur; 3 Baugé|bauge; 3 Jargeau; 3 Siege of Compiègne|compiegne; 3 Rouvray|battle of the herrings|herrings; 3 Pontvallain; 3 Cravant;
+4 Mauron; 4 Saint-Pol-de-Léon|saint pol de leon; 4 La Roche-Derrien|la roche derrien; 4 Winchelsea|les espagnols sur mer; 4 Arnemuiden; 4 Gerberoy; 4 Valmont; 4 Meung-sur-Loire|meung; 4 Beaugency; 4 Cadzand; 4 Auberoche; 4 Blanchetaque; 4 Bergerac
+? People | Name a person connected with the Hundred Years' War or with Joan of Arc.
+1 Joan of Arc|jeanne darc|joan|maid of orleans; 1 Henry V; 1 Charles VII;
+2 Edward III; 2 Edward the Black Prince|black prince; 2 Philip VI; 2 John II|john the good; 2 Charles VI; 2 Henry VI; 2 Charles V|charles the wise; 2 Bertrand du Guesclin|du guesclin; 2 Pierre Cauchon|cauchon; 2 John, Duke of Bedford|duke of bedford|john of lancaster; 2 Philip the Good;
+3 Jean de Dunois|dunois|bastard of orleans; 3 La Hire|etienne de vignolles; 3 John Talbot|talbot; 3 Yolande of Aragon|yolande; 3 Isabeau of Bavaria|isabeau; 3 Robert de Baudricourt|baudricourt; 3 John the Fearless; 3 Louis of Orléans|louis of orleans; 3 Charles of Orléans|charles of orleans|charles dorleans; 3 Richard II; 3 Henry IV; 3 Jean Froissart|froissart; 3 Christine de Pizan|christine de pisan; 3 Isabella of France; 3 John of Gaunt; 3 Catherine of Valois;
+4 Arthur de Richemont|richemont; 4 Thomas Montagu|earl of salisbury; 4 John Fastolf|fastolf; 4 Jean de Metz; 4 Bertrand de Poulengy; 4 Jacques d'Arc; 4 Pierre d'Arc; 4 Étienne Marcel|etienne marcel; 4 Guillaume Cale; 4 Boucicaut; 4 Olivier de Clisson|clisson; 4 Jacques Coeur; 4 Margaret of Anjou
+? Places | Name a river in France.
+1 Seine; 1 Loire; 1 Rhône|rhone;
+2 Garonne; 2 Rhine|rhin; 2 Dordogne; 2 Meuse|maas; 2 Moselle; 2 Marne; 2 Saône|saone;
+3 Somme; 3 Lot; 3 Tarn; 3 Charente; 3 Vienne; 3 Oise; 3 Aisne; 3 Allier; 3 Cher; 3 Indre; 3 Isère|isere; 3 Durance; 3 Yonne; 3 Vilaine; 3 Orne; 3 Scheldt|escaut; 3 Adour; 3 Aude; 3 Doubs; 3 Sarthe; 3 Mayenne; 3 Creuse; 3 Var; 3 Hérault|herault;
+4 Vézère|vezere; 4 Gard; 4 Ardèche|ardeche; 4 Aube; 4 Loir; 4 Eure; 4 Sambre; 4 Lys|leie; 4 Ill; 4 Drôme|drome; 4 Vire; 4 Rance; 4 Aveyron; 4 Ain; 4 Arve
+? Belief | Name a religious order of the Catholic Church (monks, friars, or nuns).
+1 Franciscans|franciscan|order of friars minor; 1 Benedictines|benedictine; 1 Dominicans|dominican|order of preachers; 1 Jesuits|jesuit|society of jesus;
+2 Cistercians; 2 Carmelites; 2 Augustinians|augustinian friars|austin friars; 2 Poor Clares|order of saint clare; 2 Carthusians; 2 Cluniacs|cluny;
+3 Trappists; 3 Premonstratensians|norbertines; 3 Ursulines; 3 Capuchins; 3 Servites; 3 Minims; 3 Bridgettines|brigittines; 3 Missionaries of Charity; 3 Salesians; 3 Trinitarians; 3 Mercedarians; 3 Celestines; 3 Camaldolese; 3 Hieronymites|jeronimites; 3 Oratorians; 3 Redemptorists; 3 Passionists; 3 Marists; 3 Vincentians|lazarists; 3 Daughters of Charity;
+4 Gilbertines; 4 Grandmontines; 4 Vallombrosians; 4 Theatines; 4 Barnabites; 4 Piarists; 4 Sisters of Mercy; 4 De La Salle Brothers|christian brothers; 4 Humiliati; 4 Olivetans
+? Wild card | Name an object or symbol associated with kings and queens.
+1 Crown; 1 Throne; 1 Scepter|sceptre;
+2 Orb|globus cruciger; 2 Sword of state|sword; 2 Ring|coronation ring; 2 Robe|royal robe|coronation robe; 2 Ermine; 2 Fleur-de-lis|fleur de lys; 2 Coat of arms; 2 Royal seal|seal|great seal; 2 Royal standard|banner|flag; 2 Lion; 2 Eagle; 2 Purple|purple cloth; 2 Palace; 2 Castle;
+3 Diadem; 3 Coronet; 3 Mace; 3 Holy oil|chrism|holy ampulla|ampulla; 3 Canopy|baldachin; 3 Spurs; 3 Mantle|cloak; 3 Crown jewels|jewels; 3 Gold; 3 Dragon; 3 Chrysanthemum; 3 Parasol|umbrella|chhatra; 3 Hand of justice|main de justice; 3 Stone of Scone|stone of destiny; 3 Peacock Throne; 3 Three Sacred Treasures|imperial regalia of japan;
+4 Uraeus; 4 Crook and flail|crook|flail; 4 Double crown|pschent; 4 Golden Stool; 4 Dragon robe|yellow robe; 4 Armills|bracelets; 4 Oriflamme; 4 Laurel wreath|laurel
+
+@voyage tughluq | The Capital That Moved | Muhammad bin Tughluq · Delhi to Daulatabad · 1327
+? Trade | Name a form of money used somewhere in the world before 1500.
+1 Gold coins|gold coin|gold; 1 Silver coins|silver coin|silver; 1 Paper money|banknotes|jiaozi|huizi; 1 Cowrie shells|cowries|cowrie;
+2 Copper coins|copper|bronze coins|cash coins; 2 Dinar; 2 Dirham; 2 Tanka|tanga; 2 Jital; 2 Florin; 2 Ducat|zecchino|sequin; 2 Penny|pennies|denier; 2 Salt; 2 Cacao beans|cacao|cocoa beans; 2 Bezant|hyperpyron|besant; 2 Livre; 2 Groat; 2 Pound|pound sterling; 2 Solidus|sou;
+3 Grosso|groschen; 3 Fanam; 3 Pagoda|varaha; 3 Copper axes|axe money; 3 Cotton cloth|quachtli|cloth; 3 Silver ingots|sycee|tael; 3 Akçe|akce|asper; 3 Écu|ecu; 3 Noble; 3 Real; 3 Maravedí|maravedi; 3 Spondylus shells|spondylus; 3 Gold dust;
+4 Token coins|token currency|brass coins|bronze tokens; 4 Shahrukhi; 4 Copper crosses|katanga crosses|croisettes; 4 Raffia cloth|raffia; 4 Nzimbu shells|nzimbu; 4 Mark
+? Places | Name a city in India today.
+1 Delhi|new delhi; 1 Mumbai|bombay; 1 Kolkata|calcutta; 1 Chennai|madras; 1 Bengaluru|bangalore;
+2 Hyderabad; 2 Agra; 2 Jaipur; 2 Varanasi|benares|banaras; 2 Pune|poona; 2 Ahmedabad; 2 Lucknow; 2 Amritsar; 2 Panaji|panjim|goa; 2 Kochi|cochin; 2 Kanpur; 2 Surat; 2 Udaipur; 2 Jodhpur; 2 Mysuru|mysore;
+3 Daulatabad; 3 Aurangabad|chhatrapati sambhajinagar; 3 Gwalior; 3 Bhopal; 3 Indore; 3 Patna; 3 Nagpur; 3 Kozhikode|calicut; 3 Madurai; 3 Thiruvananthapuram|trivandrum; 3 Visakhapatnam|vizag; 3 Chandigarh; 3 Shimla|simla; 3 Darjeeling; 3 Srinagar; 3 Bhubaneswar; 3 Guwahati; 3 Prayagraj|allahabad; 3 Mangaluru|mangalore; 3 Coimbatore; 3 Nashik; 3 Vadodara|baroda;
+4 Chanderi; 4 Dhar; 4 Hampi; 4 Bidar; 4 Kalaburagi|gulbarga; 4 Vijayapura|bijapur; 4 Jaunpur; 4 Mandu; 4 Puducherry|pondicherry; 4 Thanjavur|tanjore; 4 Leh; 4 Imphal; 4 Shillong; 4 Ujjain; 4 Bodh Gaya; 4 Mathura
+? Belief | Name a Sufi saint or Bhakti poet-saint of South Asia (any period).
+1 Kabir; 1 Guru Nanak|nanak; 1 Mirabai|meerabai|meera|mira bai;
+2 Nizamuddin Auliya|nizamuddin; 2 Moinuddin Chishti|khwaja moinuddin chishti|khwaja garib nawaz; 2 Tulsidas; 2 Surdas; 2 Chaitanya|chaitanya mahaprabhu; 2 Amir Khusrau|amir khusro; 2 Ramanuja; 2 Ravidas|raidas; 2 Bulleh Shah;
+3 Baba Farid|fariduddin ganjshakar; 3 Bakhtiyar Kaki|qutbuddin bakhtiyar kaki; 3 Lal Shahbaz Qalandar|shahbaz qalandar; 3 Ali Hujwiri|data ganj bakhsh|hujwiri; 3 Salim Chishti; 3 Namdev; 3 Dnyaneshwar|jnaneshwar|gyaneshwar; 3 Tukaram; 3 Ramananda; 3 Basava|basavanna; 3 Akka Mahadevi; 3 Andal; 3 Lal Ded|lalleshwari|lalla; 3 Nund Rishi|sheikh nooruddin; 3 Vallabha|vallabhacharya; 3 Madhva|madhvacharya; 3 Shah Abdul Latif Bhittai|shah abdul latif; 3 Sultan Bahu; 3 Waris Shah; 3 Purandara Dasa; 3 Kanakadasa; 3 Sankardev|srimanta sankardev; 3 Ramprasad Sen;
+4 Gesudaraz|bande nawaz; 4 Nasiruddin Chiragh Dehlavi|chiragh dehlavi; 4 Shah Jalal; 4 Bahauddin Zakariya; 4 Eknath; 4 Narsinh Mehta; 4 Vidyapati; 4 Jayadeva; 4 Dadu Dayal|dadu; 4 Annamacharya; 4 Nammalvar; 4 Appar; 4 Manikkavacakar
+? Tech | Name an architectural feature of Indian temples, mosques, forts, or tombs.
+1 Dome; 1 Minaret; 1 Arch|pointed arch;
+2 Courtyard; 2 Mihrab; 2 Minbar; 2 Jali|jaali|lattice screen; 2 Chhatri; 2 Iwan; 2 Calligraphy; 2 Charbagh|chahar bagh|garden; 2 Gopuram; 2 Shikhara; 2 Mandapa; 2 Garbhagriha|sanctum; 2 Pillars|columns; 2 Stepwell|baoli|vav; 2 Temple tank|tank; 2 Gateway|darwaza|gate;
+3 Pietra dura|inlay; 3 Red sandstone|sandstone; 3 White marble|marble; 3 Muqarnas; 3 Squinch; 3 Pishtaq; 3 Corbel|corbelled arch|corbeling; 3 Vimana; 3 Amalaka; 3 Torana; 3 Kalasha|finial|kalash; 3 Brackets; 3 Fountains; 3 Water channels; 3 Chhajja|eaves; 3 Battlements|merlons; 3 Glazed tiles|tiles; 3 Arabesque|geometric patterns;
+4 Qibla wall|qibla; 4 Sahn; 4 Ardhamandapa; 4 Bangla roof|bangaldar
+? Wild card | Name a fort, fortress, or walled citadel from history.
+1 Great Wall of China|great wall; 1 Red Fort|lal qila; 1 Tower of London;
+2 Daulatabad Fort|devagiri; 2 Alhambra; 2 Masada; 2 Krak des Chevaliers; 2 Edinburgh Castle; 2 Moscow Kremlin|kremlin; 2 Agra Fort; 2 Golconda; 2 Mehrangarh; 2 Carcassonne; 2 Château Gaillard|chateau gaillard; 2 Windsor Castle; 2 Sacsayhuamán|sacsayhuaman; 2 Citadel of Aleppo|aleppo citadel; 2 Cairo Citadel|citadel of saladin; 2 Walls of Constantinople|theodosian walls; 2 Walls of Ávila|avila;
+3 Great Zimbabwe; 3 Himeji Castle|himeji; 3 Hwaseong; 3 Kumbhalgarh; 3 Chittorgarh|chittor; 3 Gwalior Fort; 3 Amber Fort|amer fort; 3 Jaisalmer Fort; 3 Tughlaqabad; 3 Rumeli Hisarı|rumeli hisari|rumelihisari; 3 Malbork|marienburg; 3 Conwy Castle; 3 Caernarfon Castle; 3 Kerak Castle|kerak; 3 Mont-Saint-Michel|mont saint michel; 3 Fort Jesus; 3 Elmina Castle; 3 Castel Sant'Angelo; 3 Peter and Paul Fortress; 3 Imperial City of Huế|hue citadel|citadel of hue; 3 Cổ Loa Citadel|co loa; 3 Thăng Long Citadel|thang long; 3 Hồ Citadel|ho citadel|thanh nha ho;
+4 Rohtas Fort; 4 Lahore Fort; 4 Bala Hissar; 4 Arg-e Bam|bam citadel; 4 Alamut; 4 Qaitbay Citadel; 4 Belgrade Fortress|kalemegdan; 4 Spiš Castle|spis castle; 4 El Morro|castillo san felipe del morro; 4 Castillo de San Marcos; 4 Fortress of Louisbourg|louisbourg; 4 Suomenlinna; 4 Fasil Ghebbi|gondar

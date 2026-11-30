@@ -421,3 +421,55 @@
 2 Alain Prost|prost; 2 Niki Lauda|lauda; 2 Juan Manuel Fangio|fangio; 2 Sebastian Vettel|vettel; 2 Fernando Alonso|alonso; 2 Kimi Raikkonen|raikkonen; 2 Charles Leclerc|leclerc; 2 Lando Norris|norris; 2 Jim Clark; 2 Stirling Moss; 2 Jackie Stewart; 2 Mario Andretti|andretti; 2 Graham Hill; 2 Damon Hill; 2 Nelson Piquet|piquet; 2 Nigel Mansell|mansell; 2 Mika Hakkinen|hakkinen; 2 Jenson Button|button; 2 Nico Rosberg|rosberg; 2 Keke Rosberg; 2 Daniel Ricciardo|ricciardo; 2 Sergio Perez|checo perez; 2 Carlos Sainz; 2 Stephane Peterhansel|peterhansel; 2 Nasser Al-Attiyah|al attiyah; 2 Sebastien Loeb|loeb; 2 Sebastien Ogier|ogier; 2 Marc Marquez|marquez; 2 Giacomo Agostini|agostini; 2 Danica Patrick; 2 Dale Earnhardt; 2 Richard Petty; 2 Jeff Gordon; 2 Colin McRae|mcrae; 2 George Russell; 2 Oscar Piastri|piastri; 2 Valtteri Bottas|bottas; 2 Zhou Guanyu; 2 Yuki Tsunoda|tsunoda;
 3 Ari Vatanen|vatanen; 3 Cyril Neveu; 3 Hubert Auriol; 3 Jacky Ickx|ickx; 3 Juan Pablo Montoya|montoya; 3 Emerson Fittipaldi|fittipaldi; 3 Jack Brabham|brabham; 3 Jochen Rindt; 3 James Hunt; 3 Gilles Villeneuve; 3 Jacques Villeneuve; 3 Michele Mouton|mouton; 3 Mick Doohan; 3 Casey Stoner; 3 Jorge Lorenzo; 3 Barry Sheene; 3 Kenny Roberts; 3 Wayne Rainey; 3 Jimmie Johnson; 3 Kyle Busch; 3 Juha Kankkunen; 3 Tommi Makinen; 3 Carlos Sainz Jr.|carlos sainz jr; 3 Kazuki Nakajima; 3 Kamui Kobayashi; 3 Takuma Sato|sato; 3 Narain Karthikeyan
 4 Fabrizia Pons; 4 Jutta Kleinschmidt|kleinschmidt; 4 Hiroshi Masuoka|masuoka; 4 Cyril Despres|despres; 4 Marc Coma|coma
+
+@voyage soy | The Soybean Highway | Brazilian soybeans · Cuiabá to Belém · today
+? Trade | Name a food or product made from soybeans.
+1 Tofu; 1 Soy sauce; 1 Soy milk|soymilk;
+2 Edamame; 2 Miso; 2 Tempeh; 2 Natto; 2 Soybean oil|vegetable oil; 2 Soybean meal|animal feed|soy meal; 2 Tofu skin|yuba; 2 Textured vegetable protein|soy protein|tvp; 2 Doenjang|fermented soybean paste; 2 Plant-based meat|veggie burgers; 2 Biodiesel;
+3 Gochujang; 3 Fermented black beans|douchi; 3 Kinako; 3 Okara; 3 Soybean sprouts; 3 Hoisin sauce|hoisin; 3 Teriyaki sauce|teriyaki; 3 Stinky tofu; 3 Tofu pudding|douhua|tao pho; 3 Soy lecithin|lecithin; 3 Margarine; 3 Soy candles; 3 Soy ink; 3 Infant formula; 3 Soy flour; 3 Salad dressing; 3 Tương|tuong;
+4 Mayonnaise; 4 Soy crayons|crayons; 4 Bioplastics; 4 Lubricants
+? Places | Name a country or territory in South America.
+1 Brazil; 1 Argentina; 1 Chile; 1 Peru; 1 Colombia;
+2 Venezuela; 2 Ecuador; 2 Bolivia; 2 Paraguay; 2 Uruguay;
+3 Guyana; 3 Suriname;
+4 French Guiana
+? Society | Name a Brazilian food, drink, dance, music style, or sport.
+1 Samba; 1 Carnival|carnaval; 1 Football|soccer;
+2 Feijoada; 2 Capoeira; 2 Bossa nova; 2 Caipirinha; 2 Pão de queijo|pao de queijo|cheese bread; 2 Açaí|acai|acai bowl; 2 Brigadeiro; 2 Churrasco|brazilian barbecue; 2 Guaraná|guarana; 2 Coxinha; 2 Farofa; 2 Moqueca; 2 Picanha; 2 Forró|forro; 2 Baile funk|funk carioca|brazilian funk; 2 Cachaça|cachaca; 2 Brazilian jiu-jitsu|bjj;
+3 Festa Junina; 3 Axé|axe music; 3 Frevo; 3 Maracatu; 3 Pagode; 3 Sertanejo; 3 Tapioca|beiju; 3 Futsal; 3 Acarajé|acaraje; 3 Pastel; 3 Chimarrão|chimarrao|mate; 3 Lambada; 3 Telenovelas|novelas;
+4 Footvolley; 4 Vatapá|vatapa; 4 Quindim; 4 Beijinho; 4 Tacacá|tacaca; 4 Maniçoba|manicoba; 4 Boi-bumbá|boi bumba|bumba meu boi; 4 Carimbó|carimbo
+? Issues | Name a product whose farming, ranching, or harvesting has led to deforestation.
+1 Soybeans|soy; 1 Palm oil|oil palm; 1 Beef|cattle;
+2 Cocoa|cacao|chocolate; 2 Coffee; 2 Rubber; 2 Timber|wood|logging; 2 Paper|pulp; 2 Corn|maize; 2 Sugarcane|sugar; 2 Bananas; 2 Rice; 2 Cotton; 2 Avocados; 2 Cassava|manioc; 2 Tea;
+3 Eucalyptus; 3 Acacia; 3 Teak; 3 Gold; 3 Pineapple; 3 Leather; 3 Charcoal; 3 Black pepper|pepper; 3 Tobacco; 3 Coconuts
+? Geography | Name a river in South America.
+1 Amazon|amazonas;
+2 Orinoco; 2 Paraná|parana; 2 Río de la Plata|rio de la plata|river plate; 2 Magdalena; 2 São Francisco|sao francisco; 2 Madeira; 2 Rio Negro|negro; 2 Tapajós|tapajos; 2 Xingu; 2 Paraguay River|paraguay; 2 Uruguay River|uruguay; 2 Tocantins; 2 Araguaia; 2 Ucayali; 2 Marañón|maranon; 2 Iguazu|iguacu|iguassu;
+3 Purus; 3 Juruá|jurua; 3 Japurá|caqueta; 3 Putumayo; 3 Napo; 3 Madre de Dios; 3 Beni; 3 Mamoré|mamore; 3 Pilcomayo; 3 Bermejo; 3 Chubut; 3 Biobío|biobio; 3 Cauca; 3 Atrato; 3 Essequibo; 3 Caroní|caroni; 3 Apure; 3 Meta; 3 Guaviare; 3 Rio Branco|branco; 3 Teles Pires; 3 Juruena; 3 Cuiabá River|cuiaba; 3 Tietê|tiete; 3 Parnaíba|parnaiba; 3 Urubamba; 3 Huallaga; 3 Rímac|rimac;
+4 Maipo; 4 Loa; 4 Baker; 4 Coppename; 4 Maroni|marowijne; 4 Oyapock; 4 Jequitinhonha
+
+@voyage goldenquad | The Golden Quadrilateral | India's highway network · Delhi to Mumbai · 2001–2012
+? Trade | Name an Indian company or brand.
+1 Tata|tata group|tata motors; 1 Reliance|reliance industries|jio; 1 Infosys;
+2 Wipro; 2 Mahindra|mahindra and mahindra; 2 Bajaj|bajaj auto; 2 Airtel|bharti airtel; 2 Tata Consultancy Services|tcs; 2 HCLTech|hcl; 2 Adani|adani group; 2 Hero MotoCorp|hero; 2 Maruti Suzuki|maruti; 2 Air India; 2 IndiGo|indigo airlines; 2 State Bank of India|sbi; 2 HDFC Bank|hdfc; 2 ICICI Bank|icici; 2 Flipkart; 2 Paytm; 2 Ola; 2 Zomato; 2 Swiggy; 2 Amul; 2 Britannia; 2 Parle|parle-g; 2 Haldiram's|haldirams; 2 Royal Enfield; 2 TVS Motor|tvs; 2 Larsen & Toubro|larsen and toubro|l&t; 2 Serum Institute of India|serum institute; 2 Taj Hotels|taj; 2 T-Series|t series;
+3 Dabur; 3 Patanjali; 3 Asian Paints; 3 Godrej; 3 Titan; 3 Tanishq; 3 ONGC; 3 Indian Oil; 3 Sun Pharma; 3 Cipla; 3 Dr. Reddy's|dr reddys; 3 Bharat Biotech|covaxin; 3 Oyo; 3 Byju's|byjus; 3 Tech Mahindra; 3 Kingfisher; 3 Yash Raj Films; 3 Zee TV|zee; 3 Nykaa; 3 Myntra; 3 PhonePe;
+4 Jet Airways; 4 Razorpay; 4 Zerodha
+? Geography | Name a river in India.
+1 Ganges|ganga; 1 Indus; 1 Brahmaputra;
+2 Yamuna|jamuna; 2 Godavari; 2 Krishna; 2 Narmada; 2 Kaveri|cauvery; 2 Mahanadi; 2 Tapti|tapi; 2 Sutlej; 2 Beas; 2 Chenab; 2 Jhelum; 2 Ravi; 2 Hooghly|hugli;
+3 Gomti; 3 Chambal; 3 Son; 3 Ghaghara|ghaghra; 3 Kosi; 3 Gandak; 3 Damodar; 3 Tungabhadra; 3 Periyar; 3 Sabarmati; 3 Mahi; 3 Betwa; 3 Alaknanda; 3 Bhagirathi; 3 Teesta; 3 Barak; 3 Penner|pennar; 3 Vaigai; 3 Bhima; 3 Mandovi;
+4 Thamirabarani|tamraparni; 4 Zuari; 4 Netravati; 4 Sharavati; 4 Ken; 4 Subarnarekha; 4 Pamba; 4 Bharathapuzha
+? Tech | Name a kind of vehicle you might see on a road in India or Vietnam.
+1 Car; 1 Motorbike|motorcycle|motorbikes; 1 Bus; 1 Truck|lorry;
+2 Scooter|moped|xe may; 2 Auto rickshaw|tuk tuk|tuk-tuk|auto|rickshaw; 2 Cycle rickshaw|cyclo|xich lo|pedicab; 2 Bicycle|bike|cycle; 2 Taxi|cab; 2 Van|minivan; 2 Bullock cart|ox cart; 2 Tractor; 2 Ambulance; 2 Fire truck|fire engine; 2 Police car; 2 SUV|jeep;
+3 Electric scooter|electric motorbike|e scooter; 3 Electric car|ev; 3 Motorbike taxi|xe om|bike taxi|grab bike; 3 Tanker truck|tanker; 3 Container truck|semi truck|trailer truck; 3 School bus; 3 Cement mixer; 3 Garbage truck; 3 Pickup truck|pickup; 3 Camel cart; 3 Horse cart|tonga; 3 Handcart|hand cart; 3 Excavator|bulldozer; 3 Tempo; 3 Sleeper bus;
+4 Tata Nano|nano; 4 Vespa; 4 Honda Wave|honda dream; 4 VinFast
+? Society | Name a famous Indian athlete, actor, or musician from 1950 to today.
+1 Sachin Tendulkar|tendulkar; 1 Virat Kohli|kohli; 1 Shah Rukh Khan|srk;
+2 MS Dhoni|dhoni; 2 Amitabh Bachchan|amitabh; 2 Aishwarya Rai; 2 Priyanka Chopra; 2 Deepika Padukone; 2 Salman Khan; 2 Aamir Khan; 2 A. R. Rahman|ar rahman; 2 Lata Mangeshkar; 2 Ravi Shankar; 2 Neeraj Chopra; 2 P. V. Sindhu|pv sindhu; 2 Saina Nehwal; 2 Mary Kom; 2 Milkha Singh; 2 Kapil Dev; 2 Sunil Gavaskar; 2 Rohit Sharma; 2 Jasprit Bumrah|bumrah; 2 Viswanathan Anand; 2 Sania Mirza; 2 Rajinikanth; 2 Arijit Singh; 2 Hrithik Roshan; 2 Alia Bhatt; 2 Gukesh|d gukesh|gukesh dommaraju;
+3 Abhinav Bindra; 3 Kishore Kumar; 3 Asha Bhosle; 3 Mohammed Rafi; 3 Diljit Dosanjh; 3 Ranveer Singh; 3 Madhuri Dixit; 3 Sridevi; 3 Kamal Haasan; 3 Prabhas; 3 Allu Arjun; 3 Ram Charan; 3 Jr NTR|ntr jr; 3 Satyajit Ray; 3 Raj Kapoor; 3 Zakir Hussain; 3 Shreya Ghoshal; 3 P. T. Usha|pt usha; 3 Anil Kumble; 3 Yuvraj Singh; 3 Sourav Ganguly; 3 Rahul Dravid; 3 Smriti Mandhana; 3 Mithali Raj
+? Wild card | Name a game or sport popular in India (past or present).
+1 Cricket; 1 Chess; 1 Kabaddi;
+2 Field hockey|hockey; 2 Badminton; 2 Football|soccer; 2 Kho kho; 2 Carrom; 2 Ludo; 2 Pachisi|parcheesi; 2 Snakes and ladders|moksha patam; 2 Polo; 2 Wrestling|kushti|pehlwani; 2 Archery; 2 Gilli danda; 2 Kite flying|kites|patang; 2 Yoga; 2 Kalaripayattu; 2 Tennis; 2 Table tennis; 2 Boxing; 2 Shooting; 2 Javelin; 2 Volleyball; 2 Basketball;
+3 Squash; 3 Golf; 3 Mallakhamb; 3 Lagori|pithu|seven stones; 3 Marbles|kancha; 3 Teen Patti; 3 Rummy; 3 Antakshari; 3 Hopscotch|stapu; 3 Snake boat race|vallam kali; 3 BGMI|pubg|free fire;
+4 Pallanguzhi; 4 Chaupar|chausar; 4 Ganjifa; 4 Thang-ta|thang ta; 4 Silambam; 4 Jallikattu

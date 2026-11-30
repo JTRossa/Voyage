@@ -419,3 +419,52 @@
 2 Guy Burgess|burgess; 2 Donald Maclean|maclean; 2 Anthony Blunt|blunt; 2 John Cairncross|cairncross; 2 Cambridge Five; 2 Aldrich Ames|ames; 2 Robert Hanssen|hanssen; 2 Klaus Fuchs|fuchs; 2 Oleg Penkovsky|penkovsky; 2 Oleg Gordievsky|gordievsky; 2 Rudolf Abel|abel; 2 Francis Gary Powers|gary powers; 2 George Blake; 2 Vasili Mitrokhin|mitrokhin; 2 Viktor Belenko|belenko; 2 Rudolf Nureyev|nureyev; 2 Mikhail Baryshnikov|baryshnikov; 2 Martina Navratilova|navratilova; 2 Svetlana Alliluyeva|alliluyeva; 2 Igor Gouzenko|gouzenko; 2 Gunter Guillaume|guillaume; 2 Markus Wolf; 2 Ana Montes; 2 Jonathan Pollard|pollard; 2 Christopher Boyce; 2 Andrew Daulton Lee; 2 Theodore Hall|ted hall;
 3 Morris Cohen|lona cohen; 3 Harry Gold; 3 David Greenglass; 3 Alger Hiss|hiss; 3 Elizabeth Bentley; 3 Whittaker Chambers; 3 John Walker|walker spy ring; 3 Ryszard Kuklinski|kuklinski; 3 Dmitri Polyakov|polyakov; 3 Adolf Tolkachev|tolkachev; 3 Arkady Shevchenko|shevchenko; 3 Yuri Nosenko|nosenko; 3 Anatoliy Golitsyn|golitsyn; 3 Larry Wu-Tai Chin|larry chin; 3 Konon Molody|gordon lonsdale
 4 Melita Norwood|norwood; 4 Klaus Kuron; 4 Heinz Felfe; 4 Edward Lee Howard
+
+@voyage airlift | Operation Vittles | The Berlin Airlift · Frankfurt to Berlin · 1948–1949
+? Trade | Name a country that received Marshall Plan aid (1948–1952).
+1 United Kingdom|uk|britain|great britain; 1 France; 1 West Germany|germany|federal republic of germany; 1 Italy;
+2 Netherlands|holland; 2 Belgium; 2 Austria; 2 Greece; 2 Turkey|turkiye; 2 Denmark; 2 Norway; 2 Sweden; 2 Ireland; 2 Portugal; 2 Switzerland; 2 Luxembourg;
+3 Iceland; 3 Free Territory of Trieste|trieste
+? Tech | Name a specific airplane or aircraft model from history.
+1 Boeing 747|747|jumbo jet; 1 Concorde; 1 Wright Flyer;
+2 Spirit of St. Louis|spirit of st louis; 2 Supermarine Spitfire|spitfire; 2 P-51 Mustang|mustang|p-51; 2 B-29 Superfortress|b-29|superfortress; 2 C-47 Skytrain|c-47|dakota|dc-3; 2 C-54 Skymaster|c-54|skymaster|dc-4; 2 Airbus A380|a380; 2 Airbus A320|a320; 2 Boeing 737|737; 2 Boeing 787|787|dreamliner; 2 Lockheed U-2|u-2; 2 SR-71 Blackbird|sr-71|blackbird; 2 MiG-15|mig 15; 2 F-16|fighting falcon; 2 F-35; 2 B-52 Stratofortress|b-52; 2 Air Force One; 2 Mitsubishi Zero|zero|a6m; 2 Messerschmitt Bf 109|bf 109|me 109; 2 Hawker Hurricane|hurricane; 2 Avro Lancaster|lancaster; 2 Sopwith Camel; 2 Fokker Dr.I|fokker triplane|red baron's triplane; 2 UH-1 Huey|huey|uh-1; 2 CH-47 Chinook|chinook; 2 B-2 Spirit|b-2|stealth bomber; 2 C-130 Hercules|c-130|hercules;
+3 Hindenburg; 3 Tupolev Tu-144|tu-144|concordski; 3 AH-64 Apache|apache; 3 Harrier|harrier jump jet; 3 De Havilland Comet|comet; 3 Antonov An-225|an-225|mriya; 3 Lockheed Constellation|constellation; 3 Messerschmitt Me 262|me 262; 3 MiG-21|mig 21; 3 Ilyushin Il-2|il-2|shturmovik;
+4 Gloster Meteor|meteor; 4 Sukhoi Su-27|su-27; 4 Douglas DC-8|dc-8; 4 Boeing 707|707
+? Society | Name something that planes flew into West Berlin during the Berlin Airlift.
+1 Food; 1 Coal; 1 Flour|bread;
+2 Powdered milk|dried milk|milk; 2 Medicine|medical supplies; 2 Fuel|gasoline|petrol|diesel; 2 Dehydrated potatoes|potatoes; 2 Meat; 2 Fish; 2 Sugar; 2 Fat|cooking fat|butter|margarine; 2 Coffee; 2 Salt; 2 Cereal|grain|oats; 2 Candy|chocolate|gum|chewing gum;
+3 Dehydrated vegetables|vegetables; 3 Machinery|generator parts|power plant parts; 3 Newsprint|paper; 3 Yeast; 3 Cheese
+? Wild card | Name a candy, sweet, or chocolate bar.
+1 Snickers; 1 KitKat|kit kat; 1 M&M's|m and ms|mms; 1 Hershey's|hersheys|hershey bar;
+2 Mars bar|mars; 2 Twix; 2 Milky Way; 2 Toblerone; 2 Ferrero Rocher; 2 Kinder Surprise|kinder|kinder bueno; 2 Reese's|reeses|reeses peanut butter cups; 2 Skittles; 2 Gummy bears|haribo; 2 Lollipop|chupa chups; 2 Jelly beans; 2 Cotton candy|candy floss; 2 Marshmallow; 2 Bubble gum|chewing gum|gum; 2 Tootsie Roll; 2 Life Savers; 2 Cadbury Dairy Milk|dairy milk|cadbury; 2 Bounty; 2 Smarties; 2 Milka; 2 Lindt; 2 Toffee|caramel; 2 Fudge; 2 Licorice|liquorice; 2 Candy cane; 2 Pocky; 2 White Rabbit; 2 Hi-Chew|hi chew; 2 Mentos; 2 Tic Tac;
+3 3 Musketeers|three musketeers; 3 Butterfinger; 3 Ritter Sport; 3 Gummy worms; 3 Pez; 3 Baby Ruth; 3 Almond Joy; 3 Galaxy; 3 Aero; 3 Nestlé Crunch|crunch; 3 Peeps; 3 Jolly Rancher; 3 Sour Patch Kids; 3 Twizzlers; 3 Nerds; 3 Turkish delight|lokum; 3 Marzipan; 3 Nougat; 3 Halva|halwa; 3 Peanut brittle|brittle
+? People | Name a person who was important in East Germany, West Germany, or reunified Germany after 1945.
+1 Konrad Adenauer|adenauer; 1 Angela Merkel|merkel; 1 Willy Brandt|brandt;
+2 Helmut Kohl|kohl; 2 Erich Honecker|honecker; 2 Walter Ulbricht|ulbricht; 2 Helmut Schmidt; 2 Gerhard Schröder|schroder|schroeder; 2 Olaf Scholz|scholz; 2 Friedrich Merz|merz; 2 Ludwig Erhard|erhard; 2 Egon Krenz|krenz; 2 Lucius D. Clay|lucius clay; 2 Ernst Reuter|reuter; 2 Gail Halvorsen|candy bomber|halvorsen; 2 Franz Beckenbauer|beckenbauer; 2 Steffi Graf; 2 Boris Becker; 2 Michael Schumacher;
+3 Kurt Georg Kiesinger|kiesinger; 3 Wilhelm Pieck|pieck; 3 Otto Grotewohl|grotewohl; 3 Richard von Weizsäcker|weizsacker; 3 Hans-Dietrich Genscher|genscher; 3 Markus Wolf; 3 Erich Mielke|mielke; 3 Günter Schabowski|schabowski; 3 Petra Kelly; 3 Rudi Dutschke; 3 Joschka Fischer; 3 Günter Grass|gunter grass; 3 Heinrich Böll|heinrich boll; 3 Katarina Witt; 3 Dirk Nowitzki|nowitzki; 3 Joachim Gauck|gauck; 3 Frank-Walter Steinmeier|steinmeier; 3 Theodor Heuss|heuss; 3 Pope Benedict XVI|benedict xvi|joseph ratzinger; 3 Karl Lagerfeld; 3 Jürgen Klopp|klopp; 3 Ursula von der Leyen|von der leyen;
+4 Horst Köhler; 4 Roman Herzog; 4 Christa Wolf; 4 Wolf Biermann; 4 Gerhard Richter; 4 Pina Bausch; 4 Wim Wenders; 4 Werner Herzog
+
+@voyage korea | Across the 38th Parallel | The UN offensive in the Korean War · Busan to the Yalu River · 1950
+? Places | Name a city, town, or province in North Korea or South Korea.
+1 Seoul; 1 Busan|pusan; 1 Pyongyang;
+2 Incheon|inchon; 2 Daegu|taegu; 2 Daejeon|taejon; 2 Gwangju|kwangju; 2 Ulsan; 2 Jeju|cheju; 2 Suwon; 2 Gyeongju|kyongju; 2 Kaesong; 2 Panmunjom; 2 Wonsan; 2 Hamhung; 2 Chongjin; 2 Sinuiju; 2 Gangwon|kangwon; 2 Gyeonggi|kyonggi;
+3 Chuncheon; 3 Pohang; 3 Changwon; 3 Masan; 3 Jeonju|chonju; 3 Mokpo; 3 Yeosu; 3 Sejong; 3 Andong; 3 Gangneung; 3 Sokcho; 3 Pyeongchang; 3 Nampo; 3 Rason|rajin; 3 Hungnam; 3 Kanggye; 3 Hyesan; 3 Haeju; 3 Chungcheong; 3 Jeolla|cholla; 3 Gyeongsang|kyongsang; 3 Hwanghae; 3 Pyongan; 3 Hamgyong;
+4 Ryanggang; 4 Jagang; 4 Ongjin
+? People | Name a person connected with the Korean War (1950–1953).
+1 Douglas MacArthur|macarthur; 1 Kim Il-sung|kim il sung; 1 Syngman Rhee|rhee;
+2 Harry Truman|truman; 2 Joseph Stalin|stalin; 2 Mao Zedong|mao; 2 Dwight Eisenhower|eisenhower; 2 Peng Dehuai; 2 Matthew Ridgway|ridgway; 2 Walton Walker; 2 Zhou Enlai; 2 Dean Acheson|acheson;
+3 Omar Bradley; 3 Mark W. Clark|mark clark; 3 Paik Sun-yup|paik sun yup; 3 Trygve Lie; 3 Mao Anying; 3 James Van Fleet|van fleet;
+4 Pak Hon-yong; 4 Choe Yong-gon; 4 Kim Chaek; 4 William F. Dean; 4 Oliver P. Smith; 4 Chesty Puller|lewis puller; 4 Edward Almond; 4 Marguerite Higgins
+? Society | Name something Korea is famous for (culture, food, brands, or history).
+1 K-pop|kpop; 1 Kimchi; 1 Samsung; 1 Taekwondo;
+2 Hangul|hangeul|korean alphabet; 2 Hanbok; 2 K-dramas|korean dramas|kdrama; 2 BTS; 2 Blackpink; 2 Bibimbap; 2 Bulgogi; 2 Korean barbecue|kbbq; 2 Samgyeopsal; 2 Soju; 2 Hyundai; 2 LG; 2 Kia; 2 Ginseng; 2 Turtle ships|geobukseon; 2 Metal movable type|jikji; 2 Goryeo celadon|celadon; 2 Gyeongbokgung; 2 DMZ|demilitarized zone; 2 Parasite; 2 Squid Game; 2 Gangnam Style|psy; 2 Tteokbokki; 2 Kimbap|gimbap; 2 Chuseok; 2 Seollal; 2 Korean Wave|hallyu; 2 Korean skincare|k-beauty; 2 Webtoons; 2 King Sejong|sejong the great; 2 Yi Sun-sin|yi sun sin|admiral yi; 2 Ramyeon|ramyun|shin ramyun;
+3 Ondol; 3 Pansori; 3 Kimjang; 3 Hwacha; 3 N Seoul Tower|namsan tower; 3 Lotte World Tower|lotte; 3 Naver; 3 KakaoTalk|kakao; 3 Makgeolli; 3 Esports|starcraft; 3 Jeju Island
+? Power | Name a country that sent combat troops or medical units to fight for South Korea under the UN flag (1950–1953).
+1 United States|usa|us|america; 1 United Kingdom|uk|britain;
+2 Turkey|turkiye; 2 Canada; 2 Australia; 2 Philippines; 2 France; 2 Thailand; 2 Greece; 2 Netherlands; 2 Colombia; 2 Ethiopia; 2 Belgium; 2 New Zealand; 2 South Africa;
+3 Luxembourg; 3 Denmark; 3 India; 3 Norway; 3 Sweden; 3 Italy
+? Wild card | Name an animal that is a national symbol of a country.
+1 Bald eagle; 1 Lion; 1 Giant panda|panda; 1 Kangaroo;
+2 Tiger; 2 Kiwi; 2 Beaver; 2 Gallic rooster|rooster|cockerel; 2 Bear|brown bear; 2 Elephant|white elephant; 2 Dragon; 2 Unicorn; 2 Golden eagle|eagle; 2 Andean condor|condor; 2 Quetzal; 2 Komodo dragon; 2 Peacock|peafowl; 2 Springbok;
+3 Carabao|water buffalo; 3 Garuda; 3 Arabian oryx|oryx; 3 Falcon; 3 African fish eagle|fish eagle; 3 Emu; 3 Moose|elk; 3 American bison|bison; 3 Gray wolf|grey wolf|wolf; 3 Vicuña|vicuna; 3 Dodo; 3 Bird of paradise; 3 Cow; 3 Toucan;
+4 Mute swan; 4 Markhor; 4 Takin; 4 Okapi; 4 Green pheasant; 4 Baird's tapir|tapir

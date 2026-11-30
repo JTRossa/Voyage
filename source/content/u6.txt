@@ -427,3 +427,57 @@
 2 Canoeing; 2 Kayaking; 2 Windsurfing; 2 Kitesurfing|kiteboarding; 2 Water skiing; 2 Wakeboarding; 2 Snorkeling; 2 Scuba diving; 2 Artistic swimming|synchronized swimming; 2 Stand-up paddleboarding|paddleboarding|sup; 2 Rafting|white water rafting; 2 Bodyboarding|boogie boarding; 2 Jet skiing; 2 Fishing|sport fishing; 2 Dragon boat racing|dragon boat; 2 Outrigger canoeing|outrigger canoe; 2 Triathlon; 2 Open water swimming|marathon swimming;
 3 Cliff diving; 3 Freediving; 3 Parasailing; 3 Underwater hockey; 3 Canoe polo; 3 Spearfishing; 3 Bodysurfing; 3 Powerboat racing|powerboating; 3 Yachting; 3 Kneeboarding; 3 Wakesurfing; 3 Foiling|hydrofoil surfing; 3 Coasteering; 3 Tubing; 3 Underwater rugby; 3 Fin swimming|finswimming; 3 Lifesaving|surf lifesaving;
 4 Skimboarding; 4 Flyboarding; 4 Barefoot skiing; 4 Sea kayaking
+
+@voyage taiping | The Heavenly Kingdom | Hong Xiuquan's Taiping army · Jintian to Nanjing · 1851–1853
+? Belief | Name a Christian church, order, or society that sent missionaries abroad in the 1800s.
+1 Catholic Church|catholics|roman catholic; 1 Protestants|protestant;
+2 Baptists; 2 Methodists|wesleyans; 2 Presbyterians; 2 Anglicans|church of england; 2 Lutherans; 2 Jesuits; 2 Congregationalists; 2 London Missionary Society|lms; 2 Church Missionary Society|cms; 2 China Inland Mission; 2 Latter-day Saints|mormons|lds; 2 Quakers|society of friends; 2 Moravians; 2 Salvation Army; 2 Seventh-day Adventists|adventists;
+3 Basel Mission; 3 American Board of Commissioners for Foreign Missions|american board|abcfm; 3 Paris Foreign Missions Society|missions etrangeres de paris|mep; 3 White Fathers; 3 Universities' Mission to Central Africa|umca; 3 Lazarists|vincentians; 3 Franciscans; 3 Dominicans; 3 Society for the Propagation of the Gospel|spg; 3 Russian Orthodox Church|orthodox; 3 Dutch Reformed Church|reformed church; 3 Holy Ghost Fathers|spiritans; 3 Mill Hill Missionaries; 3 Plymouth Brethren|brethren;
+4 Rhenish Mission; 4 Berlin Mission; 4 Hermannsburg Mission; 4 Free Church of Scotland
+? Tech | Name an invention or discovery that came from China.
+1 Paper; 1 Gunpowder; 1 Compass;
+2 Woodblock printing|printing; 2 Movable type; 2 Silk; 2 Porcelain; 2 Paper money|banknotes; 2 Kite; 2 Fireworks; 2 Rockets; 2 Seismograph|seismometer; 2 Wheelbarrow; 2 Chopsticks; 2 Toilet paper; 2 Tofu; 2 Acupuncture; 2 Crossbow; 2 Cast iron; 2 Blast furnace; 2 Stern-post rudder|rudder; 2 Watertight compartments|watertight bulkheads; 2 Playing cards; 2 Dominoes;
+3 Pound lock|canal lock; 3 Astronomical clock tower|mechanical clock; 3 Lacquer; 3 Moldboard plow|iron plow; 3 Multi-tube seed drill|seed drill; 3 Matches; 3 Bristle toothbrush|toothbrush; 3 Fire lance; 3 Sky lantern|kongming lantern; 3 Iron chain suspension bridge|suspension bridge; 3 Variolation|smallpox inoculation; 3 Horse collar; 3 Stirrups|stirrup; 3 Tea drinking|tea;
+4 Segmental arch bridge|zhaozhou bridge; 4 Deep drilling|petroleum drilling; 4 Chain pump; 4 Traction trebuchet
+? Places | Name a city in China today.
+1 Beijing|peking; 1 Shanghai; 1 Hong Kong;
+2 Guangzhou|canton; 2 Shenzhen; 2 Nanjing|nanking; 2 Wuhan; 2 Chongqing|chungking; 2 Chengdu; 2 Xi'an|xian; 2 Tianjin; 2 Hangzhou; 2 Macau|macao; 2 Harbin; 2 Qingdao|tsingtao; 2 Suzhou; 2 Changsha; 2 Kunming; 2 Xiamen|amoy; 2 Lhasa; 2 Urumqi;
+3 Guilin; 3 Nanning; 3 Fuzhou; 3 Ningbo; 3 Shenyang|mukden; 3 Dalian; 3 Changchun; 3 Zhengzhou; 3 Jinan; 3 Hefei; 3 Nanchang; 3 Guiyang; 3 Lanzhou; 3 Kaifeng; 3 Luoyang; 3 Datong; 3 Dunhuang; 3 Kashgar|kashi; 3 Quanzhou; 3 Yangzhou; 3 Wuxi; 3 Sanya; 3 Haikou; 3 Taiyuan; 3 Shijiazhuang; 3 Hohhot; 3 Yinchuan; 3 Xining; 3 Dongguan; 3 Foshan; 3 Zhuhai; 3 Yiwu;
+4 Guiping; 4 Yueyang; 4 Jiujiang; 4 Anqing; 4 Wuhu; 4 Yichang; 4 Zhenjiang
+? People | Name a person who was important in China between 1800 and 1912.
+1 Empress Dowager Cixi|cixi; 1 Hong Xiuquan; 1 Lin Zexu|commissioner lin;
+2 Sun Yat-sen|sun yat sen|sun zhongshan; 2 Li Hongzhang; 2 Zeng Guofan; 2 Zuo Zongtang|general tso; 2 Kang Youwei; 2 Liang Qichao; 2 Guangxu Emperor|guangxu; 2 Daoguang Emperor|daoguang; 2 Xianfeng Emperor|xianfeng; 2 Tongzhi Emperor|tongzhi; 2 Puyi|xuantong emperor; 2 Yuan Shikai; 2 Prince Gong; 2 Robert Hart; 2 Charles Gordon|chinese gordon; 2 Qiu Jin; 2 Jiaqing Emperor|jiaqing;
+3 Yang Xiuqing; 3 Shi Dakai; 3 Hong Rengan; 3 Li Xiucheng; 3 Zhang Zhidong; 3 Tan Sitong; 3 Wei Yuan; 3 Feng Yunshan; 3 Frederick Townsend Ward; 3 Hudson Taylor; 3 Robert Morrison; 3 Huang Xing; 3 Yan Fu; 3 Prince Chun|zaifeng; 3 Empress Dowager Ci'an|cian; 3 Yung Wing|rong hong; 3 Lord Elgin;
+4 Qishan; 4 Lord Amherst; 4 Zhang Jian; 4 Sheng Xuanhuai; 4 Wu Tingfang
+? Wild card | Name a food crop grown in China.
+1 Rice; 1 Wheat; 1 Soybeans|soy;
+2 Corn|maize; 2 Sweet potatoes; 2 Potatoes; 2 Millet; 2 Sorghum; 2 Barley; 2 Peanuts; 2 Napa cabbage|cabbage; 2 Bok choy|pak choi; 2 Lychee|litchi; 2 Oranges|mandarins; 2 Peaches; 2 Apples; 2 Pears; 2 Garlic; 2 Ginger; 2 Scallions|green onions|spring onions; 2 Shiitake mushrooms|mushrooms|shiitake; 2 Bamboo shoots; 2 Lotus root|lotus; 2 Taro; 2 Mung beans; 2 Watermelon; 2 Persimmons; 2 Kiwifruit|kiwi; 2 Longan; 2 Jujube|chinese date|red dates; 2 Goji berries|goji|wolfberry; 2 Chili peppers|chili; 2 Eggplant|aubergine; 2 Cucumber; 2 Tomatoes; 2 Spinach;
+3 Water chestnut; 3 Kumquat; 3 Pomelo; 3 Loquat; 3 Bitter melon|bitter gourd; 3 Winter melon; 3 Daikon|radish; 3 Sichuan pepper; 3 Sesame; 3 Rapeseed|canola; 3 Buckwheat; 3 Oats; 3 Adzuki beans|red beans; 3 Yams; 3 Sugarcane; 3 Chinese broccoli|gai lan; 3 Dragon fruit|pitaya;
+4 Wood ear mushroom|wood ear|black fungus; 4 Yangmei|chinese bayberry; 4 Lily bulbs
+
+@voyage meerut | The Rising of 1857 | The Indian Rebellion · Meerut to Jhansi · 1857–1858
+? People | Name a person connected with the 1857 Rebellion or with British rule in India before 1900.
+1 Rani Lakshmibai|rani of jhansi|lakshmibai|laxmibai; 1 Queen Victoria|victoria; 1 Mangal Pandey;
+2 Bahadur Shah Zafar|bahadur shah ii|bahadur shah; 2 Nana Sahib; 2 Tantia Tope|tatya tope; 2 Begum Hazrat Mahal|hazrat mahal; 2 Kunwar Singh; 2 Robert Clive|clive; 2 Lord Dalhousie|dalhousie; 2 Lord Canning|canning; 2 Warren Hastings; 2 Lord Cornwallis|cornwallis; 2 Tipu Sultan|tipu; 2 Ranjit Singh; 2 Ram Mohan Roy|raja ram mohan roy; 2 Lord Curzon|curzon; 2 Dadabhai Naoroji|naoroji; 2 Syed Ahmad Khan|sir syed; 2 Thomas Babington Macaulay|macaulay; 2 Henry Lawrence; 2 John Nicholson; 2 Colin Campbell; 2 Henry Havelock|havelock; 2 Bakht Khan;
+3 Ahmadullah Shah|maulvi ahmadullah shah; 3 Azimullah Khan; 3 Jhalkari Bai; 3 Birjis Qadr; 3 Richard Wellesley|lord wellesley; 3 Siraj ud-Daulah|siraj ud daulah; 3 Mir Jafar; 3 Hugh Rose; 3 William Hodson|hodson; 3 Lord Lytton|lytton; 3 Lord Ripon|ripon; 3 Bal Gangadhar Tilak|tilak; 3 Gopal Krishna Gokhale|gokhale; 3 Allan Octavian Hume|a o hume; 3 Rudyard Kipling|kipling; 3 Ishwar Chandra Vidyasagar|vidyasagar; 3 Swami Vivekananda|vivekananda; 3 Jyotirao Phule|jyotiba phule; 3 Savitribai Phule; 3 Pandita Ramabai; 3 William Bentinck|lord bentinck;
+4 Shah Mal; 4 Uda Devi; 4 Firoz Shah|feroz shah; 4 Lord Elphinstone; 4 Duleep Singh
+? Places | Name a state or union territory of India.
+1 Kerala; 1 Goa; 1 Punjab; 1 Rajasthan; 1 Uttar Pradesh;
+2 Maharashtra; 2 Tamil Nadu; 2 Gujarat; 2 West Bengal|bengal; 2 Karnataka; 2 Bihar; 2 Assam; 2 Madhya Pradesh; 2 Andhra Pradesh; 2 Telangana; 2 Odisha|orissa; 2 Haryana; 2 Himachal Pradesh; 2 Uttarakhand|uttaranchal; 2 Jharkhand; 2 Chhattisgarh; 2 Sikkim; 2 Delhi; 2 Jammu and Kashmir|kashmir;
+3 Manipur; 3 Meghalaya; 3 Mizoram; 3 Nagaland; 3 Tripura; 3 Arunachal Pradesh; 3 Ladakh; 3 Puducherry|pondicherry; 3 Chandigarh; 3 Andaman and Nicobar Islands|andaman; 3 Lakshadweep;
+4 Dadra and Nagar Haveli and Daman and Diu|daman and diu|dadra and nagar haveli
+? Tech | Name something the British built or introduced in India during the 1800s.
+1 Railways|railroads|trains; 1 Telegraph; 1 Cricket;
+2 English-language schools|english|english education; 2 Universities; 2 Irrigation canals|canals; 2 Roads; 2 Ports|harbors; 2 Postal service|post office|postage stamps; 2 British law|courts|indian penal code; 2 Indian Civil Service|civil service|ics; 2 Census; 2 Newspapers; 2 Bridges; 2 Textile mills|factories; 2 Tea plantations|tea; 2 Hill stations; 2 Cantonments; 2 Enfield rifle|enfield|rifles; 2 Steamships; 2 Railway stations|victoria terminus;
+3 Smallpox vaccination|vaccination; 3 Hospitals|western medicine; 3 Survey of India|great trigonometrical survey|mapping; 3 Police; 3 Football|soccer; 3 Clubs|gymkhana; 3 Botanical gardens; 3 Museums; 3 Clock towers; 3 Electricity; 3 Telephone; 3 Jute mills; 3 Coal mines; 3 Indo-Saracenic architecture;
+4 Ice trade|ice; 4 Income tax; 4 Municipalities
+? Belief | Name a religion or religious tradition practiced in India (past or present).
+1 Hinduism|hindu; 1 Islam|muslim; 1 Sikhism|sikh; 1 Buddhism|buddhist;
+2 Christianity|christian; 2 Jainism|jain; 2 Zoroastrianism|parsi|parsis|zoroastrian; 2 Judaism|jewish; 2 Bahá'í Faith|bahai;
+3 Sufism|sufi; 3 Shia Islam|shia; 3 Sunni Islam|sunni; 3 Vaishnavism; 3 Shaivism; 3 Shaktism; 3 Brahmo Samaj; 3 Arya Samaj; 3 Ahmadiyya; 3 Tibetan Buddhism; 3 Navayana|ambedkarite buddhism; 3 Lingayatism|lingayat; 3 Saint Thomas Christians|syrian christians|syro-malabar; 3 Catholicism|catholic; 3 Sarnaism|sarna; 3 Donyi-Polo; 3 Ravidassia; 3 Dawoodi Bohra|bohra; 3 Ismailism|ismaili|khoja; 3 Kabir Panth; 3 Ayyavazhi;
+4 Sanamahism; 4 Swaminarayan; 4 Radha Soami
+? Wild card | Name an Indian dish, bread, snack, or drink.
+1 Butter chicken|murgh makhani; 1 Biryani; 1 Naan; 1 Samosa; 1 Chicken tikka masala|tikka masala;
+2 Dal|daal|dhal; 2 Tandoori chicken; 2 Palak paneer|saag paneer; 2 Paneer tikka; 2 Chana masala|chole; 2 Dosa; 2 Idli; 2 Vada|medu vada; 2 Roti|chapati; 2 Paratha; 2 Korma; 2 Vindaloo; 2 Rogan josh; 2 Aloo gobi; 2 Pakora|bhaji|onion bhaji; 2 Raita; 2 Chutney; 2 Lassi; 2 Masala chai|chai; 2 Gulab jamun; 2 Kheer; 2 Jalebi; 2 Pani puri|golgappa|puchka; 2 Dhokla; 2 Pav bhaji; 2 Vada pav; 2 Chaat; 2 Sambar; 2 Rasam; 2 Pulao|pilau; 2 Seekh kebab|kebab; 2 Malai kofta; 2 Rajma; 2 Khichdi; 2 Chole bhature|bhatura;
+3 Dal makhani; 3 Poha; 3 Upma; 3 Uttapam; 3 Nihari; 3 Haleem; 3 Kulfi; 3 Rasgulla; 3 Ras malai; 3 Appam; 3 Puttu; 3 Thali; 3 Papadum|papad|poppadom; 3 Achar|pickle; 3 Bhindi masala; 3 Baingan bharta; 3 Jeera rice; 3 Kadai chicken|karahi; 3 Momos; 3 Dum aloo;
+4 Litti chokha; 4 Undhiyu; 4 Pesarattu

@@ -432,3 +432,57 @@
 2 Currywurst; 2 Frankfurter; 2 Weisswurst; 2 Apple strudel|apfelstrudel|strudel; 2 Spaetzle|spatzle|kasespatzle; 2 Sauerbraten; 2 Potato salad|kartoffelsalat; 2 Pumpernickel; 2 Stollen; 2 Lebkuchen|gingerbread; 2 Schweinshaxe|pork knuckle; 2 Knodel|dumplings; 2 Rouladen; 2 Eisbein; 2 Maultaschen; 2 Berliner|krapfen; 2 Apfelschorle; 2 Riesling; 2 Gluhwein|mulled wine; 2 Gummy bears|haribo; 2 Bienenstich; 2 Kartoffelpuffer|potato pancakes|reibekuchen; 2 Leberkase; 2 Rollmops; 2 Flammkuchen; 2 Hefeweizen|weissbier|wheat beer; 2 Pilsner|pils; 2 Kolsch; 2 Schnapps; 2 Jagermeister; 2 Marzipan; 2 Quark; 2 Doner kebab|doner;
 3 Labskaus; 3 Mettwurst|mett; 3 Bockwurst; 3 Kassler; 3 Zwiebelkuchen; 3 Dampfnudel; 3 Spekulatius; 3 German cheesecake|kasekuchen; 3 Pfannkuchen; 3 Obatzda; 3 Rote Grutze;
 4 Fanta; 4 Handkase; 4 Saumagen
+
+@voyage mehmed | The Conqueror | Mehmed II · Manisa to Constantinople · 1451–1453
+? Belief | Name a mosque, church, synagogue, or other religious building in Istanbul (past or present).
+1 Hagia Sophia|ayasofya; 1 Blue Mosque|sultan ahmed mosque;
+2 Süleymaniye Mosque|suleymaniye; 2 Fatih Mosque; 2 Hagia Irene|aya irini; 2 Chora Church|kariye|chora; 2 Eyüp Sultan Mosque|eyup sultan|eyup; 2 New Mosque|yeni cami; 2 Rüstem Pasha Mosque|rustem pasha; 2 Little Hagia Sophia|kucuk ayasofya; 2 Ortaköy Mosque|ortakoy; 2 Pantokrator Monastery|pantocrator|zeyrek mosque;
+3 Şehzade Mosque|sehzade; 3 Mihrimah Sultan Mosque|mihrimah; 3 Nuruosmaniye Mosque|nuruosmaniye; 3 Laleli Mosque|laleli; 3 Bayezid II Mosque|beyazit mosque|bayezid mosque; 3 Sokollu Mehmed Pasha Mosque|sokollu; 3 Pammakaristos Church|fethiye mosque; 3 St. George's Cathedral|church of st george; 3 Church of St. Anthony of Padua|st anthony of padua; 3 Bulgarian St. Stephen Church|iron church; 3 Neve Shalom Synagogue|neve shalom; 3 Ahrida Synagogue|ahrida; 3 Church of the Holy Apostles|holy apostles; 3 Stoudios Monastery|studios; 3 Dolmabahçe Mosque|dolmabahce mosque; 3 Kılıç Ali Pasha Mosque|kilic ali pasha; 3 Atik Valide Mosque|atik valide; 3 Çamlıca Mosque|camlica; 3 Church of St. Mary of Blachernae|blachernae;
+4 Myrelaion|bodrum mosque; 4 Kalenderhane Mosque|kalenderhane; 4 Gül Mosque|gul mosque; 4 Arap Mosque; 4 Galata Mevlevi Lodge|galata mevlevihane
+? Society | Name an ethnic or religious community that lived in the Ottoman Empire.
+1 Turks; 1 Arabs; 1 Greeks; 1 Armenians; 1 Jews|sephardic jews|sephardim;
+2 Kurds; 2 Serbs; 2 Bulgarians; 2 Albanians; 2 Bosniaks|bosnians; 2 Egyptians; 2 Copts|coptic christians; 2 Romanians|wallachians; 2 Hungarians|magyars; 2 Croats; 2 Circassians; 2 Crimean Tatars|tatars; 2 Berbers|amazigh; 2 Assyrians; 2 Maronites; 2 Druze; 2 Alawites;
+3 Pomaks; 3 Laz; 3 Georgians; 3 Roma|romani; 3 Vlachs|aromanians; 3 Bedouin|bedouins; 3 Yazidis; 3 Turkmen|turcomans; 3 Yörüks|yoruks; 3 Chaldeans; 3 Syriac Christians|syriacs; 3 Melkites|greek catholics; 3 Romaniotes; 3 Karaites; 3 Moldavians; 3 Montenegrins; 3 Nubians; 3 Shia Muslims|shia|shiites; 3 Alevis; 3 Levantine Catholics|levantines|catholics;
+4 Phanariotes|phanariots; 4 Samaritans; 4 Zaydis; 4 Ismailis; 4 Chechens; 4 Ubykh
+? Tech | Name a way people defended a city or fortress before 1800.
+1 Walls|city walls; 1 Moat; 1 Towers;
+2 Gates|gatehouse; 2 Cannons|artillery; 2 Archers|arrows; 2 Boiling oil|hot oil|boiling water; 2 Harbor chain|chain|boom; 2 Drawbridge; 2 Portcullis; 2 Battlements|crenellations; 2 Arrow slits|loopholes; 2 Ditch; 2 Food stores|stockpiling food|granary; 2 Cisterns|wells|water supply; 2 Greek fire; 2 Garrison|soldiers; 2 Ramparts|earthworks; 2 Bastions|star fort|trace italienne;
+3 Machicolations|murder holes; 3 Countermines|countermining; 3 Palisade|stockade; 3 Glacis; 3 Ravelin; 3 Caltrops; 3 Throwing stones|rocks|stones; 3 Crossbows; 3 Muskets|arquebus; 3 Sally port|sallies|sortie; 3 Keep|citadel; 3 High ground|hill; 3 Concentric walls; 3 Barricades; 3 Gabions; 3 Abatis; 3 Hoardings; 3 Fire arrows; 3 Pitch|tar; 3 Quicklime;
+4 Chevaux de frise; 4 Covered way; 4 Hornwork; 4 Tenaille; 4 Counterscarp; 4 Bartizan; 4 Talus|batter
+? Places | Name a city in the Balkans today (including Greece and European Turkey).
+1 Athens; 1 Belgrade; 1 Sofia; 1 Sarajevo; 1 Istanbul|constantinople;
+2 Thessaloniki|salonica|salonika; 2 Bucharest; 2 Zagreb; 2 Skopje; 2 Tirana; 2 Podgorica; 2 Dubrovnik|ragusa; 2 Split; 2 Mostar; 2 Plovdiv|philippopolis; 2 Varna; 2 Ljubljana; 2 Novi Sad; 2 Pristina|prishtina; 2 Edirne|adrianople;
+3 Niš|nis; 3 Banja Luka; 3 Ohrid; 3 Prizren; 3 Shkodër|shkoder|scutari; 3 Durrës|durres; 3 Ioannina; 3 Patras; 3 Heraklion|candia; 3 Larissa; 3 Kavala; 3 Burgas; 3 Veliko Tarnovo|tarnovo; 3 Ruse; 3 Constanța|constanta; 3 Kotor; 3 Zadar; 3 Bitola|monastir; 3 Berat; 3 Gjirokastër|gjirokaster; 3 Vlorë|vlore; 3 Kragujevac; 3 Tuzla; 3 Travnik; 3 Rijeka; 3 Corinth; 3 Nafplio;
+4 Pula; 4 Šibenik|sibenik; 4 Smederevo; 4 Vidin; 4 Shumen; 4 Serres; 4 Peja|pec; 4 Elbasan; 4 Korçë|korce; 4 Cetinje; 4 Višegrad|visegrad
+? Wild card | Name an English word that came from Turkish or Persian.
+1 Yogurt|yoghurt; 1 Kiosk; 1 Coffee;
+2 Kebab|kebap; 2 Tulip; 2 Caviar; 2 Kaftan|caftan; 2 Sherbet; 2 Turban; 2 Bazaar; 2 Caravan; 2 Divan; 2 Shawl; 2 Pajamas|pyjamas; 2 Horde; 2 Baklava; 2 Pilaf|pilau; 2 Dervish; 2 Shah; 2 Pasha; 2 Khan;
+3 Paradise; 3 Jasmine; 3 Spinach; 3 Checkmate; 3 Pistachio; 3 Candy; 3 Khaki; 3 Lilac; 3 Taffeta; 3 Doner; 3 Ottoman; 3 Janissary; 3 Cossack; 3 Yurt; 3 Kismet; 3 Naan|nan; 3 Bulgur; 3 Meze|mezze; 3 Kilim; 3 Sofa;
+4 Jackal; 4 Azure; 4 Musk; 4 Cummerbund; 4 Seersucker; 4 Magic; 4 Bosh; 4 Ayran
+
+@voyage nadershah | The Peacock Throne | Nader Shah · Isfahan to Delhi · 1738–1739
+? Wild card | Name a famous diamond, gem, or jewel from history.
+1 Koh-i-Noor|kohinoor|koh i noor|mountain of light; 1 Hope Diamond|hope;
+2 Cullinan|great star of africa|star of africa; 2 Darya-i-Noor|darya i noor|sea of light; 2 Orlov Diamond|orlov; 2 Regent Diamond|regent|pitt diamond; 2 Black Prince's Ruby; 2 Sancy|sancy diamond; 2 Dresden Green; 2 Great Mogul Diamond|great mogul; 2 Idol's Eye; 2 Star of India; 2 Taylor-Burton|taylor burton; 2 Florentine Diamond|florentine; 2 Shah Diamond;
+3 Timur Ruby; 3 Nassak Diamond|nassak; 3 Agra Diamond; 3 Tiffany Yellow Diamond|tiffany diamond|tiffany yellow; 3 Wittelsbach Diamond|wittelsbach; 3 Excelsior Diamond|excelsior; 3 Jubilee Diamond; 3 Centenary Diamond; 3 Golden Jubilee Diamond|golden jubilee; 3 Millennium Star; 3 Noor-ul-Ain|noor ul ain; 3 Logan Sapphire; 3 Hortensia; 3 Nizam Diamond; 3 Jacob Diamond; 3 Moon of Baroda; 3 Spoonmaker's Diamond|kasikci diamond; 3 Lesedi La Rona; 3 Pink Star;
+4 Akbar Shah Diamond|akbar shah; 4 Briolette of India; 4 Allnatt Diamond|allnatt; 4 La Peregrina
+? Power | Name a reason that empires have declined or broken apart.
+1 Invasion|invasions|foreign invasion; 1 Civil war; 1 Corruption;
+2 Rebellions|revolts|rebellion; 2 Succession disputes|succession crisis|succession; 2 Weak rulers; 2 Overexpansion|overextension; 2 High taxes|taxes; 2 Debt|bankruptcy; 2 Inflation; 2 Disease|plague|epidemics; 2 Famine; 2 Drought; 2 Religious conflict; 2 Nationalism; 2 Loss of trade|trade decline; 2 Military defeat|defeat in war;
+3 Decentralization|regionalism|warlords; 3 Nomadic invaders; 3 Peasant revolts; 3 Court intrigue|palace intrigue; 3 Mercenaries; 3 European colonization|colonialism|imperialism; 3 Little Ice Age|climate change; 3 Price revolution|silver inflation; 3 Loss of the Mandate of Heaven|mandate of heaven; 3 Assassination; 3 Economic decline|economic crisis; 3 Ethnic conflict; 3 Natural disasters|earthquakes|floods; 3 Falling behind in technology|technological stagnation; 3 Fiscal crisis;
+4 Tax farming; 4 Capitulations
+? Trade | Name a good that India exported between 1450 and 1750.
+1 Cotton textiles|cotton|calico|cotton cloth; 1 Pepper|black pepper|spices; 1 Indigo;
+2 Silk; 2 Saltpeter|saltpetre; 2 Sugar; 2 Opium; 2 Diamonds; 2 Chintz; 2 Muslin; 2 Rice; 2 Ginger; 2 Cardamom; 2 Turmeric; 2 Precious stones|gems; 2 Pearls; 2 Carpets|rugs; 2 Kashmir shawls|shawls|pashmina; 2 Wootz steel|steel;
+3 Gingham; 3 Dungaree; 3 Bandanna; 3 Lac|shellac; 3 Cotton yarn; 3 Long pepper; 3 Jewelry; 3 Brocade; 3 Sandalwood;
+4 Pintado
+? Places | Name a famous mountain pass anywhere in the world.
+1 Khyber Pass|khyber;
+2 Bolan Pass|bolan; 2 Brenner Pass|brenner; 2 Great St Bernard Pass|st bernard pass|saint bernard pass; 2 Simplon Pass|simplon; 2 St Gotthard Pass|gotthard|saint gotthard; 2 Shipka Pass|shipka; 2 Thermopylae; 2 Khunjerab Pass|khunjerab; 2 Karakoram Pass; 2 Nathu La|nathula; 2 Hai Van Pass|hai van|deo hai van; 2 Roncevaux Pass|roncesvalles|roncevaux; 2 Cumberland Gap; 2 Donner Pass; 2 Torugart Pass|torugart; 2 Salang Pass|salang;
+3 Wakhjir Pass; 3 Darial Gorge|dariel pass|darial; 3 Cilician Gates; 3 Jiayu Pass|jiayuguan; 3 Shanhai Pass|shanhaiguan; 3 Yumen Pass|jade gate|yumenguan; 3 Juyong Pass|juyongguan; 3 Mont Cenis; 3 Little St Bernard Pass|little st bernard; 3 Stelvio Pass|stelvio; 3 Furka Pass|furka; 3 Khardung La; 3 Rohtang Pass|rohtang; 3 Zoji La; 3 Gomal Pass; 3 Khojak Pass; 3 Uspallata Pass|paso de los libertadores; 3 Col du Tourmalet|tourmalet;
+4 Baralacha La; 4 Kohat Pass; 4 Lowari Pass; 4 Unai Pass; 4 Shibar Pass; 4 Khawak Pass; 4 Malakand Pass; 4 Jelep La; 4 Pass of Killiecrankie|killiecrankie
+? Society | Name something a large army needed on a long campaign before 1800.
+1 Food|rations; 1 Water; 1 Weapons; 1 Horses;
+2 Tents; 2 Gunpowder; 2 Cannons|artillery; 2 Camels; 2 Elephants; 2 Oxen; 2 Mules; 2 Wagons|carts; 2 Money|pay|gold; 2 Maps; 2 Scouts|spies; 2 Doctors|surgeons; 2 Cooks; 2 Blacksmiths; 2 Armor|armour; 2 Clothing|uniforms; 2 Boots|shoes; 2 Fodder|hay|grain; 2 Ammunition|bullets|cannonballs; 2 Engineers|sappers; 2 Pontoon bridges|pontoons|boats; 2 Drums; 2 Banners|flags;
+3 Baggage train|supply train|supply lines; 3 Camp followers; 3 Interpreters|translators; 3 Guides; 3 Medicine; 3 Blankets; 3 Salt; 3 Hardtack|biscuit; 3 Messengers|couriers; 3 Shovels; 3 Rope; 3 Saddles; 3 Horseshoes; 3 Farriers; 3 Firewood; 3 Cooking pots; 3 Ladders; 3 Water skins|canteens;
+4 Quartermasters; 4 Sutlers; 4 Tinderbox|flint; 4 Remounts|spare horses; 4 Chaplains|imams|priests
