@@ -483,3 +483,30 @@
 2 Fireplace|hearth; 2 Blankets|blanket; 2 Stove|russian stove|pech; 2 Felt; 2 Cloak; 2 Boots; 2 Mittens|gloves; 2 Fur hat|hat|ushanka; 2 Sheepskin coat|coat|sheepskin; 2 Leather; 2 Firewood|wood; 2 Charcoal; 2 Coal; 2 Peat; 2 Dried dung|dung; 2 Hot tea|tea|hot drinks; 2 Soup;
 3 Kang|heated bed; 3 Ondol; 3 Hypocaust; 3 Brazier; 3 Kotatsu; 3 Warming pan|bed warmer; 3 Tapestries; 3 Thick walls; 3 Shutters; 3 Yurt|ger; 3 Sauna|banya; 3 Down|feathers|eiderdown|quilt; 3 Scarf; 3 Igloo; 3 Heated stones|hot stones; 3 Felt boots|valenki; 3 Chimney; 3 Livestock|animals;
 4 Tile stove|kachelofen; 4 Furnace; 4 Hot springs|onsen; 4 Hibachi; 4 Korsi
+
+@voyage kokochin | The Princess Fleet | Marco Polo escorts Kököchin · Quanzhou to Hormuz · 1291–1293
+? Places | Name a city in China (past or present).
+1 Beijing|peking|khanbaliq|dadu|cambaluc; 1 Shanghai; 1 Hong Kong; 1 Guangzhou|canton; 1 Xi'an|xian|chang'an|changan;
+2 Nanjing|nanking; 2 Hangzhou|kinsay|quinsai|lin'an|linan; 2 Quanzhou|zayton|zaitun; 2 Shenzhen; 2 Chengdu; 2 Chongqing|chungking; 2 Wuhan; 2 Tianjin; 2 Suzhou; 2 Kaifeng; 2 Luoyang; 2 Macau|macao; 2 Harbin; 2 Lhasa; 2 Kashgar|kashi; 2 Dunhuang;
+3 Shangdu|xanadu; 3 Fuzhou; 3 Xiamen|amoy; 3 Ningbo; 3 Yangzhou; 3 Qingdao|tsingtao; 3 Shenyang|mukden; 3 Kunming; 3 Changsha; 3 Dalian; 3 Turpan|turfan; 3 Urumqi; 3 Lanzhou; 3 Guilin; 3 Zhengzhou; 3 Jinan; 3 Hefei; 3 Nanchang; 3 Taiyuan; 3 Datong; 3 Anyang; 3 Hohhot;
+4 Zhenjiang; 4 Jingdezhen; 4 Xiangyang; 4 Yinchuan; 4 Khotan|hotan; 4 Qufu; 4 Wenzhou; 4 Shantou|swatow; 4 Zhuhai
+? Geography | Name an island or island group in the Indian Ocean or the Pacific Ocean.
+1 Hawaii; 1 Madagascar; 1 Sri Lanka|ceylon|serendib|taprobane; 1 Java; 1 Sumatra; 1 Borneo; 1 New Guinea; 1 Taiwan|formosa; 1 Philippines;
+2 Luzon; 2 Mindanao; 2 Honshu; 2 Hokkaido; 2 Kyushu; 2 Shikoku; 2 Hainan; 2 Zanzibar; 2 Mauritius; 2 Bali; 2 Sulawesi|celebes; 2 Tahiti; 2 Fiji|viti levu; 2 North Island; 2 South Island; 2 Easter Island|rapa nui; 2 Guam; 2 Okinawa; 2 Singapore; 2 Maldives; 2 Andaman Islands|andamans; 2 Seychelles; 2 Galápagos Islands|galapagos; 2 Solomon Islands; 2 Samoa; 2 Tonga; 2 Moluccas|maluku|spice islands; 2 Timor; 2 Tasmania; 2 Socotra; 2 Comoros; 2 Réunion|reunion;
+3 Pemba; 3 Kilwa Kisiwani|kilwa; 3 Lamu; 3 Nicobar Islands|nicobars; 3 Lakshadweep|laccadives; 3 Hormuz|ormus|hormuz island; 3 Bahrain; 3 Qeshm; 3 Palawan; 3 Cebu; 3 Lombok; 3 Flores; 3 Ternate; 3 Tidore; 3 Banda Islands|banda; 3 Jeju|cheju; 3 Sakhalin; 3 Kuril Islands|kurils; 3 Marquesas; 3 Iwo Jima; 3 Saipan; 3 Guadalcanal; 3 New Caledonia; 3 Vanuatu|new hebrides; 3 Marshall Islands; 3 Aleutian Islands|aleutians; 3 Vancouver Island; 3 Christmas Island; 3 Diego Garcia|chagos islands|chagos;
+4 Bangka; 4 Belitung; 4 Halmahera; 4 Nias; 4 Rodrigues; 4 Kerguelen; 4 Tsushima; 4 Ryukyu Islands|ryukyus; 4 Pitcairn; 4 Bora Bora; 4 Tuvalu; 4 Nauru; 4 Palau; 4 Chiloé|chiloe
+? Tech | Name a fabric or fiber used to make cloth.
+1 Cotton; 1 Silk; 1 Wool; 1 Linen; 1 Polyester; 1 Nylon; 1 Denim;
+2 Velvet; 2 Satin; 2 Hemp; 2 Flax; 2 Cashmere; 2 Muslin; 2 Calico; 2 Felt; 2 Lace; 2 Rayon|viscose; 2 Fleece; 2 Spandex|lycra|elastane; 2 Jute; 2 Corduroy; 2 Flannel; 2 Tweed; 2 Chiffon;
+3 Damask; 3 Brocade; 3 Taffeta; 3 Chintz; 3 Gauze; 3 Mohair; 3 Alpaca; 3 Ramie; 3 Camel hair; 3 Organza; 3 Gingham; 3 Madras; 3 Khadi; 3 Seersucker; 3 Tulle; 3 Twill; 3 Canvas; 3 Burlap|hessian; 3 Sisal; 3 Bamboo; 3 Acrylic; 3 Angora; 3 Merino;
+4 Samite; 4 Fustian; 4 Dimity; 4 Cambric; 4 Nankeen; 4 Shantung; 4 Pashmina; 4 Kente; 4 Ikat; 4 Raffia; 4 Barkcloth|tapa; 4 Piña|pina; 4 Abacá|abaca; 4 Vicuña|vicuna; 4 Byssus|sea silk; 4 Bombazine
+? Belief | Name a kind of religious building or place of worship (any religion).
+1 Church; 1 Mosque|masjid; 1 Temple; 1 Synagogue; 1 Cathedral;
+2 Chapel; 2 Monastery; 2 Shrine; 2 Pagoda; 2 Stupa; 2 Gurdwara; 2 Basilica; 2 Abbey; 2 Convent|nunnery; 2 Mandir|hindu temple; 2 Wat;
+3 Fire temple|atash behram|agiary; 3 Dargah; 3 Khanqah|tekke|zawiya; 3 Vihara; 3 Chaitya; 3 Ziggurat; 3 Kiva; 3 Minster; 3 Priory; 3 Kirk; 3 Tabernacle; 3 Meeting house|meetinghouse|quaker meeting house; 3 Kingdom Hall; 3 Jinja|shinto shrine; 3 Gompa; 3 Dagoba; 3 Kovil|koil; 3 Musalla|prayer room; 3 Oratory; 3 Baptistery; 3 Hermitage; 3 Jamatkhana; 3 Derasar|jain temple; 3 Heiau; 3 Marae;
+4 Eidgah; 4 Imambara; 4 Husseiniya|hussainiya; 4 Chorten; 4 Mithraeum; 4 Huaca; 4 Teocalli
+? Power | Name a woman who ruled, or held great power, somewhere in the world between 1200 and 1450.
+1 Joan of Arc|jeanne d'arc; 1 Razia Sultana|razia|raziya|radiyya;
+2 Sorghaghtani Beki|sorkhokhtani; 2 Töregene|toregene; 2 Chabi|chabui; 2 Khutulun|aiyaruk; 2 Shajar al-Durr|shajarat al-durr; 2 Margaret I of Denmark|margaret of denmark|margrete; 2 Jadwiga|hedwig of poland; 2 Blanche of Castile; 2 Tamar of Georgia|queen tamar; 2 Isabella of France|she-wolf of france; 2 Eleanor of Aquitaine; 2 Hōjō Masako|hojo masako|nun shogun;
+3 Oghul Qaimish; 3 Joanna I of Naples|giovanna i; 3 Joanna II of Naples; 3 Isabeau of Bavaria; 3 Yolande of Aragon; 3 Margaret of Anjou; 3 Tribhuwana Wijayatunggadewi|tribhuwana; 3 Suhita; 3 Qutlugh Terken|kutlugh khatun; 3 Terken Khatun; 3 Doquz Khatun; 3 Orghina|orqina; 3 Abish Khatun; 3 Rusudan|queen rusudan; 3 Berengaria of Castile; 3 Mary of Hungary;
+4 Elizabeth of Bosnia; 4 Sophia of Lithuania; 4 Jacqueline of Hainaut|jacoba of bavaria; 4 Sati Beg; 4 Taydula; 4 Isabella I of Jerusalem
